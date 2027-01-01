@@ -1,0 +1,393 @@
+import type { ElementId, Kind, Role } from "./data";
+
+/**
+ * 精灵扩充设计：新增 306 条进化链（每系 34 链，其中类人形 12 链、兽形/龙形等 22 链），
+ * 与原有 54 链合计 360 链 × 3 阶段 = 1080 个形态。
+ * 每条链由策展名表（基名|成年称谓|超级进化称号）+ 系别特征/事件池生成完整设计：
+ * 三阶段名字、技能词根、超杀名、图鉴故事三段递进，名字与系别/栖息地相符。
+ */
+export interface ExpansionChain {
+  el: ElementId; kind: Kind; rarity: number; role: Role; habitat: number;
+  names: [string, string, string]; c1: string; c2: string;
+  trait: string; stem: string; ult: string; humanoid: boolean;
+  story: [string, string, string];
+}
+
+interface ElMeta {
+  habitat: number; region: string; palette: [string, string][];
+  traits: string[]; events: string[]; ults: string[]; weapons: string[];
+  hum: string; beast: string;
+}
+
+const META: Record<ElementId, ElMeta> = {
+  grass: {
+    habitat: 0, region: "青芽森林",
+    palette: [["#43a047", "#c5e1a5"], ["#00897b", "#b2dfdb"], ["#7cb342", "#f0f4c3"], ["#ec407a", "#f8bbd0"]],
+    traits: ["走过的地方会抽出新芽，衣角总沾着花粉", "能听懂老树的年轮里藏着的话", "发梢开着随季节变色的小花", "受伤时躲进树洞，伤口会被藤蔓轻轻缝好", "笑声能让枯萎的花重新抬头", "身上带着雨后森林的清香，萤火虫爱围着它转"],
+    events: ["在森林大火时引来山泉，护住了整片林子", "为迷路的商队用藤蔓搭了一座桥", "在猎人进山那年把所有陷阱都拆成了花环", "用一夜的花开治好了村庄的瘟疫"],
+    ults: ["森罗万象", "万木朝宗", "花海葬礼", "世界树之怒", "春回大地"],
+    weapons: ["藤蔓长鞭", "花冠法杖", "叶刃双剑", "古木长弓", "孢子提灯"],
+    hum: "森语|公主|女王 花冠|巫女|花后 藤蔓|骑士|君王 叶影|刺客|影皇 菌菇|魔女|魔后 竹心|剑士|剑皇 樱雪|祭司|圣女 鹿角|医师|圣女 青藤|舞姬|舞后 古树|守护者|守护神 芳草|乐师|乐圣 蝶翼|公主|蝶后",
+    beast: "青苔|鹿|鹿王 花冠|狮|狮王 藤甲|龟|龟皇 叶翼|龙|龙王 菌光|狐|狐王 竹林|熊|熊王 樱羽|鹤|鹤皇 森罗|虎|虎王 青藤|蛇|蛇皇 花语|兔|兔王 古木|象|象王 芳草|马|马王 叶影|猫|猫后 菌菇|蛙|蛙王 森海|鲸|鲸王 藤花|蝶|蝶后 青芽|羊|羊王 树冠|鹰|鹰王 花蜜|蜂|蜂后 森月|狼|狼王 青岚|雀|雀皇 藤心|猴|猴王",
+  },
+  fire: {
+    habitat: 1, region: "熔火山脉",
+    palette: [["#e64a19", "#ffcc80"], ["#d84315", "#ffab91"], ["#fb8c00", "#ffe082"], ["#b71c1c", "#ff8a65"]],
+    traits: ["发梢/鬃毛燃着不灭的火苗，心情越好火光越亮", "体温高得能烤熟鸡蛋，冬天里最受欢迎", "走过的地方留下一串温暖的火星脚印", "脾气来得快去得也快，笑起来像太阳", "能在熔岩里游泳，鳞片/衣摆却不沾一点灰", "打喷嚏会喷出小火球，总把自己吓一跳"],
+    events: ["在火山喷发时织起火网，挡住了滚向村庄的熔岩", "在暴风雪之夜为商队引路，火光照亮了整条山路", "与熔岩巨兽大战三天，赢下了火山口的温泉", "点燃了熄灭百年的灯塔，让迷航的船找到了港"],
+    ults: ["焚天灭世", "九曜天火", "熔心爆发", "涅槃真炎", "炎帝降临"],
+    weapons: ["火焰长剑", "熔岩长枪", "凤羽长弓", "日轮法杖", "锻造重锤"],
+    hum: "绯焰|姬|女王 赤霄|剑士|剑皇 黑曜|骑士|君王 凤羽|巫女|凰后 龙焰|公主|龙后 炎阳|法师|法皇 灰烬|刺客|影皇 熔拳|斗士|拳皇 日轮|祭司|圣女 烈锤|锻造师|匠神 火舞|舞姬|舞后 狐火|歌姬|歌后",
+    beast: "熔鬃|狮|狮王 焰翼|雀|雀皇 熔岩|龟|龟皇 余烬|狐|狐王 火山|龙|龙王 炽羽|鹤|鹤皇 灰烟|狼|狼王 曜阳|鹿|鹿王 火绒|兔|兔王 熔核|蟹|蟹皇 炎鳞|蛇|蛇皇 炭火|熊|熊王 火花|蝶|蝶后 熔浆|鲸|鲸王 赤炭|马|马王 火晶|蝎|蝎皇 焰尾|猴|猴王 炽角|牛|牛王 熔羽|鹰|鹰王 火莲|蛙|蛙王 炎鬃|虎|虎王 熔心|象|象王",
+  },
+  water: {
+    habitat: 2, region: "澜沧海域",
+    palette: [["#039be5", "#b3e5fc"], ["#00897b", "#b2dfdb"], ["#3949ab", "#c5cae9"], ["#00acc1", "#b2ebf2"]],
+    traits: ["歌声像浪花，听过的人都会做个好梦", "身上总带着海风的咸味和珍珠的光泽", "能在水面行走，脚下泛起一圈圈涟漪", "眼泪是珍珠，所以它很少哭，笑的时候却很多", "头发/鬃毛像流动的海水，里面游着小鱼", "预知风暴比天气预报还准，渔民都听它的"],
+    events: ["在海啸来临前唱了一整夜，把巨浪劝回了深海", "为沉船的船员用泡泡搭了救生筏", "引来了失踪百年的珍珠贝群，渔村从此富足", "在干旱时借来一片云，为田野下了一场雨"],
+    ults: ["沧海无量", "天河倒灌", "万浪朝宗", "深渊吞天", "潮汐审判"],
+    weapons: ["潮汐三叉戟", "珍珠法杖", "浪花双刃", "珊瑚长弓", "贝壳竖琴"],
+    hum: "澜汐|姬|女王 潮声|骑士|君王 珍珠|歌姬|歌后 深澜|王子|海皇 泡影|法师|法皇 浪花|舞姬|舞后 珊瑚|医师|圣女 沧浪|剑士|剑皇 雾海|巫女|巫后 贝光|公主|女王 漩涡|刺客|影皇 渔火|乐师|乐圣",
+    beast: "潮鬃|马|马王 浪鳞|龙|龙王 澜光|鲸|鲸皇 泡影|豚|豚王 珊瑚|鹿|鹿王 深渊|鱿|鱿皇 潮汐|龟|龟皇 浪花|兔|兔王 沧海|鹰|鹰王 雾澜|蛇|蛇皇 珍珠|蚌|蚌后 漩涡|鲨|鲨皇 海藻|熊|熊王 澜月|猫|猫后 浪尖|狐|狐王 深海|蟹|蟹皇 潮音|螺|螺后 沧澜|虎|虎王 水晶|鱼|鱼王 浪琴|鹤|鹤皇 海雾|狼|狼王 澜星|蝶|蝶后",
+  },
+  electric: {
+    habitat: 3, region: "雷鸣峡谷",
+    palette: [["#f9a825", "#fff9c4"], ["#5e35b1", "#d1c4e9"], ["#3949ab", "#ffca28"], ["#00838f", "#b2ebf2"]],
+    traits: ["头发/鬃毛总是炸着，靠近它会被静电亲一口", "跑起来身后拖着电火花，像一颗小流星", "能给整个村庄充电，停电时是全村的希望", "听力极好，能听见云层里雷电的窃窃私语", "心情激动时头顶会聚起一小朵雷云", "速度快到能追上自己的影子"],
+    events: ["在雷暴中为迷航的飞艇引路，电光成了夜空的信标", "把存下的雷电分给停电的村庄，点亮了整条街", "与雷云巨兽赛跑，赢下了峡谷的通行权", "用一道闪电劈开了堵住河道的巨石"],
+    ults: ["万雷天牢", "九霄雷罚", "天雷滚滚", "雷霆万钧", "紫电天狱"],
+    weapons: ["雷光长剑", "磁暴法杖", "电弧双刃", "雷羽长弓", "雷鼓战锤"],
+    hum: "雷光|公主|女王 紫电|剑士|剑皇 雷霆|骑士|君王 电弧|魔女|魔后 雷羽|弓手|箭皇 磁光|法师|法皇 雷猫|歌姬|歌后 霹雳|斗士|拳皇 雷云|巫女|巫后 电光|刺客|影皇 雷鼓|乐师|乐圣 天雷|祭司|圣女",
+    beast: "雷鬃|狮|狮王 电翼|鹰|鹰皇 雷纹|虎|虎王 紫电|狐|狐王 雷云|龙|龙王 电光|鼠|鼠王 雷角|鹿|鹿王 磁石|龟|龟皇 雷羽|雀|雀皇 霹雳|狼|狼王 电弧|蛇|蛇皇 雷晶|蝎|蝎皇 天雷|马|马王 雷光|猫|猫后 电鳗|蛟|蛟皇 雷鼓|蛙|蛙王 紫雷|熊|熊王 雷翼|蝠|蝠皇 电花|蝶|蝶后 雷霆|象|象王 磁光|鲸|鲸王 雷爪|猴|猴王",
+  },
+  ice: {
+    habitat: 4, region: "极光冰原",
+    palette: [["#29b6f6", "#e1f5fe"], ["#26c6da", "#e0f7fa"], ["#7986cb", "#e8eaf6"], ["#4db6ac", "#e0f2f1"]],
+    traits: ["呼吸带着冰雾，睫毛上挂着小冰晶", "走过雪地不留脚印，只留一串冰花", "体温很低，抱着它像抱着一团刚落的雪", "能在冰面上滑行，姿态优雅得像在跳舞", "眼睛映着极光的颜色，看人时让人心静", "睡觉时周围会结出一圈漂亮的霜花"],
+    events: ["在暴风雪中为一窝雪兔挡了三天风雪", "冻结了决堤的洪水，护住了下游的村庄", "用冰桥送旅人走过了无桥的冰河", "在极夜里点亮了极光，为迷路者指明方向"],
+    ults: ["冰河世纪", "极光绝境", "永冻领域", "霜华天降", "玄冰天狱"],
+    weapons: ["冰晶长剑", "霜华法杖", "冰莲双扇", "极光长弓", "雪月竖琴"],
+    hum: "霜华|公主|女王 极光|舞姬|舞后 冰晶|骑士|君王 雪月|巫女|巫后 霜羽|弓手|箭皇 冰河|法师|法皇 雪兔|歌姬|歌后 寒霜|剑士|剑皇 冰莲|祭司|圣女 霜雪|刺客|影皇 极地|医师|圣女 冰龙|公主|龙后",
+    beast: "霜鬃|狮|狮王 极光|狐|狐王 霜晶|龙|龙皇 雪原|狼|狼王 霜羽|鹤|鹤皇 冰河|鲸|鲸皇 雪绒|兔|兔王 寒霜|虎|虎王 冰莲|鹿|鹿王 霜角|羊|羊王 极地|熊|熊王 冰鳞|蛇|蛇皇 雪月|猫|猫后 霜翼|鹰|鹰王 冰晶|龟|龟皇 雪花|蝶|蝶后 寒冰|马|马王 霜语|雀|雀皇 冰原|象|象王 极光|鲤|鲤皇 雪松|驼|驼王 霜心|豹|豹王",
+  },
+  wind: {
+    habitat: 5, region: "流风云海",
+    palette: [["#26a69a", "#b2dfdb"], ["#42a5f5", "#bbdefb"], ["#66bb6a", "#dcedc8"], ["#ab47bc", "#e1bee7"]],
+    traits: ["衣角/羽毛永远被风吹起，像随时要起飞", "能听懂风带来的远方消息，是天生的信使", "笑声清脆，风会把它的笑声传得很远", "睡觉漂浮在半空，随着微风轻轻摇晃", "速度极快，却总为弱小的伙伴放慢脚步", "身上带着云朵和青草混合的香气"],
+    events: ["载着医生连夜飞越雪山救人", "把龙卷风引向了无人荒漠，救下整个商队", "在播种时跳了一支舞，种子均匀洒满田野", "送了一封迟到十年的信，圆了老人的心愿"],
+    ults: ["扶摇九天", "风暴降临", "天岚之舞", "御风而行", "裂空绝杀"],
+    weapons: ["流风双刃", "云端长弓", "羽扇法器", "天岚长剑", "风铃竖琴"],
+    hum: "流风|公主|女王 云端|舞姬|舞后 疾风|剑士|剑皇 羽扇|法师|法皇 天岚|骑士|君王 风铃|歌姬|歌后 云海|巫女|巫后 旋风|斗士|拳皇 羽翼|弓手|箭皇 长风|乐师|乐圣 云雀|刺客|影皇 天空|祭司|圣女",
+    beast: "流风|马|马王 云翼|龙|龙王 疾风|鹰|鹰皇 羽光|雀|雀皇 天岚|虎|虎王 风铃|鹿|鹿王 云海|鲸|鲸王 旋风|狐|狐王 羽扇|鹤|鹤皇 长风|狼|狼王 云雀|兔|兔王 天空|狮|狮王 风羽|蛇|蛇皇 云端|熊|熊王 疾风|豹|豹王 羽衣|蝶|蝶后 天风|羊|羊王 风语|猫|猫后 云帆|龟|龟皇 旋翼|蝠|蝠皇 流云|鸢|鸢皇 风暴|鲨|鲨皇",
+  },
+  rock: {
+    habitat: 6, region: "磐岩荒漠",
+    palette: [["#8d6e63", "#d7ccc8"], ["#a1887f", "#efebe9"], ["#ffb300", "#ffecb3"], ["#78909c", "#eceff1"]],
+    traits: ["皮肤/甲壳带着矿石的光泽，坚硬又温暖", "力气大得惊人，脾气却意外地温和", "能在沙漠里找到地下水，是商队的活地图", "睡觉像一座小山，鸟儿在它背上筑巢", "记得每一块岩石的故事，活了不知多少年", "走路大地微微震颤，却从不踩坏一朵花"],
+    events: ["在地震时用身体撑住矿洞，矿工全部获救", "一拳开山修路，村庄的路都是它修的", "在沙暴中为商队筑起石墙，护住了所有人", "找到了传说中的绿洲，救了渴坏的旅队"],
+    ults: ["不周山倾", "泰坦之怒", "大地咆哮", "镇岳天崩", "山岳崩塌"],
+    weapons: ["磐岩重剑", "晶石法杖", "大地战锤", "宝石长弓", "化石盾牌"],
+    hum: "磐岩|公主|女王 大地|骑士|君王 晶石|魔女|魔后 黄沙|王子|沙皇 岩甲|斗士|拳皇 宝玉|歌姬|歌后 山岳|守护者|守护神 峡谷|猎手|猎皇 宝石|法师|法皇 沙漠|舞姬|舞后 化石|学者|贤者 镇岳|剑士|剑皇",
+    beast: "磐石|龟|龟皇 大地|熊|熊王 晶石|龙|龙王 黄沙|蝎|蝎皇 岩甲|犀|犀皇 宝玉|鹿|鹿王 山岳|象|象王 峡谷|鹰|鹰王 宝石|蛇|蛇皇 沙漠|狐|狐王 化石|翼龙|翼龙皇 镇岳|虎|虎王 岩石|狮|狮王 晶簇|兔|兔王 沙丘|驼|驼王 岩心|蛙|蛙王 玉石|猫|猫后 山岚|羊|羊王 岩羽|雀|雀皇 晶光|蝶|蝶后 沙海|鲸|鲸王 峡谷|豹|豹王",
+  },
+  light: {
+    habitat: 7, region: "圣光高原",
+    palette: [["#ffb300", "#fff8e1"], ["#f48fb1", "#fce4ec"], ["#ba68c8", "#f3e5f5"], ["#4fc3f7", "#e1f5fe"]],
+    traits: ["周身萦绕柔和的光晕，夜里像一盏小灯", "歌声能驱散噩梦，孩子们把它的画像挂在床头", "走到哪里黑暗就退到哪里，影子都带着金边", "笑容温暖得像清晨第一缕阳光", "能看见人心里的善意，也愿意守护它", "羽毛/发丝缀满星尘，飞过时洒下光点"],
+    events: ["在长夜里为小镇点亮了整条街的灯", "用圣光治好了战场上的伤员，不分敌我", "驱散了笼罩村庄的黑雾，让太阳重新升起", "为迷路的灵魂指引了回家的路"],
+    ults: ["圣光普照", "太阳审判", "七彩神罚", "银河倾泻", "黎明之光"],
+    weapons: ["圣光长剑", "日冕法杖", "光羽长弓", "星辉竖琴", "晨星双刃"],
+    hum: "曜光|公主|女王 圣辉|骑士|君王 晨星|祭司|圣女 光羽|弓手|箭皇 日冕|法师|法皇 圣歌|歌姬|歌后 曦光|舞姬|舞后 光明|剑士|剑皇 星辉|巫女|巫后 圣洁|医师|圣女 黎明|乐师|乐圣 天使|公主|天使后",
+    beast: "曜光|狮|狮王 圣辉|鹿|鹿王 晨星|龙|龙王 光羽|鹤|鹤皇 日冕|虎|虎王 圣歌|雀|雀皇 曦光|狐|狐王 光明|马|马王 星辉|鲸|鲸王 圣洁|羊|羊王 黎明|鹰|鹰王 天使|兔|兔王 光晶|龟|龟皇 曜阳|蛇|蛇皇 圣光|熊|熊王 晨曦|蝶|蝶后 光语|猫|猫后 星尘|狼|狼王 辉光|象|象王 圣羽|鸢|鸢皇 光莲|蛙|蛙王 曜月|豹|豹王",
+  },
+  dark: {
+    habitat: 8, region: "幽冥深渊",
+    palette: [["#5e35b1", "#d1c4e9"], ["#37474f", "#b0bec5"], ["#6a1b9a", "#e1bee7"], ["#283593", "#c5cae9"]],
+    traits: ["能在影子之间穿梭，月光下悄无声息", "眼睛像紫水晶，被它盯住的人会忘记逃跑", "外表冷峻，雨夜却会把伞留给淋雨的小动物", "能听见亡者的低语，替他们传话给亲人", "笑声带着回音，像从深渊里传来", "守护着夜晚的安眠，噩梦见了它绕道走"],
+    events: ["在冥月升起时让死者短暂归来与亲人告别", "守护小镇的夜晚，小偷们闻风丧胆", "把闯入深渊的探险者一个个送回地面", "与光明一族签下停战约定，守护昼夜的平衡"],
+    ults: ["永夜吞噬", "冥界之门", "暗月天罚", "深渊降临", "幽冥绝境"],
+    weapons: ["暗月双刃", "冥河法杖", "夜羽长弓", "幽火提灯", "亡灵竖琴"],
+    hum: "永夜|公主|女王 幽冥|骑士|君王 暗月|巫女|巫后 夜影|刺客|影皇 冥河|法师|法皇 梦魇|魔女|魔后 幽火|舞姬|舞后 暗羽|弓手|箭皇 夜幕|歌姬|歌后 深渊|祭司|圣女 冥月|剑士|剑皇 亡灵|乐师|乐圣",
+    beast: "永夜|狼|狼王 幽冥|龙|龙王 暗月|猫|猫后 夜影|豹|豹王 冥河|鲸|鲸皇 梦魇|马|马王 幽火|狐|狐王 暗羽|鸦|鸦皇 夜幕|蝠|蝠皇 冥渊|鱿|鱿皇 冥月|虎|虎王 亡灵|鹿|鹿王 暗影|蛇|蛇皇 幽暗|熊|熊王 夜语|雀|雀皇 冥火|狮|狮王 暗晶|蝎|蝎皇 幽兰|蝶|蝶后 夜巡|鹰|鹰王 冥渊|龟|龟皇 夜月|兔|兔王 幽魂|鲨|鲨皇",
+  },
+};
+
+/** 名图审计改名/系别校正覆盖（按扩充链序号，chainId-54）：名字与立绘物种/系别/职业对齐，ID 不变存档兼容。 */
+export interface ChainOverride { el?: ElementId; names?: [string, string, string]; kind?: Kind; humanoid?: boolean; stem?: string }
+export const CHAIN_OVERRIDES: Record<number, ChainOverride> = {
+  10: { names: ["小芳草", "芳草弓手", "芳草箭皇"], kind: "humanoid", stem: "芳草" },
+  12: { kind: "deer" },
+  13: { kind: "cat" },
+  14: { el: "water", names: ["澜甲幼鲸", "澜甲鲸", "澜甲鲸王"], kind: "whale", stem: "澜甲" },
+  15: { kind: "dragon" },
+  16: { kind: "fox" },
+  17: { kind: "bear" },
+  18: { el: "ice", names: ["雪樱雏凤", "雪樱冰凤", "雪樱凤皇"], kind: "bird", stem: "雪樱" },
+  19: { kind: "cat" },
+  20: { kind: "snake" },
+  21: { kind: "rabbit" },
+  22: { el: "rock", names: ["磐木幼龙", "磐木岩龙", "磐木龙王"], kind: "dragon", stem: "磐木" },
+  23: { kind: "horse" },
+  24: { kind: "cat" },
+  25: { kind: "fish" },
+  26: { el: "dark", names: ["冥海幼鲸", "冥海鲸", "冥海鲸王"], kind: "whale", stem: "冥海" },
+  27: { el: "dark", names: ["藤花幼蝶", "藤花蝶", "藤花蝶后"], kind: "butterfly", stem: "藤花" },
+  28: { kind: "deer" },
+  29: { kind: "eagle" },
+  30: { kind: "insect" },
+  31: { el: "dark", names: ["幽月幼狼", "幽月狼", "幽月狼王"], kind: "wolf", stem: "幽月" },
+  32: { kind: "bird" },
+  33: { names: ["藤心石灵", "藤心巨人", "藤心山神"], kind: "golem", stem: "藤心" },
+  46: { kind: "cat" },
+  47: { kind: "bird" },
+  48: { kind: "turtle" },
+  49: { kind: "fox" },
+  50: { kind: "dragon" },
+  51: { kind: "bird" },
+  52: { kind: "wolf" },
+  53: { kind: "deer" },
+  54: { kind: "rabbit" },
+  55: { kind: "insect" },
+  56: { kind: "dragon" },
+  57: { kind: "bear" },
+  58: { el: "electric", names: ["电花幼虫", "电花甲虫", "电花虫皇"], kind: "insect", stem: "电花" },
+  59: { kind: "whale" },
+  60: { kind: "horse" },
+  61: { names: ["火晶雏凤", "火晶凤", "火晶凤皇"], kind: "bird", stem: "火晶" },
+  62: { kind: "dog" },
+  63: { kind: "golem" },
+  64: { kind: "eagle" },
+  65: { el: "water", names: ["澜莲幼蛙", "澜莲蛙", "澜莲蛙王"], kind: "fish", stem: "澜莲" },
+  66: { kind: "cat" },
+  67: { el: "ice", names: ["冰心幼象", "冰心象", "冰心象王"], kind: "golem", stem: "冰心" },
+  75: { names: ["小沧浪", "沧浪魔女", "沧浪魔后"], kind: "humanoid", stem: "沧浪" },
+  76: { names: ["小雾海", "雾海骑士", "雾海女王"], kind: "humanoid", stem: "雾海" },
+  78: { names: ["小漩涡", "漩涡斗士", "漩涡拳皇"], kind: "humanoid", stem: "漩涡" },
+  80: { kind: "horse" },
+  81: { kind: "dragon" },
+  82: { kind: "whale" },
+  83: { kind: "dolphin" },
+  84: { kind: "deer" },
+  85: { kind: "fish" },
+  86: { kind: "turtle" },
+  87: { kind: "rabbit" },
+  88: { kind: "eagle" },
+  89: { kind: "dragon" },
+  90: { kind: "fish" },
+  91: { kind: "fish" },
+  92: { el: "rock", names: ["苔岩幼熊", "苔岩熊", "苔岩熊王"], kind: "bear", stem: "苔岩" },
+  93: { kind: "cat" },
+  94: { kind: "fox" },
+  95: { el: "rock", names: ["岩渊幼蟹", "岩渊蟹", "岩渊蟹皇"], kind: "insect", stem: "岩渊" },
+  96: { kind: "fish" },
+  97: { kind: "cat" },
+  98: { kind: "fish" },
+  99: { el: "dark", names: ["夜琴幼鹰", "夜琴鹰", "夜琴鹰皇"], kind: "eagle", stem: "夜琴" },
+  100: { el: "electric", names: ["雷雾幼狼", "雷雾狼", "雷雾狼王"], kind: "wolf", stem: "雷雾" },
+  101: { names: ["澜星幼龙", "澜星蛟龙", "澜星龙皇"], kind: "dragon", stem: "澜星" },
+  104: { names: ["小雷蝶", "雷蝶歌姬", "雷蝶歌后"], kind: "humanoid", stem: "雷蝶" },
+  109: { names: ["小霹雳", "霹雳刺客", "霹雳影皇"], kind: "humanoid", stem: "霹雳" },
+  113: { names: ["小天雷", "天雷魔女", "天雷魔后"], kind: "humanoid", stem: "天雷" },
+  114: { el: "light", names: ["曜鬃幼狮", "曜鬃狮", "曜鬃狮王"], kind: "cat", stem: "曜鬃" },
+  115: { kind: "eagle" },
+  116: { kind: "cat" },
+  117: { el: "ice", names: ["霜电幼狐", "霜电狐", "霜电狐王"], kind: "fox", stem: "霜电" },
+  118: { kind: "dragon" },
+  119: { kind: "mouse" },
+  120: { el: "grass", names: ["森角幼鹿", "森角鹿", "森角鹿王"], kind: "deer", stem: "森角" },
+  121: { kind: "turtle" },
+  122: { kind: "bird" },
+  123: { kind: "wolf" },
+  124: { kind: "snake" },
+  125: { kind: "insect" },
+  126: { kind: "horse" },
+  127: { kind: "cat" },
+  128: { kind: "dragon" },
+  129: { el: "rock", names: ["岩鼓幼龙", "岩鼓龙", "岩鼓龙王"], kind: "dragon", stem: "岩鼓" },
+  130: { kind: "bear" },
+  131: { kind: "bat" },
+  132: { kind: "butterfly" },
+  133: { el: "water", names: ["澜霆幼鱿", "澜霆鱿", "澜霆鱿皇"], kind: "fish", stem: "澜霆" },
+  134: { el: "water", names: ["星澜幼鲸", "星澜鲸", "星澜鲸王"], kind: "whale", stem: "星澜" },
+  135: { names: ["雷爪幼鹰", "雷爪鹰", "雷爪鹰皇"], kind: "eagle", stem: "雷爪" },
+  146: { names: ["小极地", "极地祭司", "极地圣女"], kind: "humanoid", stem: "极地" },
+  147: { el: "fire", names: ["小焰龙", "焰龙骑士", "焰龙女王"], kind: "humanoid", stem: "焰龙" },
+  148: { names: ["霜鬃幼龙", "霜鬃龙", "霜鬃龙皇"], kind: "dragon", stem: "霜鬃" },
+  149: { kind: "fox" },
+  150: { kind: "dragon" },
+  151: { kind: "wolf" },
+  152: { kind: "bird" },
+  153: { kind: "whale" },
+  154: { names: ["雪绒幼龙", "雪绒龙", "雪绒龙皇"], kind: "dragon", stem: "雪绒" },
+  155: { kind: "cat" },
+  156: { kind: "deer" },
+  157: { kind: "deer" },
+  158: { names: ["极地幼驹", "极地马", "极地马王"], kind: "horse", stem: "极地" },
+  159: { kind: "snake" },
+  160: { el: "light", names: ["曜月幼猫", "曜月猫", "曜月猫后"], kind: "cat", stem: "曜月" },
+  161: { kind: "eagle" },
+  162: { kind: "turtle" },
+  163: { el: "rock", names: ["岩花幼龙", "岩花龙", "岩花龙皇"], kind: "dragon", stem: "岩花" },
+  164: { kind: "horse" },
+  165: { kind: "bird" },
+  166: { kind: "golem" },
+  167: { el: "fire", names: ["焰光幼鲤", "焰光鲤", "焰光鲤皇"], kind: "fish", stem: "焰光" },
+  168: { kind: "horse" },
+  169: { kind: "cat" },
+  170: { el: "fire", names: ["小焰凤", "焰凤公主", "焰凤女王"], kind: "humanoid", stem: "焰凤" },
+  175: { el: "fire", names: ["小焰铃", "焰铃歌姬", "焰铃歌后"], kind: "humanoid", stem: "焰铃" },
+  176: { el: "fire", names: ["小焰羽", "焰羽弓手", "焰羽箭皇"], kind: "humanoid", stem: "焰羽" },
+  178: { names: ["小羽翼", "羽翼刺客", "羽翼影皇"], kind: "humanoid", stem: "羽翼" },
+  182: { kind: "horse" },
+  183: { kind: "dragon" },
+  184: { kind: "eagle" },
+  185: { kind: "bird" },
+  186: { kind: "cat" },
+  187: { kind: "deer" },
+  188: { kind: "whale" },
+  189: { kind: "fox" },
+  190: { kind: "bird" },
+  191: { kind: "wolf" },
+  192: { kind: "rabbit" },
+  193: { kind: "cat" },
+  194: { kind: "dragon" },
+  195: { kind: "bear" },
+  196: { kind: "cat" },
+  197: { names: ["羽衣幼龙", "羽衣龙", "羽衣龙王"], kind: "dragon", stem: "羽衣" },
+  198: { kind: "deer" },
+  199: { kind: "cat" },
+  200: { kind: "turtle" },
+  201: { el: "fire", names: ["焰翼幼蝠", "焰翼蝠", "焰翼蝠皇"], kind: "bat", stem: "焰翼" },
+  202: { kind: "eagle" },
+  203: { el: "water", names: ["澜暴幼鲨", "澜暴鲨", "澜暴鲨皇"], kind: "fish", stem: "澜暴" },
+  207: { el: "fire", names: ["小焰沙", "焰沙王子", "焰沙君王"], kind: "humanoid", stem: "焰沙" },
+  209: { names: ["小宝玉", "宝玉祭司", "宝玉圣女"], kind: "humanoid", stem: "宝玉" },
+  216: { kind: "turtle" },
+  217: { kind: "bear" },
+  218: { kind: "dragon" },
+  219: { el: "dark", names: ["冥沙幼蝎", "冥沙蝎", "冥沙蝎皇"], kind: "insect", stem: "冥沙" },
+  220: { kind: "golem" },
+  221: { el: "grass", names: ["森玉幼鹿", "森玉鹿", "森玉鹿王"], kind: "deer", stem: "森玉" },
+  222: { el: "dark", names: ["冥岳幼驹", "冥岳马", "冥岳马王"], kind: "horse", stem: "冥岳" },
+  223: { kind: "eagle" },
+  224: { kind: "snake" },
+  225: { kind: "fox" },
+  226: { el: "fire", names: ["熔骨幼龙", "熔骨龙", "熔骨龙皇"], kind: "dragon", stem: "熔骨" },
+  227: { kind: "cat" },
+  228: { kind: "cat" },
+  229: { kind: "rabbit" },
+  230: { kind: "horse" },
+  231: { el: "water", names: ["澜心幼龙", "澜心龙", "澜心龙皇"], kind: "dragon", stem: "澜心" },
+  232: { el: "water", names: ["澜玉幼水母", "澜玉水母", "澜玉母后"], kind: "fish", stem: "澜玉" },
+  233: { kind: "deer" },
+  234: { kind: "bird" },
+  235: { el: "water", names: ["澜晶幼鹿", "澜晶鹿", "澜晶鹿王"], kind: "deer", stem: "澜晶" },
+  236: { kind: "whale" },
+  237: { names: ["峡谷石灵", "峡谷巨人", "峡谷山神"], kind: "golem", stem: "峡谷" },
+  238: { names: ["小曜光", "曜光祭司", "曜光圣女"], kind: "humanoid", stem: "曜光" },
+  244: { names: ["小曦光", "曦光祭司", "曦光圣女"], kind: "humanoid", stem: "曦光" },
+  245: { names: ["小光明", "光明骑士", "光明君王"], kind: "humanoid", stem: "光明" },
+  246: { names: ["小星辉", "星辉祭司", "星辉圣女"], kind: "humanoid", stem: "星辉" },
+  248: { names: ["小黎明", "黎明王子", "黎明君王"], kind: "humanoid", stem: "黎明" },
+  249: { el: "fire", names: ["小焰蝶", "焰蝶公主", "焰蝶女王"], kind: "humanoid", stem: "焰蝶" },
+  250: { kind: "cat" },
+  251: { kind: "deer" },
+  252: { kind: "dragon" },
+  253: { kind: "bird" },
+  254: { kind: "cat" },
+  255: { kind: "bird" },
+  256: { names: ["曦光幼鹿", "曦光鹿", "曦光鹿王"], kind: "deer", stem: "曦光" },
+  257: { kind: "horse" },
+  258: { el: "water", names: ["澜辉幼鲸", "澜辉鲸", "澜辉鲸王"], kind: "whale", stem: "澜辉" },
+  259: { kind: "deer" },
+  260: { el: "ice", names: ["霜明幼鹰", "霜明鹰", "霜明鹰王"], kind: "eagle", stem: "霜明" },
+  261: { kind: "rabbit" },
+  262: { el: "fire", names: ["焰晶幼龟", "焰晶龟", "焰晶龟皇"], kind: "turtle", stem: "焰晶" },
+  263: { kind: "dragon" },
+  264: { kind: "bear" },
+  265: { kind: "butterfly" },
+  266: { kind: "cat" },
+  267: { el: "dark", names: ["冥尘幼狼", "冥尘狼", "冥尘狼王"], kind: "wolf", stem: "冥尘" },
+  268: { kind: "golem" },
+  269: { names: ["圣羽幼驹", "圣羽马", "圣羽马王"], kind: "horse", stem: "圣羽" },
+  270: { kind: "fish" },
+  271: { names: ["曜月幼鹿", "曜月鹿", "曜月鹿王"], kind: "deer", stem: "曜月" },
+  272: { names: ["小永夜", "永夜魔女", "永夜魔后"], kind: "humanoid", stem: "永夜" },
+  276: { names: ["小冥河", "冥河剑士", "冥河剑皇"], kind: "humanoid", stem: "冥河" },
+  279: { names: ["小暗羽", "暗羽刺客", "暗羽影皇"], kind: "humanoid", stem: "暗羽" },
+  280: { names: ["小夜幕", "夜幕魔女", "夜幕魔后"], kind: "humanoid", stem: "夜幕" },
+  281: { names: ["小深渊", "深渊魔女", "深渊魔后"], kind: "humanoid", stem: "深渊" },
+  284: { kind: "wolf" },
+  285: { kind: "dragon" },
+  286: { kind: "cat" },
+  287: { names: ["夜影幼龙", "夜影龙", "夜影龙王"], kind: "dragon", stem: "夜影" },
+  288: { kind: "whale" },
+  289: { kind: "horse" },
+  290: { kind: "fox" },
+  291: { kind: "bird" },
+  292: { kind: "bat" },
+  293: { kind: "fish" },
+  294: { el: "electric", names: ["雷月幼虎", "雷月虎", "雷月虎王"], kind: "cat", stem: "雷月" },
+  295: { kind: "deer" },
+  296: { kind: "dragon" },
+  297: { kind: "bear" },
+  298: { kind: "bird" },
+  299: { names: ["冥火幼龙", "冥火龙", "冥火龙王"], kind: "dragon", stem: "冥火" },
+  300: { kind: "insect" },
+  301: { names: ["小幽兰", "幽兰魔女", "幽兰女王"], kind: "humanoid", humanoid: true, stem: "幽兰" },
+  302: { kind: "eagle" },
+  303: { names: ["冥渊幼鲸", "冥渊鲸", "冥渊鲸皇"], kind: "whale", stem: "冥渊" },
+  304: { kind: "rabbit" },
+  305: { names: ["幽魂雏凤", "幽魂冥凤", "幽魂凤皇"], kind: "bird", stem: "幽魂" },
+};
+
+const ROLES: Role[] = ["输出", "辅助", "坦克", "控制"];
+/** 稀有度分布（34 链）：普通10 / 稀有12 / 史诗8 / 传说4，交错排布避免同质。 */
+const RARITIES = [3, 2, 4, 3, 2, 5, 3, 2, 4, 3, 2, 3, 4, 2, 3, 5, 2, 3, 4, 2, 3, 3, 4, 2, 5, 3, 2, 4, 3, 2, 3, 4, 2, 5];
+const BEAST_KINDS: Kind[] = ["wolf", "dragon", "cat", "bird", "turtle", "horse", "fox", "bear", "snake", "butterfly", "deer", "eagle", "rabbit", "whale", "golem", "bat", "insect", "mushroom", "flower", "kirin", "dog", "fish"];
+
+function build(el: ElementId, meta0: ElMeta, elIdx: number): ExpansionChain[] {
+  const out: ExpansionChain[] = [];
+  const hum = meta0.hum.split(" ");
+  const beast = meta0.beast.split(" ");
+  const entries = [
+    ...hum.map((e) => ({ e, humanoid: true })),
+    ...beast.map((e) => ({ e, humanoid: false })),
+  ];
+  entries.forEach(({ e, humanoid: hum0 }, i) => {
+    const ov = CHAIN_OVERRIDES[elIdx * 34 + i];
+    const humanoid = ov?.humanoid ?? hum0;
+    const meta = ov?.el ? META[ov.el] : meta0;
+    const [base0 = "", mid = "", top = ""] = e.split("|");
+    const base = ov?.stem ?? base0;
+    const names: [string, string, string] = ov?.names ?? (humanoid
+      ? [`小${base}`, `${base}${mid}`, `${base}${top}`]
+      : [`${base}幼${mid}`, `${base}${mid}`, `${base}${top}`]);
+    const [c1, c2] = meta.palette[i % meta.palette.length]!;
+    const trait = meta.traits[i % meta.traits.length]!;
+    const event = meta.events[i % meta.events.length]!;
+    const weapon = meta.weapons[i % meta.weapons.length]!;
+    const ult = `${base}${meta.ults[i % meta.ults.length]!}`;
+    const story: [string, string, string] = humanoid
+      ? [
+          `${names[0]}出生在${meta.region}，自幼${trait}。它握着${weapon}的木质练习版，梦想有一天能守护这片土地。`,
+          `长大后的${names[1]}${event}。从那天起，${meta.region}的人们把它的名字刻在了村口的石碑上。`,
+          `超级进化后的${names[2]}掌握了专属超杀【${ult}】。传说它巡游${meta.region}时，连风都会为它让路。`,
+        ]
+      : [
+          `${names[0]}是${meta.region}的幼崽，${trait}。它胆子不大，却总对世界充满好奇。`,
+          `进化后的${names[1]}${event}，成了${meta.region}小有名气的守护者。`,
+          `超级进化后的${names[2]}拥有专属超杀【${ult}】，是${meta.region}传说里不可或缺的一页。`,
+        ];
+    out.push({
+      el: ov?.el ?? el, kind: ov?.kind ?? (humanoid ? "humanoid" : BEAST_KINDS[i % BEAST_KINDS.length]!),
+      rarity: RARITIES[i % RARITIES.length]!, role: ROLES[i % ROLES.length]!,
+      habitat: meta.habitat, names, c1, c2, trait, stem: base, ult, humanoid, story,
+    });
+  });
+  return out;
+}
+
+/** 新增 306 链：顺序为草/火/水/电/冰/风/岩/光/暗，每系 34 链（类人形在前 12 链）。 */
+export const EXPANSION_CHAINS: ExpansionChain[] = (Object.keys(META) as ElementId[]).flatMap((el, elIdx) => build(el, META[el], elIdx));
+export const EXPANSION_HUMANOID_COUNT = EXPANSION_CHAINS.filter((c) => c.humanoid).length;
