@@ -121,83 +121,60 @@ export function regionMatchesQuery(regionName: string, query: string): boolean {
 const ATTRS = ["placeholder", "title", "aria-label", "alt"] as const;
 let applying = false;
 
-function translateNode(node: Node) {
+/* v1.4.0 性能：单次 TreeWalker 遍历、no-translate 状态沿树传递（不再每节点 closest 向上查），
+   属性与文本一次处理；已译节点无中文直接跳过。 */
+function translateNode(node: Node, inNoTranslate = false) {
   if (node.nodeType === Node.TEXT_NODE) {
+    if (inNoTranslate || node.parentElement?.closest("[data-no-translate]")) return;
     const text = node.nodeValue ?? "";
     if (CJK.test(text)) {
-      const parent = node.parentElement;
-      if (parent && !parent.closest("[data-no-translate], script, style")) {
-        const translated = translateText(text);
-        if (translated !== text) node.nodeValue = translated;
-      }
+      const translated = translateText(text);
+      if (translated !== text) node.nodeValue = translated;
     }
     return;
   }
   if (node.nodeType !== Node.ELEMENT_NODE) return;
   const el = node as Element;
-  if (el.closest("[data-no-translate]")) return;
-  for (const attr of ATTRS) {
-    const value = el.getAttribute(attr);
-    if (value && CJK.test(value)) el.setAttribute(attr, translateText(value));
-  }
-  const walker = document.createTreeWalker(el, NodeFilter.SHOW_TEXT | NodeFilter.SHOW_ELEMENT);
-  let cur: Node | null = walker.currentNode;
-  while (cur) {
-    if (cur !== el) translateNodeShallow(cur);
-    cur = walker.nextNode();
-  }
-}
-function translateNodeShallow(node: Node) {
-  if (node.nodeType === Node.TEXT_NODE) {
-    const text = node.nodeValue ?? "";
-    if (CJK.test(text)) {
-      const parent = node.parentElement;
-      if (parent && !parent.closest("[data-no-translate], script, style")) {
-        const translated = translateText(text);
-        if (translated !== text) node.nodeValue = translated;
-      }
+  const tag = el.tagName;
+  if (tag === "SCRIPT" || tag === "STYLE") return;
+  const noTr = inNoTranslate || el.hasAttribute("data-no-translate");
+  if (!noTr) {
+    for (const attr of ATTRS) {
+      const value = el.getAttribute(attr);
+      if (value && CJK.test(value)) el.setAttribute(attr, translateText(value));
     }
-    return;
   }
-  const el = node as Element;
-  if (el.closest("[data-no-translate]")) return;
-  for (const attr of ATTRS) {
-    const value = el.getAttribute(attr);
-    if (value && CJK.test(value)) el.setAttribute(attr, translateText(value));
-  }
+  for (let child = el.firstChild; child; child = child.nextSibling) translateNode(child, noTr);
 }
 
 export function installTranslator(): () => void {
   applying = true;
   translateNode(document.body);
   applying = false;
+  /* v1.4.0：MutationObserver 回调按帧合并（rAF 批处理+节点去重），
+     删除旧版每 600ms 全页 textContent 扫描的兜底定时器——那是英文模式常驻卡顿源。 */
+  const pending = new Set<Node>();
+  let scheduled = false;
+  const flush = () => {
+    scheduled = false;
+    if (!pending.size) return;
+    applying = true;
+    try { for (const n of pending) if ((n as Node).isConnected !== false) translateNode(n); }
+    finally { pending.clear(); applying = false; }
+  };
   const observer = new MutationObserver((mutations) => {
     if (applying) return;
-    applying = true;
-    try {
-      for (const m of mutations) {
-        if (m.type === "characterData") translateNode(m.target);
-        else if (m.type === "attributes") translateNode(m.target);
-        else m.addedNodes.forEach((added) => translateNode(added));
-      }
-    } finally {
-      applying = false;
+    for (const m of mutations) {
+      if (m.type === "characterData" || m.type === "attributes") pending.add(m.target);
+      else m.addedNodes.forEach((added) => pending.add(added));
     }
+    /* 微任务批处理：rAF 在后台/省电模式会被节流，导致新弹窗长时间不翻译 */
+    if (pending.size && !scheduled) { scheduled = true; queueMicrotask(flush); }
   });
   observer.observe(document.body, {
     subtree: true, childList: true, characterData: true,
     attributes: true, attributeFilter: [...ATTRS],
   });
-  // 兜底清扫：切页签/开弹窗后新渲染的中文若未被观察器及时处理，周期性补译主内容与弹窗。
-  const sweep = window.setInterval(() => {
-    if (applying) return;
-    const roots = document.querySelectorAll("main, [role='dialog'], [role='status']");
-    let dirty = false;
-    roots.forEach((r) => { if (CJK.test(r.textContent ?? "")) dirty = true; });
-    if (!dirty) return;
-    applying = true;
-    try { roots.forEach((r) => translateNode(r)); } finally { applying = false; }
-  }, 600);
   (window as unknown as { __i18nMissing?: Set<string> }).__i18nMissing = i18nMissing;
-  return () => { observer.disconnect(); window.clearInterval(sweep); };
+  return () => { observer.disconnect(); pending.clear(); };
 }

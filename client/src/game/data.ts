@@ -410,25 +410,34 @@ export const LEGACY_ID_MAP: Record<number, number> = Object.fromEntries(
 );
 export const TOTAL_CHAINS = ALL_CHAINS.length;
 
-export const speciesById = (id: number): Species => SPECIES.find((s) => s.id === id) ?? SPECIES[0]!;
-export const chainOf = (sp: Species): Species[] => SPECIES.filter((s) => s.chainId === sp.chainId);
+/* 热路径索引：3739 形态下 find/filter 每次渲染被调用成百上千次，全部走 Map 缓存（v1.4.0 性能）。 */
+const SPECIES_BY_ID = new Map(SPECIES.map((s) => [s.id, s]));
+export const speciesById = (id: number): Species => SPECIES_BY_ID.get(id) ?? SPECIES[0]!;
+const CHAIN_CACHE = new Map<number, Species[]>();
+for (const s of SPECIES) { const list = CHAIN_CACHE.get(s.chainId); if (list) list.push(s); else CHAIN_CACHE.set(s.chainId, [s]); }
+for (const list of CHAIN_CACHE.values()) list.sort((a, b) => a.stage - b.stage);
+export const chainOf = (sp: Species): Species[] => CHAIN_CACHE.get(sp.chainId) ?? [sp];
+export const chainFinalOf = (chainId: number): Species => { const list = CHAIN_CACHE.get(chainId); return list?.[list.length - 1] ?? SPECIES[0]!; };
+export const chainFirstOf = (chainId: number): Species => CHAIN_CACHE.get(chainId)?.[0] ?? SPECIES[0]!;
 export const STARTER_IDS = [1, 13, 25]; // 焰尾狐 / 澜泡豚 / 芽芽鹿
 
 export function statsAt(sp: Species, level: number, star = 0, talent: "atk" | "def" | "spd" | null = null, rune = 0) {
   const k = level - 1;
   const starMult = 1 + star * 0.09;
   const runeMult = 1 + rune * 0.04;
+  /* v1.5.0 全数值×100：源头放大，血量/攻击/防御/速度/战力/伤害/治疗护盾同比例，
+     平衡与旧存档完全不变（存档只存等级星级，属性实时计算）。 */
   return {
-    maxHp: Math.round((sp.hp + k * (6 + sp.rarity + sp.stage * 2)) * starMult * runeMult),
-    atk: Math.round((sp.atk + k * (2 + sp.stage * 0.7)) * starMult * runeMult * (talent === "atk" ? 1.12 : 1)),
-    def: Math.round((sp.def + k * 1.6) * starMult * runeMult * (talent === "def" ? 1.14 : 1)),
-    spd: Math.round((sp.spd + k * 0.8) * (talent === "spd" ? 1.15 : 1)),
+    maxHp: Math.round((sp.hp + k * (6 + sp.rarity + sp.stage * 2)) * starMult * runeMult) * 100,
+    atk: Math.round((sp.atk + k * (2 + sp.stage * 0.7)) * starMult * runeMult * (talent === "atk" ? 1.12 : 1)) * 100,
+    def: Math.round((sp.def + k * 1.6) * starMult * runeMult * (talent === "def" ? 1.14 : 1)) * 100,
+    spd: Math.round((sp.spd + k * 0.8) * (talent === "spd" ? 1.15 : 1)) * 100,
   };
 }
 
 export function powerOf(sp: Species, level: number, star = 0, talent: "atk" | "def" | "spd" | null = null, rune = 0): number {
   const st = statsAt(sp, level, star, talent, rune);
-  return Math.round(st.maxHp * 0.55 + st.atk * 4.2 + st.def * 3.1 + st.spd * 2 + star * 60);
+  return Math.round(st.maxHp * 0.55 + st.atk * 4.2 + st.def * 3.1 + st.spd * 2 + star * 6000);
 }
 
 export function elementMult(atkEl: ElementId, defEl: ElementId): number {
@@ -443,38 +452,48 @@ export interface Region {
 }
 
 export const REGIONS: Region[] = [
-  { id: "forest", name: "青芽森林", desc: "阳光洒在嫩芽上，芽芽鹿在林间散步，草系精灵的故乡。", sky: ["#7ed6a5", "#e8fbe9"], ground: "#3d9b4f", bossChain: 8, baseLevel: 3, landmark: "🌳" },
-  { id: "mist", name: "迷雾沼泽", desc: "雾气终年不散，沼泽深处有幽光闪烁，草与暗交织的湿地。", sky: ["#5f8f7b", "#dcefe2"], ground: "#3f6b52", bossChain: 8, baseLevel: 5, landmark: "🌫️" },
-  { id: "court", name: "精灵王庭", desc: "世界树下王庭巍峨，花瓣雨中栖息着高贵的草光精灵。", sky: ["#a8e6a1", "#fffbe7"], ground: "#5da85e", bossChain: 8, baseLevel: 7, landmark: "👑" },
-  { id: "volcano", name: "熔火山脉", desc: "熔岩河缓缓流淌，焰尾狐在火山口玩耍，火系精灵的领地。", sky: ["#ff9a5c", "#ffe9d6"], ground: "#b34a2e", bossChain: 1, baseLevel: 9, landmark: "🌋" },
-  { id: "ash", name: "灰烬荒原", desc: "火山灰覆盖的焦土上，岩火精灵在余烬中重生。", sky: ["#c96f4a", "#f5e0d0"], ground: "#8a5a44", bossChain: 1, baseLevel: 11, landmark: "🔥" },
-  { id: "sea", name: "澜沧海域", desc: "碧波万顷，澜泡豚跃出水面画彩虹，水系精灵的乐园。", sky: ["#5ec8f2", "#e3f6fd"], ground: "#2e9e8b", bossChain: 7, baseLevel: 13, landmark: "🌊" },
-  { id: "coral", name: "珊瑚浅滩", desc: "五彩珊瑚与海草摇曳，水草精灵在浅滩嬉戏。", sky: ["#6fe3d4", "#eafff8"], ground: "#3fbfae", bossChain: 7, baseLevel: 15, landmark: "🪸" },
-  { id: "deepsea", name: "深海遗迹", desc: "沉没的古城在幽暗海底发光，水暗精灵守护着宝藏。", sky: ["#1d4e89", "#7fb8d9"], ground: "#24507a", bossChain: 7, baseLevel: 17, landmark: "🏛️" },
-  { id: "thunder", name: "雷鸣峡谷", desc: "雷云常年不散，闪电仓鼠在山顶充电，电系精灵的峡谷。", sky: ["#8e7cf0", "#efe9ff"], ground: "#6a5acd", bossChain: 23, baseLevel: 19, landmark: "⚡" },
-  { id: "storm", name: "风暴高原", desc: "狂风卷着雷电掠过高原，电风精灵在风暴眼中翱翔。", sky: ["#7a8fd9", "#e8ecff"], ground: "#5a6bb0", bossChain: 23, baseLevel: 21, landmark: "🌪️" },
-  { id: "ice", name: "极光冰原", desc: "万里雪原寂静无声，极光在夜空起舞，冰系精灵的冰原。", sky: ["#a8e6f5", "#ffffff"], ground: "#cfe6f2", bossChain: 18, baseLevel: 23, landmark: "❄️" },
-  { id: "peak", name: "雪山之巅", desc: "云海之上的雪峰，冰风精灵在绝壁间筑巢。", sky: ["#bfe9ff", "#ffffff"], ground: "#d9ecf7", bossChain: 18, baseLevel: 25, landmark: "🏔️" },
-  { id: "sky", name: "流风云海", desc: "浮空岛漂在云海之上，疾风在耳边呼啸，风系精灵的天空。", sky: ["#7fd4f7", "#eaf9ff"], ground: "#4db6ac", bossChain: 20, baseLevel: 27, landmark: "☁️" },
-  { id: "desert", name: "磐岩荒漠", desc: "黄沙掩埋着远古遗迹，磐岩龟在沙丘上沉睡，岩系精灵的荒漠。", sky: ["#f7c873", "#fff3d6"], ground: "#c98a4b", bossChain: 35, baseLevel: 29, landmark: "🏜️" },
-  { id: "oasis", name: "绿洲古城", desc: "沙海中的泉眼古城，岩水精灵守着驿站与商队。", sky: ["#f2d492", "#eafff2"], ground: "#b8934f", bossChain: 35, baseLevel: 31, landmark: "🌴" },
-  { id: "light", name: "圣光高原", desc: "圣光洒满高原，晨光鹿角间悬着小太阳，光系精灵的圣地。", sky: ["#ffe082", "#fffde7"], ground: "#d9b45b", bossChain: 27, baseLevel: 33, landmark: "☀️" },
-  { id: "dark", name: "幽冥深渊", desc: "紫雾弥漫的深渊，幽冥蝠在裂隙间穿梭，暗系精灵的领地。", sky: ["#2b2a6e", "#7c6bd9"], ground: "#4a4480", bossChain: 29, baseLevel: 35, landmark: "🌑" },
-  { id: "tomb", name: "亡者墓园", desc: "大陆尽头的古墓群，暗岩精灵在碑林间徘徊，终局之地。", sky: ["#3a3a5e", "#8a8ab0"], ground: "#4a4a66", bossChain: 29, baseLevel: 37, landmark: "⚰️" },
+  { id: "forest", name: "青芽森林", desc: "阳光洒在嫩芽上，芽芽鹿在林间散步，草系精灵的故乡。", sky: ["#7ed6a5", "#e8fbe9"], ground: "#3d9b4f", bossChain: 8, baseLevel: 3, landmark: "" },
+  { id: "mist", name: "迷雾沼泽", desc: "雾气终年不散，沼泽深处有幽光闪烁，草与暗交织的湿地。", sky: ["#5f8f7b", "#dcefe2"], ground: "#3f6b52", bossChain: 8, baseLevel: 5, landmark: "" },
+  { id: "court", name: "精灵王庭", desc: "世界树下王庭巍峨，花瓣雨中栖息着高贵的草光精灵。", sky: ["#a8e6a1", "#fffbe7"], ground: "#5da85e", bossChain: 8, baseLevel: 7, landmark: "" },
+  { id: "volcano", name: "熔火山脉", desc: "熔岩河缓缓流淌，焰尾狐在火山口玩耍，火系精灵的领地。", sky: ["#ff9a5c", "#ffe9d6"], ground: "#b34a2e", bossChain: 1, baseLevel: 9, landmark: "" },
+  { id: "ash", name: "灰烬荒原", desc: "火山灰覆盖的焦土上，岩火精灵在余烬中重生。", sky: ["#c96f4a", "#f5e0d0"], ground: "#8a5a44", bossChain: 1, baseLevel: 11, landmark: "" },
+  { id: "sea", name: "澜沧海域", desc: "碧波万顷，澜泡豚跃出水面画彩虹，水系精灵的乐园。", sky: ["#5ec8f2", "#e3f6fd"], ground: "#2e9e8b", bossChain: 7, baseLevel: 13, landmark: "" },
+  { id: "coral", name: "珊瑚浅滩", desc: "五彩珊瑚与海草摇曳，水草精灵在浅滩嬉戏。", sky: ["#6fe3d4", "#eafff8"], ground: "#3fbfae", bossChain: 7, baseLevel: 15, landmark: "" },
+  { id: "deepsea", name: "深海遗迹", desc: "沉没的古城在幽暗海底发光，水暗精灵守护着宝藏。", sky: ["#1d4e89", "#7fb8d9"], ground: "#24507a", bossChain: 7, baseLevel: 17, landmark: "" },
+  { id: "thunder", name: "雷鸣峡谷", desc: "雷云常年不散，闪电仓鼠在山顶充电，电系精灵的峡谷。", sky: ["#8e7cf0", "#efe9ff"], ground: "#6a5acd", bossChain: 23, baseLevel: 19, landmark: "" },
+  { id: "storm", name: "风暴高原", desc: "狂风卷着雷电掠过高原，电风精灵在风暴眼中翱翔。", sky: ["#7a8fd9", "#e8ecff"], ground: "#5a6bb0", bossChain: 23, baseLevel: 21, landmark: "" },
+  { id: "ice", name: "极光冰原", desc: "万里雪原寂静无声，极光在夜空起舞，冰系精灵的冰原。", sky: ["#a8e6f5", "#ffffff"], ground: "#cfe6f2", bossChain: 18, baseLevel: 23, landmark: "" },
+  { id: "peak", name: "雪山之巅", desc: "云海之上的雪峰，冰风精灵在绝壁间筑巢。", sky: ["#bfe9ff", "#ffffff"], ground: "#d9ecf7", bossChain: 18, baseLevel: 25, landmark: "" },
+  { id: "sky", name: "流风云海", desc: "浮空岛漂在云海之上，疾风在耳边呼啸，风系精灵的天空。", sky: ["#7fd4f7", "#eaf9ff"], ground: "#4db6ac", bossChain: 20, baseLevel: 27, landmark: "" },
+  { id: "desert", name: "磐岩荒漠", desc: "黄沙掩埋着远古遗迹，磐岩龟在沙丘上沉睡，岩系精灵的荒漠。", sky: ["#f7c873", "#fff3d6"], ground: "#c98a4b", bossChain: 35, baseLevel: 29, landmark: "" },
+  { id: "oasis", name: "绿洲古城", desc: "沙海中的泉眼古城，岩水精灵守着驿站与商队。", sky: ["#f2d492", "#eafff2"], ground: "#b8934f", bossChain: 35, baseLevel: 31, landmark: "" },
+  { id: "light", name: "圣光高原", desc: "圣光洒满高原，晨光鹿角间悬着小太阳，光系精灵的圣地。", sky: ["#ffe082", "#fffde7"], ground: "#d9b45b", bossChain: 27, baseLevel: 33, landmark: "" },
+  { id: "dark", name: "幽冥深渊", desc: "紫雾弥漫的深渊，幽冥蝠在裂隙间穿梭，暗系精灵的领地。", sky: ["#2b2a6e", "#7c6bd9"], ground: "#4a4480", bossChain: 29, baseLevel: 35, landmark: "" },
+  { id: "tomb", name: "亡者墓园", desc: "大陆尽头的古墓群，暗岩精灵在碑林间徘徊，终局之地。", sky: ["#3a3a5e", "#8a8ab0"], ground: "#4a4a66", bossChain: 29, baseLevel: 37, landmark: "" },
 ];
 
 /** 某区域野外可遇到的精灵：初始形态为主，二阶稀有出现，超级形态只能靠养成。 */
+const STAR_CHAIN_SET = new Set(STAR_CHAINS);
+const POOL_CACHE = new Map<string, Species[]>();
+function cachedPool(key: string, build: () => Species[]): Species[] {
+  let hit = POOL_CACHE.get(key);
+  if (!hit) { hit = build(); POOL_CACHE.set(key, hit); }
+  return hit;
+}
 export function regionPool(regionIndex: number): Species[] {
   // 传说（rarity 5）不进普通野外池：只能靠传说试炼/深处偶遇获得
-  return SPECIES.filter((s) => s.habitat === regionIndex && s.stage === 0 && s.rarity < 5 && !STAR_CHAINS.includes(s.chainId));
+  return cachedPool(`pool-${regionIndex}`, () =>
+    SPECIES.filter((s) => s.habitat === regionIndex && s.stage === 0 && s.rarity < 5 && !STAR_CHAIN_SET.has(s.chainId)));
 }
 export function regionRarePool(regionIndex: number): Species[] {
   // 二阶段形态稀有出现；2 阶段链的成熟形态是终局形态，只能靠进化获得，不进野外池
-  return SPECIES.filter((s) => s.habitat === regionIndex && s.stage === 1 && !s.isFinal && s.rarity < 5 && !STAR_CHAINS.includes(s.chainId));
+  return cachedPool(`rare-${regionIndex}`, () =>
+    SPECIES.filter((s) => s.habitat === regionIndex && s.stage === 1 && !s.isFinal && s.rarity < 5 && !STAR_CHAIN_SET.has(s.chainId)));
 }
 /** 本地区栖息的非明星传说链（初始形态），传说试炼与碎片的目标。 */
 export function regionLegends(regionIndex: number): Species[] {
-  return SPECIES.filter((s) => s.habitat === regionIndex && s.stage === 0 && s.rarity === 5 && !STAR_CHAINS.includes(s.chainId));
+  return cachedPool(`legend-${regionIndex}`, () =>
+    SPECIES.filter((s) => s.habitat === regionIndex && s.stage === 0 && s.rarity === 5 && !STAR_CHAIN_SET.has(s.chainId)));
 }
 
 /** 每地区 Boss = 本地区野外池中稀有度最高的进化链（超级形态镇守），与精灵分布永远一致。 */
@@ -510,9 +529,63 @@ export function stageRewards(stage: Stage) {
 export function habitatName(sp: Species): string {
   if (sp.id >= 10000) return "合体祭坛";
   if (STAR_CHAINS.includes(sp.chainId)) return "明星圣殿";
-  return REGIONS[sp.habitat]?.name ?? "未知";
+  const r = REGIONS[sp.habitat];
+  if (!r) return "未知";
+  return `${r.name} · ${subAreaOf(sp).name}`;
+}
+
+/** 子地域：每地区 4 个子域，精灵按进化链稳定分布在不同子域（图鉴栖息地精确到子域）。 */
+export interface SubArea { name: string; icon: string; levelBonus: number; reward: string; tier: string; danger: string }
+const SUB_AREA_NAMES: Record<string, [string, string][]> = {
+  forest: [["林间空地",""],["古树洞",""],["清溪岸边",""],["蘑菇圈",""]],
+  mist: [["雾桥",""],["幽光沼心",""],["芦苇荡",""],["沉船残骸",""]],
+  court: [["花瓣广场",""],["世界树根",""],["王庭回廊",""],["晨光花园",""]],
+  volcano: [["熔岩河岸",""],["火山口",""],["黑曜石林",""],["温泉泉眼",""]],
+  ash: [["余烬平原",""],["焦土裂谷",""],["灰烬哨塔",""],["重生草甸",""]],
+  sea: [["彩虹海面",""],["珊瑚礁群",""],["沉船湾",""],["灯塔礁",""]],
+  coral: [["珊瑚花园",""],["海草草原",""],["贝壳沙滩",""],["潮汐池",""]],
+  deepsea: [["沉没广场",""],["发光海沟",""],["古城宝库",""],["鲸落之地",""]],
+  thunder: [["充电山顶",""],["雷云峡口",""],["避雷石林",""],["电弧瀑布",""]],
+  storm: [["风暴眼",""],["高原哨站",""],["雷羽崖",""],["疾风草原",""]],
+  ice: [["极光雪原",""],["冰晶湖",""],["雪兔丘陵",""],["冰宫遗迹",""]],
+  peak: [["云海绝壁",""],["冰风巢穴",""],["雪莲峰顶",""],["极光天台",""]],
+  sky: [["浮空岛群",""],["云海瀑布",""],["疾风航道",""],["星桥",""]],
+  desert: [["黄沙遗迹",""],["磐岩山丘",""],["化石谷",""],["沙暴眼",""]],
+  oasis: [["泉眼古城",""],["商队驿站",""],["椰枣林",""],["古井广场",""]],
+  light: [["圣光祭坛",""],["晨光草甸",""],["光羽林",""],["圣泉",""]],
+  dark: [["紫雾裂隙",""],["幽冥洞窟",""],["暗影祭坛",""],["深渊之眼",""]],
+  tomb: [["碑林墓园",""],["古墓入口",""],["亡者回廊",""],["终局之门",""]],
+};
+export function subAreasOf(regionIndex: number): SubArea[] {
+  const r = REGIONS[regionIndex];
+  const names = (r && SUB_AREA_NAMES[r.id]) || [["东部",""],["南部",""],["西部",""],["深处",""]];
+  return names.map(([name, icon], i) => ({
+    name, icon, levelBonus: [-2, 0, 3, 6][i]!,
+    tier: ["低级聚集地", "中级聚集地", "高级聚集地", "危险深处"][i]!,
+    danger: ["★☆☆☆ 安全", "★★☆☆ 适中", "★★★☆ 危险", "★★★★ 极危险"][i]!,
+    reward: ["普通精灵聚集 · 金币/糖果常见", "普通精灵聚集 · 进化石概率↑", "稀有精灵聚集 · 稀有概率↑", "史诗精灵聚集 · 闪光概率↑"][i]!,
+  }));
+}
+/** 精灵所在子域：按稀有度分聚集地——普通精灵在低/中级聚集地，
+ *  稀有精灵在高级聚集地，史诗精灵只在危险深处（高级区稀有精灵多）。 */
+export function subAreaIndexOf(sp: Species): number {
+  if (sp.rarity >= 4) return 3;
+  if (sp.rarity === 3) return 2;
+  const chains = regionChains(sp.habitat);
+  const i = chains.indexOf(sp.chainId);
+  return i < 0 ? 0 : i % 2;
+}
+export function subAreaOf(sp: Species): SubArea {
+  return subAreasOf(sp.habitat)[subAreaIndexOf(sp)]!;
+}
+/** 某子域分布的精灵（初始形态，可捕捉）。 */
+export function subAreaPool(regionIndex: number, sub: number): Species[] {
+  return regionPool(regionIndex).filter((sp) => subAreaIndexOf(sp) === sub);
 }
 /** 某地区可捕捉的进化链（初始形态）数量与名单，供地图收集进度。 */
+const REGION_CHAINS_CACHE = new Map<number, number[]>();
 export function regionChains(regionIndex: number): number[] {
-  return [...new Set(regionPool(regionIndex).map((s) => s.chainId))];
+  let hit = REGION_CHAINS_CACHE.get(regionIndex);
+  if (!hit) { hit = [...new Set(regionPool(regionIndex).map((s) => s.chainId))]; REGION_CHAINS_CACHE.set(regionIndex, hit); }
+  return hit;
 }

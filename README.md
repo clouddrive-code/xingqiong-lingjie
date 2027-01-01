@@ -13,7 +13,7 @@
 [![Cloudflare Pages](https://img.shields.io/badge/Cloudflare-Pages-F38020?logo=cloudflare&logoColor=white)](https://developers.cloudflare.com/pages/)
 [![React](https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=black)](https://react.dev/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6?logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
-![Version](https://img.shields.io/badge/version-v1.2.0-blue)
+![Version](https://img.shields.io/badge/version-v1.5.5-blue)
 
 </div>
 
@@ -64,4 +64,13 @@ docs/                     展示网页（GitHub Pages）与数据说明
 
 ## 版本
 
-当前版本 **v1.2.0**：新增合体技系统（双人 105 组 / 三人 47 组 / 五人 6 组）与 90 只合体精灵，图鉴总形态 3739。
+当前版本 **v1.5.5**。
+
+- v1.5.5 形象与服装贴合：四种训练师素体（亚洲/欧洲 × 少年/少女）× 四肤色，48 件服装全替换并逐件锚点校准
+- v1.5.4 真穿戴服装 + 竞技场段位赛
+- v1.5.3 主城减负：一屏广场 + 建筑窗口，全游戏专属图标图集
+- v1.5.2 明星专属背景：30 只明星每只一张独立场景图
+- v1.4.0 Bug 修复 + 性能 + 战斗清晰化
+- v1.3.0 战场舞台：立绘直接站在场景地面光圈上
+- v1.2.1 左右对战
+- v1.2.0 合体技系统（双人 105 组 / 三人 47 组 / 五人 6 组）与 90 只合体精灵，图鉴总形态 3739

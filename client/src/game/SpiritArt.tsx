@@ -1,5 +1,6 @@
+import { memo } from "react";
 import type { Species } from "./data";
-import { ELEMENTS } from "./data";
+import { ELEMENTS, STAR_CHAINS } from "./data";
 import startersSheet from "../assets/spirits-starters.webp";
 import starsLightSheet from "../assets/spirits-stars-light.webp";
 import starsDarkSheet from "../assets/spirits-stars-dark.webp";
@@ -194,18 +195,25 @@ function cellOf(sp: Species): Cell | null {
   return at(ordinarySheet, 5, 5, oi);
 }
 
-/** 超级进化称号前缀（原创），如「焰皇 · 九曜天狐」。 */
+/** 专属称号前缀（原创），如「焰皇 · 九曜天狐」。
+ *  v1.5.0 修：只有明星链与传说（rarity 5）究极形态才有专属称号；
+ *  普通/稀有/史诗精灵进化只显示新名字，不再个个提示 XX帝/XX君。 */
 export const STAGE_TITLE: Record<string, string> = {
   fire: "焰皇", water: "沧澜君", grass: "森罗主", electric: "雷霆帝", ice: "霜华帝",
   wind: "御风君", light: "曜光主", dark: "永夜君", rock: "镇岳帝",
 };
 export const titledName = (sp: Species): string =>
-  sp.superForm ? `${STAGE_TITLE[sp.el] ?? "神"} · ${sp.name}` : sp.name;
+  sp.isFinal && (STAR_CHAINS.includes(sp.chainId) || sp.rarity === 5)
+    ? `${STAGE_TITLE[sp.el] ?? "神"} · ${sp.name}`
+    : sp.name;
 
-export function SpiritArt({ sp, size = 96, silhouette = false, fluid = false, variant = "card" }: {
+export const SpiritArt = memo(function SpiritArt({ sp, size = 96, silhouette = false, fluid = false, variant = "card", eager = false }: {
   sp: Species; size?: number; silhouette?: boolean; fluid?: boolean;
-  /** full = 全身站姿立绘（无头像框、脚下光圈、边缘融入场景）；card = 竖版全身卡面（头到脚完整） */
-  variant?: "full" | "card";
+  /** full = 全身站姿立绘（无头像框、脚下光圈、边缘融入场景）；card = 竖版全身卡面（头到脚完整）；
+      avatar = 方形头部特写（技能横幅头像，主体放大居中） */
+  variant?: "full" | "card" | "avatar";
+  /** 战斗/特写等首屏关键立绘立即加载，其余懒加载+异步解码防卡顿 */
+  eager?: boolean;
 }) {
   const cell = cellOf(sp);
   const el = ELEMENTS[sp.el].color;
@@ -215,66 +223,78 @@ export function SpiritArt({ sp, size = 96, silhouette = false, fluid = false, va
   const sharedArt = sp.chainId >= 54 && sp.id < 10000 && !STAGE_ART_MAP[sp.id];
   const artStage = sp.stage === 0 ? 0 : sp.isFinal ? 2 : 1;
   const zoom = whaleFocus ? 1.06 : sharedArt ? [0.84, 0.96, 1.1][artStage]! : 0.98;
+  /* 安全裁切（v1.4.0 修头像漏图）：旧版用 transform scale(zoom<1) 缩小整张图集，
+     邻格内容从边缘露进来（初级进化最明显）。新版裁切窗口严格内缩在格内：
+     窗口占格比例 crop=0.90/zoom（幼年 0.96 更小主体、终局 0.82 更大主体），
+     窗口四边距格边至少 1.5% 格宽，任何缩放都露不出邻格。 */
+  const crop = variant === "avatar" ? 0.58 : Math.min(0.96, Math.max(0.78, 0.9 / zoom));
+  const inset = 0.015;
+  const clampWin = (center: number, cellStart: number) =>
+    Math.min(cellStart + 1 - crop - inset, Math.max(cellStart + inset, center - crop / 2));
   const filter = silhouette
     ? "grayscale(1) brightness(.52) contrast(1.15)"
     : sp.superForm ? "saturate(1.12) brightness(1.05)" : "saturate(1.06)";
   const frame = silhouette ? "rgba(160,165,210,.5)"
     : sp.superForm ? "#ffd54f" : sp.rarity >= 5 ? "rgba(255,213,79,.9)" : `${el}cc`;
   const img = cell ? (
-    <img src={cell.src} alt="" aria-hidden draggable={false}
+    <img src={cell.src} alt=""aria-hidden draggable={false}
+      loading={eager ? "eager" : "lazy"} decoding="async"
       className="pointer-events-none absolute max-w-none select-none"
       style={{
-        width: `${cell.cols * 100}%`, height: `${cell.rows * 100}%`,
-        left: `${-cell.col * 100}%`, top: `${-cell.row * 100}%`,
-        transform: `scale(${zoom})`,
-        transformOrigin: `${((cell.col + 0.5) / cell.cols) * 100}% ${((cell.row + (whaleFocus ? 0.68 : 0.5)) / cell.rows) * 100}%`,
+        width: `${(cell.cols / crop) * 100}%`, height: `${(cell.rows / crop) * 100}%`,
+        left: `${(-clampWin(cell.col + 0.5, cell.col) / crop) * 100}%`,
+        top: `${(-clampWin(cell.row + (variant === "avatar" ? 0.34 : whaleFocus ? 0.62 : 0.5), cell.row) / crop) * 100}%`,
         filter,
       }} />
   ) : (
     <span aria-hidden className="absolute inset-0 flex flex-col items-center justify-center gap-1"
       style={{ background: `radial-gradient(circle at 50% 38%, ${el}66, rgba(16,20,52,.92) 72%)`, filter }}>
       <span className="flex items-center justify-center rounded-full font-black text-white"
-        style={{ width: "46%", aspectRatio: "1/1", background: `linear-gradient(160deg, ${el}, ${el}88)`, fontSize: Math.max(14, size * 0.3), boxShadow: `0 0 24px ${el}aa` }}>
+        style={{ width: "46%", height: 0, paddingTop: "46%", background: `linear-gradient(160deg, ${el}, ${el}88)`, fontSize: Math.max(14, size * 0.3), boxShadow: `0 0 24px ${el}aa` }}>
         {ELEMENTS[sp.el].label}
       </span>
-      <span className="px-1 text-center font-black text-white/85" style={{ fontSize: Math.max(9, size * 0.12) }}>{sp.humanoid ? "类人形" : "精灵"}立绘待补</span>
+      <span className="px-1 text-center font-black text-white/85"style={{ fontSize: Math.max(9, size * 0.12) }}>{sp.humanoid ? "类人形" : "精灵"}立绘待补</span>
     </span>
   );
   if (variant === "full") {
     // 全身站姿：整格立绘完整呈现（头顶到脚底/尾尖），边缘羽化融入场景，脚下元素光圈+影子
     return (
-      <span role="img" aria-label={silhouette ? "未收集的精灵剪影" : `${sp.name}全身立绘`}
+      <span role="img"aria-label={silhouette ? "未收集的精灵剪影" : `${sp.name}全身立绘`}
         className="relative block shrink-0"
-        style={{ width: fluid ? "100%" : size, height: fluid ? undefined : Math.round(size * 1.22), aspectRatio: fluid ? "5 / 6" : undefined }}>
+        style={fluid
+          ? { width: "100%", height: 0, paddingTop: "120%" }
+          : { width: size, height: Math.round(size * 1.22) }}>
         <span aria-hidden className="pointer-events-none absolute left-1/2 -translate-x-1/2 rounded-[50%]"
           style={{ bottom: "1%", width: "86%", height: "13%",
             background: `radial-gradient(ellipse at center, ${el}88 0%, ${el}33 55%, transparent 75%)`,
             boxShadow: `inset 0 0 0 2px ${el}66`, filter: "blur(.4px)" }} />
         <span aria-hidden className="pointer-events-none absolute left-1/2 -translate-x-1/2 rounded-[50%]"
           style={{ bottom: "3.5%", width: "62%", height: "7%", background: "rgba(5,8,30,.55)", filter: "blur(5px)" }} />
-        <span className="absolute left-1/2 overflow-hidden"
-          style={{ width: "104%", aspectRatio: "1 / 1", bottom: "4%", transform: "translateX(-50%)",
-            WebkitMaskImage: "radial-gradient(ellipse 82% 78% at 50% 48%, black 68%, transparent 97%)",
-            maskImage: "radial-gradient(ellipse 82% 78% at 50% 48%, black 68%, transparent 97%)" }}>
+        <span className="art-feather absolute left-1/2 overflow-hidden"
+          style={fluid
+            ? { width: "108%", height: 0, paddingTop: "108%", bottom: "3%", transform: "translateX(-50%)" }
+            : { width: Math.round(size * 1.08), height: Math.round(size * 1.08), bottom: "3%", transform: "translateX(-50%)" }}>
           {img}
         </span>
         {!silhouette && sp.superForm && (
           <>
-            <span aria-hidden className="star-twinkle pointer-events-none absolute left-[4%] top-[4%] text-[#ffe9a8]" style={{ fontSize: Math.max(11, size * 0.15), textShadow: "0 0 8px rgba(255,213,79,.95)" }}>✦</span>
-            <span aria-hidden className="star-twinkle pointer-events-none absolute bottom-[16%] right-[3%] text-white" style={{ fontSize: Math.max(9, size * 0.11), animationDelay: ".7s", textShadow: "0 0 8px rgba(255,255,255,.9)" }}>✦</span>
+            <span aria-hidden className="star-twinkle pointer-events-none absolute left-[4%] top-[4%] text-[#ffe9a8]"style={{ fontSize: Math.max(11, size * 0.15), textShadow: "0 0 8px rgba(255,213,79,.95)" }}></span>
+            <span aria-hidden className="star-twinkle pointer-events-none absolute bottom-[16%] right-[3%] text-white"style={{ fontSize: Math.max(9, size * 0.11), animationDelay: ".7s", textShadow: "0 0 8px rgba(255,255,255,.9)" }}></span>
           </>
         )}
       </span>
     );
   }
-  // 竖版全身卡面：高度方向完整展示头到脚，两侧轻裁背景，稀有度边框分级
+  // 竖版全身卡面 / 方形头像特写：不用 aspect-ratio（老安卓 WebView 不支持会塌陷消失），
+  // 固定尺寸给明确宽高，流式用 padding-top 撑高，内层方框边长明确计算。
+  const cardH = variant === "avatar" ? size : Math.round(size * 1.25);
   return (
-    <span role="img" aria-label={silhouette ? "未收集的精灵剪影" : `${sp.name}全身立绘`}
+    <span role="img"aria-label={silhouette ? "未收集的精灵剪影" : `${sp.name}全身立绘`}
       className="relative block shrink-0 overflow-hidden"
       style={{
         width: fluid ? "100%" : size,
-        height: fluid ? undefined : Math.round(size * 1.25),
-        aspectRatio: fluid ? "4 / 5" : undefined,
+        height: fluid ? 0 : cardH,
+        paddingTop: fluid ? (variant === "avatar" ? "100%" : "125%") : undefined,
         borderRadius: fluid || size >= 100 ? 18 : Math.max(8, Math.round(size * 0.2)),
         border: `${size >= 60 || fluid ? 2 : 1.5}px solid ${frame}`,
         background: `linear-gradient(180deg, ${el}33, #141a44 78%)`,
@@ -282,10 +302,13 @@ export function SpiritArt({ sp, size = 96, silhouette = false, fluid = false, va
           : sp.superForm ? `0 0 0 2px rgba(20,26,68,.55), 0 10px 26px rgba(0,0,0,.5), 0 0 ${Math.round(size * 0.3)}px ${el}99`
           : `0 8px 20px rgba(0,0,0,.42), 0 0 ${Math.round(size * 0.15)}px ${el}55`,
       }}>
-      <span className="absolute top-0 overflow-hidden" style={{ height: "100%", aspectRatio: "1 / 1", left: "50%", transform: "translateX(-50%)" }}>
+      <span className="absolute top-0 overflow-hidden"
+        style={fluid
+          ? { width: variant === "avatar" ? "100%" : "125%", height: 0, paddingTop: variant === "avatar" ? "100%" : "125%", left: "50%", transform: "translateX(-50%)" }
+          : { width: cardH, height: cardH, left: "50%", transform: "translateX(-50%)" }}>
         {img}
       </span>
-      {silhouette && <span aria-hidden className="pointer-events-none absolute inset-0" style={{ background: "linear-gradient(180deg,rgba(10,12,40,.12),rgba(10,12,40,.42))" }} />}
+      {silhouette && <span aria-hidden className="pointer-events-none absolute inset-0"style={{ background: "linear-gradient(180deg,rgba(10,12,40,.12),rgba(10,12,40,.42))" }} />}
       {!silhouette && stage >= 1 && (
         <span aria-hidden className="pointer-events-none absolute inset-0"
           style={{ background: sp.superForm
@@ -293,8 +316,8 @@ export function SpiritArt({ sp, size = 96, silhouette = false, fluid = false, va
             : `radial-gradient(circle at 50% 45%, transparent 62%, ${el}26 100%)` }} />
       )}
       {!silhouette && sp.superForm && size >= 52 && (
-        <span aria-hidden className="star-twinkle pointer-events-none absolute left-[7%] top-[5%] text-[#ffe9a8]" style={{ fontSize: Math.max(10, size * 0.15), textShadow: "0 0 8px rgba(255,213,79,.95)" }}>✦</span>
+        <span aria-hidden className="star-twinkle pointer-events-none absolute left-[7%] top-[5%] text-[#ffe9a8]"style={{ fontSize: Math.max(10, size * 0.15), textShadow: "0 0 8px rgba(255,213,79,.95)" }}></span>
       )}
     </span>
   );
-}
+});
