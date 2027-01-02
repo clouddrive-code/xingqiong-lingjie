@@ -85,6 +85,87 @@ import arenaBadge4 from "./assets/arena-badge-4.webp";
 import arenaBadge5 from "./assets/arena-badge-5.webp";
 import arenaBadge6 from "./assets/arena-badge-6.webp";
 import arenaBadge7 from "./assets/arena-badge-7.webp";
+import fitBoardButterfly from "./assets/wearfit-board-butterfly.webp";
+import fitBoardDragon from "./assets/wearfit-board-dragon.webp";
+import fitBoardFlame from "./assets/wearfit-board-flame.webp";
+import fitBoardIce from "./assets/wearfit-board-ice.webp";
+import fitBoardSkate from "./assets/wearfit-board-skate.webp";
+import fitBoardSurf from "./assets/wearfit-board-surf.webp";
+import fitBoardWings from "./assets/wearfit-board-wings.webp";
+import fitBottomBlack from "./assets/wearfit-bottom-black.webp";
+import fitBottomIceskirt from "./assets/wearfit-bottom-iceskirt.webp";
+import fitBottomJeans from "./assets/wearfit-bottom-jeans.webp";
+import fitBottomPlaidpants from "./assets/wearfit-bottom-plaidpants.webp";
+import fitBottomPlaidskirt from "./assets/wearfit-bottom-plaidskirt.webp";
+import fitBottomSkirt from "./assets/wearfit-bottom-skirt.webp";
+import fitEyesGoggles from "./assets/wearfit-eyes-goggles.webp";
+import fitEyesHeart from "./assets/wearfit-eyes-heart.webp";
+import fitEyesMonocle from "./assets/wearfit-eyes-monocle.webp";
+import fitEyesRound from "./assets/wearfit-eyes-round.webp";
+import fitEyesStar from "./assets/wearfit-eyes-star.webp";
+import fitEyesSun from "./assets/wearfit-eyes-sun.webp";
+import fitHatCap from "./assets/wearfit-hat-cap.webp";
+import fitHatCat from "./assets/wearfit-hat-cat.webp";
+import fitHatCrown from "./assets/wearfit-hat-crown.webp";
+import fitHatFlamehelm from "./assets/wearfit-hat-flamehelm.webp";
+import fitHatIcecrown from "./assets/wearfit-hat-icecrown.webp";
+import fitHatKnight from "./assets/wearfit-hat-knight.webp";
+import fitHatPirate from "./assets/wearfit-hat-pirate.webp";
+import fitHatSakura from "./assets/wearfit-hat-sakura.webp";
+import fitHatSilverwig from "./assets/wearfit-hat-silverwig.webp";
+import fitHatWig from "./assets/wearfit-hat-wig.webp";
+import fitHatWitch from "./assets/wearfit-hat-witch.webp";
+import fitHatWizard from "./assets/wearfit-hat-wizard.webp";
+import fitShoesBoots from "./assets/wearfit-shoes-boots.webp";
+import fitShoesCanvas from "./assets/wearfit-shoes-canvas.webp";
+import fitShoesCrystal from "./assets/wearfit-shoes-crystal.webp";
+import fitShoesFlameboots from "./assets/wearfit-shoes-flameboots.webp";
+import fitShoesRun from "./assets/wearfit-shoes-run.webp";
+import fitShoesSnow from "./assets/wearfit-shoes-snow.webp";
+import fitTopArmor from "./assets/wearfit-top-armor.webp";
+import fitTopDress from "./assets/wearfit-top-dress.webp";
+import fitTopHoodie from "./assets/wearfit-top-hoodie.webp";
+import fitTopIcegown from "./assets/wearfit-top-icegown.webp";
+import fitTopKimono from "./assets/wearfit-top-kimono.webp";
+import fitTopKnight from "./assets/wearfit-top-knight.webp";
+import fitTopLava from "./assets/wearfit-top-lava.webp";
+import fitTopMage from "./assets/wearfit-top-mage.webp";
+import fitTopPanda from "./assets/wearfit-top-panda.webp";
+import fitTopPirate from "./assets/wearfit-top-pirate.webp";
+import fitTopSailor from "./assets/wearfit-top-sailor.webp";
+import hairFrontAsiaBoy from "./assets/hairfront-asia-boy.webp";
+import handsAsiaBoyNatural from "./assets/hands-asia-boy-natural.webp";
+import handsAsiaBoyFair from "./assets/hands-asia-boy-fair.webp";
+import handsAsiaBoyWheat from "./assets/hands-asia-boy-wheat.webp";
+import handsAsiaBoyDeep from "./assets/hands-asia-boy-deep.webp";
+import hairFrontAsiaGirl from "./assets/hairfront-asia-girl.webp";
+import handsAsiaGirlNatural from "./assets/hands-asia-girl-natural.webp";
+import handsAsiaGirlFair from "./assets/hands-asia-girl-fair.webp";
+import handsAsiaGirlWheat from "./assets/hands-asia-girl-wheat.webp";
+import handsAsiaGirlDeep from "./assets/hands-asia-girl-deep.webp";
+import hairFrontEuroBoy from "./assets/hairfront-euro-boy.webp";
+import handsEuroBoyNatural from "./assets/hands-euro-boy-natural.webp";
+import handsEuroBoyFair from "./assets/hands-euro-boy-fair.webp";
+import handsEuroBoyWheat from "./assets/hands-euro-boy-wheat.webp";
+import handsEuroBoyDeep from "./assets/hands-euro-boy-deep.webp";
+import hairFrontEuroGirl from "./assets/hairfront-euro-girl.webp";
+import handsEuroGirlNatural from "./assets/hands-euro-girl-natural.webp";
+import handsEuroGirlFair from "./assets/hands-euro-girl-fair.webp";
+import handsEuroGirlWheat from "./assets/hands-euro-girl-wheat.webp";
+import handsEuroGirlDeep from "./assets/hands-euro-girl-deep.webp";
+import furnBed from "./assets/furn-bed.webp";
+import furnRug from "./assets/furn-rug.webp";
+import furnLamp from "./assets/furn-lamp.webp";
+import furnGarden from "./assets/furn-garden.webp";
+import furnGym from "./assets/furn-gym.webp";
+import furnOnsen from "./assets/furn-onsen.webp";
+import furnFountain from "./assets/furn-fountain.webp";
+import furnTreehouse from "./assets/furn-treehouse.webp";
+import furnObservatory from "./assets/furn-observatory.webp";
+import furnPalace from "./assets/furn-palace.webp";
+import starTierContemporary from "./assets/star-tier-contemporary.webp";
+import starTierAncient from "./assets/star-tier-ancient.webp";
+import starTierSupreme from "./assets/star-tier-supreme.webp";
 import bgForest from "./assets/bg-forest.webp";
 import bgVolcano from "./assets/bg-volcano.webp";
 import bgLake from "./assets/bg-lake.webp";
@@ -119,6 +200,8 @@ interface GameState {
   trainer: string;
   playerLevel: number; playerExp: number;
   gold: number; gems: number; energy: number; lastEnergyAt: number;
+  /** 体力无限标记：仅特定存档拥有，新存档默认无（体力正常上限/恢复/消耗） */
+  energyInfinite?: boolean;
   owned: Owned[]; team: (string | null)[];
   cleared: string[]; dexCaught: number[]; dexSeen: number[];
   bag: { ball: number; superBall: number; legendBall: number; candy: number; stone: number; potion: number; shards: number; gift: number; saintStone: number };
@@ -157,10 +240,33 @@ interface GameState {
   training: string[]; furniture: string[]; homeBg: string; ownedBgs: string[]; homeSettleAt: number; titleTier: number; interact: { date: string; count: number; mood: number }; outfit: Record<string, string>; ownedOutfit: string[];
   /** v1.5.4 竞技场段位淘汰赛 */
   arena: ArenaState;
+  /** v1.5.8 家园房间家具自由摆放位置（百分比坐标） */
+  furniturePos: Record<string, { x: number; y: number }>;
+  /** v1.5.8 主线故事：当前章节(地区序号,18=完结) / 已领取任务 / 已读对话 */
+  story: { chapter: number; claimed: string[]; seen: string[] };
+  /** v1.5.8 试炼塔本地纪录与每日扫荡 */
+  towerBest: number; towerSweepDate: string;
 }
 type Tab = "home" | "map" | "team" | "spirits" | "stars" | "town";
 
 const todayStr = () => { const d = new Date(); return `${d.getFullYear()}-${d.getMonth() + 1}-${d.getDate()}`; };
+/* v1.5.8 体力正常化：上限120，每5分钟恢复1点；地区关卡6/守护者8/野外4/副本10/试炼塔6，
+   竞技场/称号/明星挑战不耗体力。仅带 energyInfinite 标记的存档无限体力。 */
+const ENERGY_MAX = 120;
+const ENERGY_REGEN_MS = 5 * 60 * 1000;
+const energyCostOf = (stage: Stage): number => {
+  if (stage.energy > 0) return stage.energy;
+  if (stage.id.startsWith("wild-")) return 4;
+  if (stage.id.startsWith("tower-")) return 6;
+  if (STAGES.some((x) => x.id === stage.id)) return stage.isBoss ? 8 : 6;
+  return 0;
+};
+const regenEnergy = (g: GameState, now = Date.now()): GameState => {
+  if (g.energyInfinite || g.energy >= ENERGY_MAX) return { ...g, lastEnergyAt: now };
+  const gained = Math.floor((now - (g.lastEnergyAt || now)) / ENERGY_REGEN_MS);
+  if (gained <= 0) return g;
+  return { ...g, energy: Math.min(ENERGY_MAX, g.energy + gained), lastEnergyAt: (g.lastEnergyAt || now) + gained * ENERGY_REGEN_MS };
+};
 const uid = () => Math.random().toString(36).slice(2, 10);
 /* v1.5.0 升级节奏重标：经验需求提高，50 后陡增，圣阶 100-150 终局长线 */
 const expNeed = (level: number) => Math.round(
@@ -190,6 +296,58 @@ const titleStageOf = (tier: number): Stage & { poolIds: number[] } => ({
   recommendPower: Math.round(powerOf(SPECIES[10]!, tier * 10 + 3) * Math.min(7, 4 + tier) * 0.72),
   poolIds: SPECIES.filter((x) => x.isFinal && x.rarity >= 4).slice(tier * 3, tier * 3 + 7).map((x) => x.id),
 });
+/* v1.5.8 称号试炼首通奖励（预览与发放共用同一常量，保证一致） */
+const titleRewardOf = (tier: number) => ({
+  gold: 1000 * tier, gems: 10 * tier, candy: 5 * tier,
+  stone: tier >= 5 ? 1 : 0, saintStone: tier >= 8 ? 1 : 0, legendBall: tier >= 10 ? 1 : 0,
+});
+/* v1.5.8 日常副本奖励梯度（预览与结算共用） */
+const DUNGEON_TIERS = [
+  { diff: "普通", lv: 18, size: 4, gold: 120, candy: 2, shards: 0 },
+  { diff: "困难", lv: 45, size: 5, gold: 420, candy: 5, shards: 8 },
+  { diff: "噩梦", lv: 75, size: 6, gold: 1100, candy: 10, shards: 20 },
+  { diff: "圣阶", lv: 110, size: 7, gold: 2600, candy: 18, shards: 40 },
+] as const;
+/* v1.5.8 试炼塔守关阵容：按层确定性轮换高稀有终局精灵，预览与实战一致 */
+const towerPoolOf = (floor: number): number[] => {
+  const pool = SPECIES.filter((x) => x.isFinal && x.rarity >= 4 && x.id < 10000);
+  const size = Math.min(7, 3 + Math.floor(floor / 2));
+  return Array.from({ length: size }, (_, i) => pool[(floor * 7 + i * 13) % pool.length]!.id);
+};
+const towerStageOf = (floor: number): Stage & { poolIds: number[] } => ({
+  id: `tower-${floor}`, region: REGIONS[16]!, regionIndex: 16, index: 0, globalIndex: 99,
+  name: `试炼塔第${floor}层`, isBoss: floor % 10 === 0, level: 6 + floor * 2,
+  teamSize: Math.min(7, 3 + Math.floor(floor / 2)), energy: 0,
+  recommendPower: Math.round(powerOf(SPECIES[10]!, 6 + floor * 2) * Math.min(7, 3 + Math.floor(floor / 2)) * 0.62),
+  poolIds: towerPoolOf(floor),
+});
+/* ---------------- v1.5.8 主线故事模式 ----------------
+   雾蚀教团在各地抽取「星核」妄图唤醒沉睡的蚀月魔神；主角随地区推进逐章追查，
+   每章三任务（探查→深入→守护者决战）复用真实进度判定，明星团在各章留下伏笔。 */
+const STORY_NPCS = ["林间向导·青禾", "沼泽医师·雾岚", "王庭侍女·花铃", "熔火铁匠·岩锤", "荒原拾荒者·灰烬", "海域船长·澜歌", "浅滩渔女·珊瑚", "深海学者·渊博", "峡谷电工·雷子", "高原牧人·风铃", "冰原猎手·雪原", "雪峰守望者·极光", "云海信使·流风", "荒漠考古家·沙语", "绿洲商人·泉眼", "高原祭司·晨光", "深渊守夜人·夜枭", "墓园守墓人·终章"];
+const STORY_LINES: { intro: string; villain: string; star: string }[] = [
+  { intro: "青芽森林的芽芽鹿最近总往林子深处躲——昨晚有紫雾从古树洞里冒出来，芽尖都蔫了。", villain: "雾蚀教团的黑袍人昨夜来过，说要取走森林的「星核」。", star: "古树年轮里刻着七彩的纹路，像极了传说中七彩神麒麟的足迹。" },
+  { intro: "迷雾沼泽的雾比往年浓了三倍，幽光沼心的水位一夜涨了半尺。", villain: "教团的人在沉船残骸里布了阵，雾就是从那里漫出来的。", star: "雾里偶尔传来狼嚎——噬月天狼只在大事发生前才会靠近人间。" },
+  { intro: "精灵王庭的花瓣雨停了。世界树的根须在发抖，王庭回廊夜夜有哭声。", villain: "教团想借世界树的根须抽取整片大陆的星核之力。", star: "王庭壁画上，星穹五曜与渊月五极曾并肩守护世界树。" },
+  { intro: "熔火山脉的熔岩河改道了，火山口的温度高得不正常。", villain: "黑袍人在黑曜石林立了祭坛，熔岩正被引向祭坛中心。", star: "山腹深处传来龙吟——炎帝古龙在警告什么。" },
+  { intro: "灰烬荒原的余烬里长出了黑色的花，拾荒者们都不敢靠近焦土裂谷。", villain: "教团在灰烬哨塔顶层藏了东西，夜里有紫光闪烁。", star: "黑花只在熔心魔帝的传说里出现过：魔帝苏醒，焦土开花。" },
+  { intro: "澜沧海域的潮汐乱了，澜泡豚群整夜围着灯塔礁打转。", villain: "教团的船在沉船湾抛锚三天，没人见过他们上岸。", star: "海底传来鲸歌的变调——天河神鲸在不安。" },
+  { intro: "珊瑚浅滩的珊瑚一夜褪色，潮汐池里浮着紫色的泡沫。", villain: "有人在珊瑚花园底下埋了雾蚀晶簇，正在污染整片浅滩。", star: "褪色的珊瑚拼出了一个图案，像御风神驹的蹄印。" },
+  { intro: "沉没广场的古城宝库被打开了，封印的石门碎成了粉末。", villain: "教团取走了宝库深处的星核碎片，鲸落之地的水都变黑了。", star: "古城壁画记载：渊海魔君曾在此与蚀月魔神大战。" },
+  { intro: "雷鸣峡谷的雷云三天没散，充电山顶的闪电仓鼠全躲起来了。", villain: "教团在避雷石林引雷布阵，想用天雷劈开星核封印。", star: "雷声里夹着鹰啸，九霄雷帝的羽翼在云层上投下影子。" },
+  { intro: "风暴高原的风暴眼停在雷羽崖上空不动了，牧群整夜惊叫。", villain: "风暴眼中心悬着教团的祭坛，他们在等月圆之夜。", star: "疾风草原的草倒向同一个方向——苍穹龙帝在云端注视。" },
+  { intro: "极光冰原的极光变成了紫色，冰晶湖的冰面下有东西在动。", villain: "教团在冰宫遗迹里融冰，冰层下封着的星核快露出来了。", star: "极光冰凰的尾羽扫过雪原，紫光退了半分。" },
+  { intro: "雪山之巅的雪莲一夜全开了，云海绝壁上有黑色的脚印。", villain: "脚印通向极光天台，教团的旗子插在天台正中。", star: "永夜冰魔君的爪印与黑脚印并行——它在跟踪教团。" },
+  { intro: "流风云海的浮空岛开始下沉，星桥的桥面出现了裂纹。", villain: "教团抽走了星桥的星核，浮空岛群的平衡正在崩坏。", star: "裂空魔君撕开的空间裂缝里，漏出了教团祭坛的气息。" },
+  { intro: "磐岩荒漠的沙暴眼三天不散，黄沙遗迹的石门自己打开了。", villain: "教团在化石谷挖到了远古星核，沙暴是星核失控的征兆。", star: "沙丘下传来沉闷的吼声，裂天魔君在警告闯入者。" },
+  { intro: "绿洲古城的泉眼水位暴涨，古井广场夜夜有钟声。", villain: "商队里混进了教团的人，驿站的货物少了一箱晶簇。", star: "泉眼倒影里闪过圣光天帝的羽翼——它来过这里。" },
+  { intro: "圣光高原的圣泉干了，圣光祭坛的光柱变成了灰白色。", villain: "教团在光羽林布下蚀光阵，圣光正在被一点点吞掉。", star: "晨光草甸的露珠里，映着堕光魔君一半圣洁一半幽暗的翅膀。" },
+  { intro: "幽冥深渊的紫雾漫过了裂隙，深渊之眼睁开了。", villain: "教团总坛就在暗影祭坛之下，蚀月魔神的封印只剩最后一层。", star: "冥月魔帝在深渊上空盘旋，明星团正在集结。" },
+  { intro: "亡者墓园的碑林全部转向了终局之门，守墓人说：今晚是最后的月圆。", villain: "教主蚀月将在终局之门前献祭全部星核，唤醒魔神。", star: "六大明星团的影子同时出现在墓园上空——决战之夜到了。" },
+];
+const storyRewardOf = (chapter: number, quest: number) => quest === 2
+  ? { gold: 600 + chapter * 250, gems: 15 + chapter * 3, candy: 4 + chapter, stone: chapter % 3 === 2 ? 1 : 0, saintStone: chapter === 17 ? 2 : chapter % 6 === 5 ? 1 : 0, legendBall: chapter === 17 ? 1 : 0 }
+  : { gold: 200 + chapter * 80 + quest * 100, gems: quest === 1 ? 5 : 0, candy: 2 + quest, stone: 0, saintStone: 0, legendBall: 0 };
 const hashStr = (t: string) => { let h = 0; for (let i = 0; i < t.length; i++) h = (h * 31 + t.charCodeAt(i)) >>> 0; return h; };
 /* v1.4.0 流畅模式：auto 按设备能力判定（低核/小内存/省流量自动降特效），smooth 强制流畅，quality 强制画质。 */
 const AUTO_LOW_END = (() => {
@@ -384,7 +542,7 @@ const WEAR_IMG: Record<string, string> = {
   "board-ice": wearBoardIce,
   "board-butterfly": wearBoardButterfly,
 };
-/* v1.5.5 训练师形象：亚洲/欧洲 × 少年/少女四素体（无成年/老年形象），每素体四档肤色可切换 */
+/* v1.5.7 训练师形象：四素体面孔/发型/瞳色/体型/气质各不相同（界面不写地域字样），同锚点站姿，每素体四档肤色可切换 */
 const TRAINER_BASE_IMG: Record<string, string> = {
   "asia-boy": trainerAsiaBoy, "asia-boy-fair": trainerAsiaBoyFair, "asia-boy-wheat": trainerAsiaBoyWheat, "asia-boy-deep": trainerAsiaBoyDeep,
   "asia-girl": trainerAsiaGirl, "asia-girl-fair": trainerAsiaGirlFair, "asia-girl-wheat": trainerAsiaGirlWheat, "asia-girl-deep": trainerAsiaGirlDeep,
@@ -396,23 +554,97 @@ const TRAINER_SKINS = [
   { id: "wheat", name: "小麦", color: "#d99e6a" }, { id: "deep", name: "深棕", color: "#9a6238" },
 ] as const;
 const ARENA_BADGES = [arenaBadge0, arenaBadge1, arenaBadge2, arenaBadge3, arenaBadge4, arenaBadge5, arenaBadge6, arenaBadge7];
-/* v1.5.5 真穿戴图层（全部服装重绘为正面穿戴模板，逐件按眼线/颈口/腰线/脚底锚点校准，四素体合成检查贴合）：每件服装是透明抠图图层，按 512×640 素体画布的像素规格叠到训练师身上。
-   [宽度, 顶部, 横向偏移]，翅膀类背饰垫在素体后，滑板类在脚下，帽子/假发/眼镜最后盖。 */
-const WEAR_SPEC: Record<string, [number, number, number?]> = {
-  "hat-cap": [110, -11], "hat-crown": [108, -7], "hat-wig": [198, 4], "hat-wizard": [138, -6],
-  "hat-cat": [126, 0], "hat-witch": [158, -11], "hat-silverwig": [202, 2], "hat-pirate": [170, 0],
-  "hat-knight": [134, -8], "hat-icecrown": [120, -13], "hat-flamehelm": [148, 2], "hat-sakura": [106, 16, 36],
-  "eyes-sun": [94, 72], "eyes-star": [98, 66], "eyes-round": [92, 72], "eyes-goggles": [98, 70],
-  "eyes-heart": [94, 70], "eyes-monocle": [58, 60, 27], "top-hoodie": [198, 132], "top-armor": [212, 134],
-  "top-dress": [262, 142], "top-mage": [210, 130], "top-sailor": [190, 130], "top-panda": [200, 130],
-  "top-pirate": [204, 128], "top-knight": [216, 128], "top-icegown": [268, 140], "top-lava": [214, 128],
-  "top-kimono": [218, 132], "bottom-jeans": [150, 294], "bottom-skirt": [214, 286], "bottom-black": [152, 294],
-  "bottom-plaidskirt": [198, 288], "bottom-iceskirt": [230, 288, 8], "bottom-plaidpants": [158, 294], "shoes-run": [124, 546],
-  "shoes-boots": [124, 509], "shoes-canvas": [124, 547], "shoes-crystal": [118, 527], "shoes-snow": [124, 500],
-  "shoes-flameboots": [128, 500], "board-skate": [302, 551], "board-surf": [312, 565], "board-wings": [454, 118],
-  "board-flame": [302, 547], "board-dragon": [454, 104], "board-ice": [302, 534], "board-butterfly": [442, 100],
+/* v1.5.7 真穿戴图层：全部48件服装按「穿在身上」的形状重绘——上装袖子顺手臂下垂包住手臂、腰身收分，
+   裤子两条裤腿分开包住双腿、裙子腰头贴合胯部，鞋子正面一双包住双脚，帽子贴头、假发框住脸、头盔面部镂空露脸，
+   翅膀背饰垫在素体后，滑板在脚下。[宽度, 顶部, 横向偏移] 按 512×640 素体画布校准，
+   再按素体体型缩放（TRAINER_FIT：纤细素体收窄、健壮素体放宽），四素体逐套合成检查。 */
+/** 各素体体型缩放：服装宽度按体型收放，贴合肩宽/腰胯/腿距。 */
+const TRAINER_FIT: Record<string, number> = { "asia-boy": 1.0, "asia-girl": 0.93, "euro-boy": 1.13, "euro-girl": 0.99 };
+/* v1.5.8 真换装穿戴层：48 件服装全部变形为与素体同画布(512×640)同姿势的穿戴图层——
+   袖子沿手臂、裤腿沿双腿、腰头贴胯、鞋包双脚，烘焙贴身阴影；再叠前发层+手部层实现真实遮挡：
+   手从袖口露出、长发垂在衣服前面，戴假发/头盔时抑制前发避免双色头发。 */
+const WEAR_FIT_IMG: Record<string, string> = {
+  "board-butterfly": fitBoardButterfly,
+  "board-dragon": fitBoardDragon,
+  "board-flame": fitBoardFlame,
+  "board-ice": fitBoardIce,
+  "board-skate": fitBoardSkate,
+  "board-surf": fitBoardSurf,
+  "board-wings": fitBoardWings,
+  "bottom-black": fitBottomBlack,
+  "bottom-iceskirt": fitBottomIceskirt,
+  "bottom-jeans": fitBottomJeans,
+  "bottom-plaidpants": fitBottomPlaidpants,
+  "bottom-plaidskirt": fitBottomPlaidskirt,
+  "bottom-skirt": fitBottomSkirt,
+  "eyes-goggles": fitEyesGoggles,
+  "eyes-heart": fitEyesHeart,
+  "eyes-monocle": fitEyesMonocle,
+  "eyes-round": fitEyesRound,
+  "eyes-star": fitEyesStar,
+  "eyes-sun": fitEyesSun,
+  "hat-cap": fitHatCap,
+  "hat-cat": fitHatCat,
+  "hat-crown": fitHatCrown,
+  "hat-flamehelm": fitHatFlamehelm,
+  "hat-icecrown": fitHatIcecrown,
+  "hat-knight": fitHatKnight,
+  "hat-pirate": fitHatPirate,
+  "hat-sakura": fitHatSakura,
+  "hat-silverwig": fitHatSilverwig,
+  "hat-wig": fitHatWig,
+  "hat-witch": fitHatWitch,
+  "hat-wizard": fitHatWizard,
+  "shoes-boots": fitShoesBoots,
+  "shoes-canvas": fitShoesCanvas,
+  "shoes-crystal": fitShoesCrystal,
+  "shoes-flameboots": fitShoesFlameboots,
+  "shoes-run": fitShoesRun,
+  "shoes-snow": fitShoesSnow,
+  "top-armor": fitTopArmor,
+  "top-dress": fitTopDress,
+  "top-hoodie": fitTopHoodie,
+  "top-icegown": fitTopIcegown,
+  "top-kimono": fitTopKimono,
+  "top-knight": fitTopKnight,
+  "top-lava": fitTopLava,
+  "top-mage": fitTopMage,
+  "top-panda": fitTopPanda,
+  "top-pirate": fitTopPirate,
+  "top-sailor": fitTopSailor,
 };
-const WEAR_BACK = new Set(["board-wings", "board-dragon", "board-butterfly"]);
+const HAIR_FRONT_IMG: Record<string, string> = {
+  "asia-boy": hairFrontAsiaBoy, "asia-girl": hairFrontAsiaGirl, "euro-boy": hairFrontEuroBoy, "euro-girl": hairFrontEuroGirl,
+};
+const HANDS_IMG: Record<string, string> = {
+  "asia-boy-natural": handsAsiaBoyNatural,
+  "asia-boy-fair": handsAsiaBoyFair,
+  "asia-boy-wheat": handsAsiaBoyWheat,
+  "asia-boy-deep": handsAsiaBoyDeep,
+  "asia-girl-natural": handsAsiaGirlNatural,
+  "asia-girl-fair": handsAsiaGirlFair,
+  "asia-girl-wheat": handsAsiaGirlWheat,
+  "asia-girl-deep": handsAsiaGirlDeep,
+  "euro-boy-natural": handsEuroBoyNatural,
+  "euro-boy-fair": handsEuroBoyFair,
+  "euro-boy-wheat": handsEuroBoyWheat,
+  "euro-boy-deep": handsEuroBoyDeep,
+  "euro-girl-natural": handsEuroGirlNatural,
+  "euro-girl-fair": handsEuroGirlFair,
+  "euro-girl-wheat": handsEuroGirlWheat,
+  "euro-girl-deep": handsEuroGirlDeep,
+};
+const HAIR_HIDE_HAT = new Set(["hat-wig", "hat-silverwig", "hat-knight", "hat-flamehelm"]);
+const FURN_IMG: Record<string, string> = {
+  bed: furnBed, rug: furnRug, lamp: furnLamp, garden: furnGarden, gym: furnGym,
+  onsen: furnOnsen, fountain: furnFountain, treehouse: furnTreehouse, observatory: furnObservatory, palace: furnPalace,
+};
+/* v1.5.8 明星三档专属精致海报：当代(彩虹庆典)/上古(青铜遗迹)/至高(星海神宫)分档风格 */
+const STAR_TIER_ART = [
+  { img: starTierContemporary, name: "当代明星", desc: "彩虹庆典 · 星辉小镇上空的当代明星团", frame: "#ff9ecb" },
+  { img: starTierAncient, name: "上古传说", desc: "青铜遗迹 · 天命五圣与逆命五魔的千年对峙", frame: "#c99b4a" },
+  { img: starTierSupreme, name: "至高神话", desc: "星海神宫 · 苍穹五帝与幽冥五君俯瞰星河", frame: "#ffd54f" },
+];
 const OUTFIT_CELL: Record<string, number> = {
   "hat-cap": 0, "hat-crown": 1, "hat-wig": 2, "hat-wizard": 3, "eyes-sun": 4, "eyes-star": 5,
   "top-hoodie": 6, "top-armor": 7, "top-dress": 8, "bottom-jeans": 9, "bottom-skirt": 10,
@@ -563,7 +795,7 @@ const tradeGet = (el: ElementId, seed: number) => {
 function newGame(trainer: string, starterId: number): GameState {
   const starter: Owned = { uid: uid(), speciesId: starterId, level: 5, exp: 0, star: 0, affection: 10, talent: null, rune: 0 };
   return {
-    trainer, playerLevel: 1, playerExp: 0, gold: 300, gems: 30, energy: 30, lastEnergyAt: Date.now(),
+    trainer, playerLevel: 1, playerExp: 0, gold: 300, gems: 30, energy: ENERGY_MAX, lastEnergyAt: Date.now(),
     owned: [starter], team: [starter.uid, null, null, null, null, null, null, null, null],
     cleared: [], dexCaught: [starterId], dexSeen: [starterId],
     bag: { ball: 5, superBall: 1, legendBall: 0, candy: 5, stone: 1, potion: 1, shards: 0, gift: 2, saintStone: 0 },
@@ -575,7 +807,7 @@ function newGame(trainer: string, starterId: number): GameState {
     typeBalls: {}, starTokens: {}, starShards: {}, starTrial: [], eliteCleared: 0,
     questClaimed: [], tradeDate: {}, evoTrial: [], vipPoints: 0, vipGiftDate: "",
     settings: { speed: 1, reduceFx: false, perfMode: "auto" }, guideSeen: false,
-    training: [], furniture: [], homeBg: "meadow", ownedBgs: ["meadow"], homeSettleAt: Date.now(), titleTier: 0, interact: { date: "", count: 0, mood: 50 }, outfit: { gender: "asia-boy", skin: "natural", hat: "", eyes: "", top: "", bottom: "", shoes: "", board: "" }, ownedOutfit: [], arena: defaultArena(),
+    training: [], furniture: [], homeBg: "meadow", ownedBgs: ["meadow"], homeSettleAt: Date.now(), titleTier: 0, interact: { date: "", count: 0, mood: 50 }, outfit: { gender: "asia-boy", skin: "natural", hat: "", eyes: "", top: "", bottom: "", shoes: "", board: "" }, ownedOutfit: [], arena: defaultArena(), furniturePos: {}, story: { chapter: 0, claimed: [], seen: [] }, towerBest: 0, towerSweepDate: "",
   };
 }
 
@@ -620,7 +852,8 @@ function normalize(raw: GameState): GameState {
     playerLevel: Math.max(1, Math.floor(num(raw?.playerLevel, 1))),
     playerExp: Math.max(0, num(raw?.playerExp, 0)),
     gold: Math.max(0, num(raw?.gold, base.gold)), gems: Math.max(0, num(raw?.gems, base.gems)),
-    energy: Math.min(30, Math.max(0, num(raw?.energy, 30))), lastEnergyAt: num(raw?.lastEnergyAt, Date.now()),
+    energy: Math.min(ENERGY_MAX, Math.max(0, num(raw?.energy, ENERGY_MAX))), lastEnergyAt: num(raw?.lastEnergyAt, Date.now()),
+    energyInfinite: !!(raw as GameState)?.energyInfinite,
     owned: finalOwned, team: team9,
     cleared: Array.isArray(raw?.cleared) ? [...new Set(raw.cleared.filter((x) => typeof x === "string").map((x: string) =>
       x.replace(/^lake-/, "sea-").replace(/^plateau-/, "thunder-").replace(/^snow-/, "ice-").replace(/^ruins-/, "dark-")))] : [],
@@ -685,6 +918,15 @@ function normalize(raw: GameState): GameState {
       return o; })(),
     ownedOutfit: Array.isArray(raw?.ownedOutfit) ? raw.ownedOutfit.filter((x) => typeof x === "string") : [],
     arena: normalizeArena((raw as GameState)?.arena),
+    furniturePos: (() => { const fp = (raw as GameState)?.furniturePos; const out: Record<string, { x: number; y: number }> = {};
+      if (fp && typeof fp === "object") for (const f of FURNITURE) { const v = fp[f.id]; if (v && typeof v.x === "number" && typeof v.y === "number") out[f.id] = { x: Math.min(95, Math.max(5, v.x)), y: Math.min(94, Math.max(14, v.y)) }; }
+      return out; })(),
+    story: (() => { const st = (raw as GameState)?.story;
+      return { chapter: Math.min(18, Math.max(0, Math.floor(num(st?.chapter, 0)))),
+        claimed: Array.isArray(st?.claimed) ? st.claimed.filter((x) => typeof x === "string") : [],
+        seen: Array.isArray(st?.seen) ? st.seen.filter((x) => typeof x === "string") : [] }; })(),
+    towerBest: Math.max(0, Math.floor(num((raw as GameState)?.towerBest, 0))),
+    towerSweepDate: typeof (raw as GameState)?.towerSweepDate === "string" ? (raw as GameState).towerSweepDate : "",
   };
   // 18 地区迁移：旧存档已通关到的最远关卡之前全部视为已通关，进度不倒退
   {
@@ -739,8 +981,7 @@ function normalize(raw: GameState): GameState {
     const badges = REGIONS.filter((_r, ri) => g.cleared.includes(STAGES[ri * 3 + 2]!.id)).length;
     g.vipPoints = badges * 30 + g.achievementsClaimed.length * 10 + Math.floor(g.dexCaught.length / 5) + STAR_CHAINS.filter((c) => g.dexCaught.some((id) => speciesById(id).chainId === c)).length * 20;
   }
-  // 无限体力：energy 字段保留兼容旧存档，不再扣减/恢复
-  return g;
+  return regenEnergy(g);
 }
 
 function gainExp(o: Owned, amount: number): { owned: Owned; leveled: number } {
@@ -1050,7 +1291,7 @@ export function App() {
     temp.owned = teamOwned;
     temp.team = [teamOwned[0]!.uid, teamOwned[1]!.uid, teamOwned[2]!.uid, null, teamOwned[3]!.uid, null, null, teamOwned[4]!.uid, null];
     temp.backpack = teamOwned.map((o) => o.uid);
-    temp.energy = 30;
+    temp.energy = ENERGY_MAX; temp.energyInfinite = true;
     demoRef.current = true;
     pendingDemoRef.current = true;
     setGame(temp);
@@ -1061,6 +1302,14 @@ export function App() {
     const grantSpeciesId = grantSpeciesIdRaw && grantSpeciesIdRaw > 0 ? grantSpeciesIdRaw : undefined;
     const team = game.team.map((u) => game.owned.find((o) => o.uid === u)).filter((o): o is Owned => !!o);
     if (team.length === 0) { showToast("阵容是空的，先去布阵放上精灵！"); setTab("team"); return; }
+    const fresh = regenEnergy(game);
+    const cost = energyCostOf(stage);
+    if (!fresh.energyInfinite && cost > 0 && fresh.energy < cost) {
+      showToast(`体力不足：${stage.name}需 ${cost} 体力（现有 ${fresh.energy}/${ENERGY_MAX}，每5分钟恢复1点）`);
+      update(() => fresh);
+      return;
+    }
+    if (cost > 0 && !fresh.energyInfinite) update(() => ({ ...fresh, energy: fresh.energy - cost }));
     const teamChains = team.map((o) => speciesById(o.speciesId).chainId);
     const bondMult = (chainId: number) => {
       let m = 1;
@@ -1120,9 +1369,17 @@ export function App() {
        团战按职业合理站位（守护/强攻前排、突袭中排、治疗/辅助/法术/控制后排），开场带气势。 */
     const teamTier = starTeamTierOf(stage.id);
     const isStarFight = teamTier >= 0 || stage.id.startsWith("starfinal-");
+    /* v1.5.6 竞技场难度：段位属性倍率/开场气势/圣阶名额/职业布阵/羁绊，轮次越深越强 */
+    const arenaM = /^arena-t(\d)-r\d+-a(\d+)(-revive)?$/.exec(stage.id);
+    const arenaTier = arenaM ? Number(arenaM[1]) : -1;
+    const arenaAlive = arenaM ? Number(arenaM[2]) : 50;
+    const arenaCfg = arenaTier >= 0 ? ARENA_TIERS[arenaTier]! : null;
+    const arenaBonus = arenaRoundBonus(arenaAlive);
+    const arenaMult = arenaCfg ? arenaCfg.statMult * (1 + arenaBonus * 0.012) * (arenaM?.[3] ? 1.05 : 1) : 1;
+    const arenaSaints = arenaCfg ? Math.min(5, arenaCfg.saint + (arenaCfg.saint > 0 && arenaAlive <= 4 ? 1 : 0)) : 0;
     const enemyChains = enemySpecies.map((sid) => speciesById(sid).chainId);
     const enemyBondMult = (chainId: number) => {
-      if (!isStarFight) return 1;
+      if (!isStarFight && arenaTier < 3) return 1;
       let m = 1;
       for (const b of BONDS) {
         const count = b.chains.filter((c) => enemyChains.includes(c)).length;
@@ -1136,7 +1393,7 @@ export function App() {
     const slotPools: Record<string, number[]> = { front: [1, 0, 2], any: [4, 3, 5], back: [7, 6, 8] };
     const usedSlots = new Set<number>();
     const enemySlot = (sid: number, i: number) => {
-      if (teamTier < 0) return i;
+      if (teamTier < 0 && arenaTier < 1) return i;
       const row = PROFESSION_INFO[professionOf(speciesById(sid).chainId)].row;
       const pool = [...(slotPools[row] ?? [4]), 1, 4, 7, 0, 3, 6, 2, 5, 8];
       const slot = pool.find((x) => !usedSlots.has(x)) ?? i;
@@ -1145,18 +1402,19 @@ export function App() {
     };
     const enemies: Combatant[] = enemySpecies.map((sid, i) => {
       const sp = speciesById(sid);
-      const lv = teamTier >= 0 ? stage.level + (i === 0 ? 2 : 0)
+      const lv = teamTier >= 0 || arenaTier >= 0 ? stage.level + (i === 0 ? 2 : 0)
         : Math.max(1, stage.level + (stage.isBoss && i === 0 ? 2 : Math.floor(Math.random() * 3) - 1));
       const st = statsAt(sp, lv);
-      const hpScale = stage.isBoss && i === 0 ? 1.5 : 1;
-      const m = enemyBondMult(sp.chainId) * (teamTier >= 0 ? STAR_TEAM[teamTier]!.statMult : 1);
+      const hpScale = stage.isBoss && i === 0 && arenaTier < 0 ? 1.5 : 1;
+      const saint = teamTier === 2 || ((stage.id.startsWith("starfinal-") || stage.id.startsWith("starcontract-")) && lv >= 100) || i < arenaSaints;
+      const m = enemyBondMult(sp.chainId) * (teamTier >= 0 ? STAR_TEAM[teamTier]!.statMult : arenaMult) * (saint && arenaTier >= 0 ? 1.18 : 1);
       const eMax = Math.round(st.maxHp * hpScale * m);
       return { key: `e-${i}`, side: "enemy", slot: enemySlot(sid, i), speciesId: sid, level: lv, hp: eMax, maxHp: eMax,
-        atk: Math.round(st.atk * m), def: Math.round(st.def * m), spd: st.spd,
-        charge: teamTier >= 0 ? STAR_TEAM[teamTier]!.charge : stage.id.startsWith("starfinal-") || stage.id.startsWith("starcontract-") ? 45 : 0,
-        saint: teamTier === 2 || ((stage.id.startsWith("starfinal-") || stage.id.startsWith("starcontract-")) && lv >= 100),
-        shield: (mechanicOf(sp.chainId) === "shield" || (teamTier >= 0 && professionOf(sp.chainId) === "guardian")) ? Math.round(eMax * 0.15) : 0,
-        statuses: [], shiny: teamTier >= 0 ? false : Math.random() < shinyChance };
+        atk: Math.round(st.atk * m), def: Math.round(st.def * m), spd: Math.round(st.spd * (saint && arenaTier >= 0 ? 1.1 : 1)),
+        charge: teamTier >= 0 ? STAR_TEAM[teamTier]!.charge : arenaCfg ? Math.min(100, arenaCfg.charge + arenaBonus * 2 + (arenaM?.[3] ? 10 : 0)) : stage.id.startsWith("starfinal-") || stage.id.startsWith("starcontract-") ? 45 : 0,
+        saint,
+        shield: (mechanicOf(sp.chainId) === "shield" || ((teamTier >= 0 || arenaTier >= 2) && professionOf(sp.chainId) === "guardian")) ? Math.round(eMax * 0.15) : 0,
+        statuses: [], shiny: teamTier >= 0 || arenaTier >= 0 ? false : Math.random() < shinyChance };
     });
     /* 英雄技：超级进化且稀有度≥史诗（明星全有）的上阵精灵，满足条件激活基础效果，存活提供领袖效果 */
     const heroBanners: NonNullable<Battle["heroBanners"]> = [];
@@ -1216,7 +1474,8 @@ export function App() {
         ...(legendSpecies ? [`传说现身！${legendSpecies.name} 从${stage.region.name}深处走出——千载难逢，先上状态再扔传说球！`] : []),
         ...(enemies.some((e) => e.shiny) ? ["异色精灵出现了！捕捉后直接升1星！"] : []),
         ...(teamTier >= 0 ? [`明星团整队战！${stage.name}：整团羁绊与英雄技全激活，团长半血将召 CP 搭档援军合击，成员倒下触发团怒——${STAR_TEAM[teamTier]!.roundLimit} 回合内必须破阵！`] : []),
-        teamTier >= 0 ? `${enemies.map((e) => speciesById(e.speciesId).name).join("、")} 整队登场！` : `野生的${enemies.map((e) => speciesById(e.speciesId).name).join("、")}出现了！`,
+        ...(arenaCfg ? [`${arenaCfg.name}段位赛对手登场：${arenaDiffTags(arenaTier, arenaAlive).join(" · ")}。先处理治疗/辅助与气势将满的关键位！`] : []),
+        teamTier >= 0 || arenaTier >= 0 ? `${enemies.map((e) => `${e.saint ? "圣阶" : ""}${speciesById(e.speciesId).name}`).join("、")} 整队登场！` : `野生的${enemies.map((e) => speciesById(e.speciesId).name).join("、")}出现了！`,
       ],
       rewards: null,
       capturable: stage.id.startsWith("starcontract-") && grantSpeciesId
@@ -1297,7 +1556,7 @@ export function App() {
         const floor = Number(b.stage.id.split("-")[1]) || 1;
         towerGold = floor * 15;
         if (floor % 5 === 0) { bag.stone += 1; leveledNames.push(`王者之路第${floor}层奖励：进化石 +1`); }
-        if (floor % 10 === 0) { bag.legendBall += 1; leveledNames.push(`王者之路第${floor}层奖励：传说球 +1`); }
+        if (floor % 10 === 0) { bag.legendBall += 1; leveledNames.push(`试炼塔第${floor}层奖励：传说球 +1`); }
       }
       /* 明星信物掉落：地区 Boss / 连锁探索为未拥有的上古/至高明星掉专属信物 */
       const starTokens = { ...g.starTokens };
@@ -1334,6 +1593,24 @@ export function App() {
           leveledNames.push(`明星团战重复挑战奖励：碎片/糖果养成材料${teamTierR === 2 ? "（至高档更丰厚）" : ""}`);
         }
       }
+      /* v1.5.8 专属精灵碎片：试炼塔每10层 / 称号晋升（集齐5枚在结算后兑换提示） */
+      {
+        const exclGrant = (chain: number) => {
+          if (g.owned.some((o) => speciesById(o.speciesId).chainId === chain)) return;
+          const key = `excl-${chain}`;
+          const have = (legendShards[key] ?? 0) + 1;
+          if (have >= 5) {
+            legendShards[key] = 0;
+            owned.push({ uid: uid(), speciesId: chain * 3 + 1, level: Math.max(10, b.stage.level - 2), exp: 0, star: 0, affection: 30, talent: null, rune: 0, nature: "均衡", iv: 20 });
+            leveledNames.push(`专属精灵【${speciesById(chain * 3 + 1).name}】碎片集齐5/5，已加入仓库！`);
+          } else {
+            legendShards[key] = have;
+            leveledNames.push(`专属精灵碎片【${speciesById(chain * 3 + 1).name}】${have}/5（集齐兑换）`);
+          }
+        };
+        if (b.stage.id.startsWith("tower-") && (Number(b.stage.id.split("-")[1]) || 0) % 10 === 0) exclGrant(620);
+        if (b.stage.id.startsWith("title-") && Number(b.stage.id.split("-")[1]) > g.titleTier) exclGrant(740);
+      }
       /* 终局/试炼进度与 VIP 点数 */
       const eliteCleared = b.stage.id.startsWith("elite-") ? Math.max(g.eliteCleared, Number(b.stage.id.split("-")[1]) + 1) : g.eliteCleared;
       const starTrial = b.stage.id.startsWith("startry-") ? Array.from(new Set([...g.starTrial, Number(b.stage.id.split("-")[1])])) : g.starTrial;
@@ -1349,12 +1626,12 @@ export function App() {
       const resTier = b.stage.id.startsWith("res-") ? Number(b.stage.id.split("-t")[1] ?? 0) : -1;
       let resGold = 0;
       if (resTier >= 0) {
-        resGold = [120, 420, 1100, 2600][resTier]!;
-        bag.candy += [2, 5, 10, 18][resTier]!;
-        if (resTier >= 1) bag.shards += [0, 8, 20, 40][resTier]!;
+        resGold = DUNGEON_TIERS[resTier]!.gold;
+        bag.candy += DUNGEON_TIERS[resTier]!.candy;
+        if (resTier >= 1) bag.shards += DUNGEON_TIERS[resTier]!.shards;
         if (resTier >= 2 && Math.random() < (resTier === 3 ? 0.65 : 0.3)) { bag.saintStone += 1; leveledNames.push("掉落通圣石 ×1（100级精灵晋升圣阶）"); }
         if (resTier === 3 && Math.random() < 0.4) bag.legendBall += 1;
-        leveledNames.push(` ${["普通", "困难", "噩梦", "圣阶"][resTier]}副本奖励：金币+${resGold} 糖果+${[2, 5, 10, 18][resTier]}`);
+        leveledNames.push(` ${DUNGEON_TIERS[resTier]!.diff}副本奖励：金币+${resGold} 糖果+${DUNGEON_TIERS[resTier]!.candy}`);
         /* v1.5.4 日常副本掉落可穿服装（未拥有优先，难度越高概率越高） */
         const dropPool = OUTFIT_ITEMS.filter((i) => i.src === "dungeon" && !g.ownedOutfit.includes(i.id));
         if (dropPool.length && Math.random() < 0.1 + resTier * 0.06) {
@@ -1364,11 +1641,18 @@ export function App() {
         }
       }
       if (teamTierR === 2 && Math.random() < 0.8) { bag.saintStone += 1; leveledNames.push("至高团战掉落通圣石 ×1"); }
-      /* 称号副本通关才得称号与增益 */
+      /* 称号副本通关才得称号与增益；v1.5.8 首通另发试炼奖励（与预览同一常量） */
       let titleTier = g.titleTier;
+      let titleGold = 0; let titleGems = 0;
       if (b.stage.id.startsWith("title-")) {
         const tier = Number(b.stage.id.split("-")[1]);
-        if (tier > titleTier) { titleTier = tier; leveledNames.push(`称号晋升「${TRAINER_TITLES[tier]}」！称号增益已生效（攻击+${trainerBuffOf(g.playerLevel, tier).atkPct}% 生命+${trainerBuffOf(g.playerLevel, tier).hpPct}%）`); }
+        if (tier > titleTier) {
+          titleTier = tier;
+          const tr = titleRewardOf(tier);
+          titleGold = tr.gold; titleGems = tr.gems;
+          bag.candy += tr.candy; bag.stone += tr.stone; bag.saintStone += tr.saintStone; bag.legendBall += tr.legendBall;
+          leveledNames.push(`称号晋升「${TRAINER_TITLES[tier]}」！增益生效（攻击+${trainerBuffOf(g.playerLevel, tier).atkPct}% 生命+${trainerBuffOf(g.playerLevel, tier).hpPct}%）· 首通奖励 金币+${tr.gold} 钻石+${tr.gems} 糖果+${tr.candy}${tr.stone ? " 进化石+1" : ""}${tr.saintStone ? " 通圣石+1" : ""}${tr.legendBall ? " 传说球+1" : ""}`);
+        }
       }
       /* 地图/副本独特奖励：地区Boss首通专属通圣石+明星碎片；副本档位首通大奖 */
       if (b.stage.isBoss && !b.stage.id.includes("-") === false && STAGES.some((x) => x.id === b.stage.id) && !g.cleared.includes(b.stage.id)) {
@@ -1409,11 +1693,12 @@ export function App() {
       const vipGain = 0; /* VIP 只靠钻石充值涨，游玩不再给 VIP 点 */
       return {
         ...g, owned: owned.map((o) => teamUids.has(o.uid) ? { ...o, affection: Math.min(100, o.affection + 2) } : o),
-        playerLevel: pLevel, playerExp: pExp, gold: g.gold + Math.round((r.gold + condBonus + towerGold + resGold) * vipMult), gems: g.gems + teamGems, achievementsClaimed, bag,
+        playerLevel: pLevel, playerExp: pExp, gold: g.gold + Math.round((r.gold + condBonus + towerGold + resGold) * vipMult) + titleGold, gems: g.gems + teamGems + titleGems, achievementsClaimed, bag,
         starTokens, starShards, titleTier, eliteCleared, starTrial, evoTrial, vipPoints: g.vipPoints + vipGain,
         cleared: Array.from(new Set([...g.cleared, b.stage.id])),
         clearedStars: { ...g.clearedStars, [b.stage.id]: Math.max(g.clearedStars[b.stage.id] ?? 0, stars) },
         towerFloor: b.stage.id.startsWith("tower-") ? Math.max(g.towerFloor, Number(b.stage.id.split("-")[1]) + 1) : g.towerFloor,
+        towerBest: b.stage.id.startsWith("tower-") ? Math.max(g.towerBest, Number(b.stage.id.split("-")[1])) : g.towerBest,
         arenaPoints: g.arenaPoints,
         daily: { ...g.daily, wins: g.daily.wins + 1 }, legendShards,
         ownedOutfit: outfitDrop ? Array.from(new Set([...g.ownedOutfit, outfitDrop])) : g.ownedOutfit,
@@ -1519,9 +1804,11 @@ export function App() {
       return true;
     };
     const comboRank = (d: ComboDef) => d.size * 100 + (d.chains ? 10 : 0) + d.mult;
-    /* 敌方明星队合体技：三人/五人优先，其次 CP 双人 */
-    if (b.stage.id.startsWith("starteam-") || b.stage.id.startsWith("starfinal-")) {
-      const def = [...COMBOS].filter((d) => d.chains).sort((x, y) => comboRank(y) - comboRank(x))
+    /* 敌方合体技：明星队三人/五人优先；竞技场黄金起双人、铂金起三人、钻石起五人/CP */
+    const arenaTierNow = /^arena-t(\d)-/.exec(b.stage.id) ? Number(/^arena-t(\d)-/.exec(b.stage.id)![1]) : -1;
+    if (b.stage.id.startsWith("starteam-") || b.stage.id.startsWith("starfinal-") || arenaTierNow >= 2) {
+      const maxSize = arenaTierNow >= 0 ? (arenaTierNow >= 4 ? 5 : arenaTierNow >= 3 ? 3 : 2) : 5;
+      const def = [...COMBOS].filter((d) => d.chains && d.size <= maxSize).sort((x, y) => comboRank(y) - comboRank(x))
         .find((d) => comboReady(d, "enemy"));
       if (def && fireCombo(def, "enemy", comboReady(def, "enemy")!)) return;
     }
@@ -1601,8 +1888,8 @@ export function App() {
     if (hasStatus(actor, "silence")) ult = false;
     if (!ult && actor.side === "enemy" && actor.charge >= 100 && !hasStatus(actor, "silence")) {
       ult = true;
-      /* 明星 AI 气势管理：治疗/守护/辅助超杀不浪费在满血时，留到队友残血再放 */
-      if ((b.stage.id.startsWith("starteam-") || b.stage.id.startsWith("starfinal-"))
+      /* 明星/高段位 AI 气势管理：治疗/守护/辅助超杀不浪费在满血时，留到队友残血再放 */
+      if ((b.stage.id.startsWith("starteam-") || b.stage.id.startsWith("starfinal-") || /^arena-t[3-6]-/.test(b.stage.id))
         && (prof === "healer" || prof === "guardian" || prof === "support")) {
         const alliesAlive = b.enemies.filter((c) => c.hp > 0 && !c.summon);
         const avgHp = alliesAlive.reduce((x, c) => x + c.hp / c.maxHp, 0) / Math.max(1, alliesAlive.length);
@@ -1619,17 +1906,21 @@ export function App() {
     const minRow = Math.min(...foes.filter((c) => !c.summon).map((c) => Math.floor(c.slot / 3)), 0);
     const front = foes.filter((c) => Math.floor(c.slot / 3) === minRow && !c.summon);
     const pickFoe = () => {
-      /* 明星 AI 集火：优先残血与治疗/辅助，控制职业盯气势将满的关键位，突袭切后排 */
-      if (actor.side === "enemy" && (b.stage.id.startsWith("starteam-") || b.stage.id.startsWith("starfinal-"))) {
+      /* 明星/竞技场 AI 集火：优先残血与治疗/辅助，控制职业盯气势将满的关键位，突袭切后排；
+         竞技场黄金起启用且段位越高越果断，并优先打自己克制的目标、避开圣阶硬骨头 */
+      const arenaAiTier = /^arena-t(\d)-/.exec(b.stage.id) ? Number(/^arena-t(\d)-/.exec(b.stage.id)![1]) : -1;
+      if (actor.side === "enemy" && (b.stage.id.startsWith("starteam-") || b.stage.id.startsWith("starfinal-") || arenaAiTier >= 2)) {
         const real = foes.filter((c) => !c.summon);
         if (prof === "control" && Math.random() < 0.75) return [...real].sort((x, y) => y.charge - x.charge)[0]!;
-        if (Math.random() < 0.78) {
+        if (Math.random() < (arenaAiTier >= 0 ? Math.min(0.95, 0.45 + arenaAiTier * 0.08) : 0.78)) {
           const score = (c: Combatant) => {
             const cp2 = professionOf(speciesById(c.speciesId).chainId);
             return (1 - c.hp / c.maxHp) * 2.2
               + (cp2 === "healer" ? 1.25 : cp2 === "support" ? 0.8 : cp2 === "mage" ? 0.45 : 0)
               + (c.charge >= 80 ? 0.7 : 0)
               + ((prof === "assassin" || prof === "archer") && c.slot >= 6 ? 0.6 : 0)
+              + (arenaAiTier >= 0 ? (elementMult(actor.el ?? sp.el, c.el ?? speciesById(c.speciesId).el) - 1) * 1.2 : 0)
+              - (!actor.saint && c.saint ? 0.3 : 0)
               - (cp2 === "guardian" ? 0.55 : 0);
           };
           return [...real].sort((x, y) => score(y) - score(x))[0]!;
@@ -2277,7 +2568,7 @@ export function App() {
               className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full text-[#e8cf96] active:scale-95" style={{ background: "rgba(18,22,52,.82)", border: "1px solid rgba(216,178,106,.5)", backdropFilter: "blur(8px)" }}><GameIcon name="help" size={17} /></button>
             <button type="button"aria-label={soundOn ? "关闭音效与背景音乐" : "开启音效与背景音乐"} aria-pressed={soundOn} onClick={() => setSoundOn(!soundOn)}
               className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full text-[#e8cf96] active:scale-95" style={{ background: "rgba(18,22,52,.82)", border: "1px solid rgba(216,178,106,.5)", backdropFilter: "blur(8px)" }}><GameIcon name={soundOn ? "sound" : "soundOff"} size={17} /></button>
-            {([["gold", game.gold], ["gem", game.gems], ["energy", "∞"]] as const).map(([kind, val]) => (
+            {([["gold", game.gold], ["gem", game.gems], ["energy", game.energyInfinite ? "∞" : `${regenEnergy(game).energy}/${ENERGY_MAX}`]] as const).map(([kind, val]) => (
               <span key={kind} className="flex shrink-0 items-center gap-0.5 rounded-full px-1.5 py-1.5 text-[11px] font-black text-white shadow-lg" style={{ background: "rgba(20,38,92,.82)" }}>
                 <CoinIcon kind={kind} />{val}
               </span>
@@ -2610,6 +2901,7 @@ function HomeView({ game, mainSpirit, mainSp, teamOwned, teamPower, nextStage, g
           <div className="text-xl font-bold leading-none text-[#f3e7c8]">{game.dexCaught.length}/{SPECIES.length} · {dexPct}%</div>
         </div>
       </section>
+      <StoryPanel game={game} update={update} toast={showToast} goMap={() => goTab("map")} />
       {/* 阵型速览：九宫格站位与战斗一致（后·中·前→敌方），一屏看清上阵5只 */}
       <section className={`${panel} mt-2 p-2.5`} style={panelStyle} aria-label="我的阵型九宫格站位">
         <div className="flex items-center gap-2">
@@ -2939,6 +3231,7 @@ function MapView({ game, stageUnlocked, onStage, teamPower, selectedRegion, setS
           ["explore", "", "随机探险", 29, 45, "rgba(40,140,160,.92)"],
           ["title", "", "称号试炼", 50, 65, "rgba(150,110,30,.94)"],
           ["home", "", "家园小屋", 39, 57, "rgba(190,120,50,.94)"],
+          ["saint", "", "圣阶祭坛", 71, 45, "rgba(150,110,30,.94)"],
         ] as const).map(([pl, icon, label, x, y, bg]) => (
           <button key={pl} type="button"aria-label={`地图地点：${label}，点击进入`} aria-pressed={mapPlace === pl}
             onClick={() => openPlace(pl)}
@@ -3020,7 +3313,7 @@ function MapView({ game, stageUnlocked, onStage, teamPower, selectedRegion, setS
                   {cleared === 3 && <span className="ml-1 text-[#ffd54f]"></span>}
                 </span>
                 <span className="block text-[11px] font-bold text-[#c9c2e0]">
-                  {unlocked ? `收集 ${caught}/${rc.length} 链${missing > 0 ? `（还差${missing}）` : " · 已集齐"} · 关卡 ${cleared}/3 · 推荐 Lv.${r.baseLevel}+` : `击败「${REGIONS[ri - 1]?.name}」Boss 解锁`}
+                  {unlocked ? `收集 ${caught}/${rc.length} 链${missing > 0 ? `（还差${missing}）` : " · 已集齐"} · 关卡 ${cleared}/3 · 精灵 Lv.${Math.max(1, r.baseLevel)}~${r.baseLevel + 32}（低级区~危险深处）` : `击败「${REGIONS[ri - 1]?.name}」Boss 解锁`}
                 </span>
               </span>
               <span className="shrink-0 text-xs font-black text-[#ffd54f]" aria-hidden>{unlocked ? "详情 ›" : <GameIcon name="lock" size={14} />}</span>
@@ -3064,7 +3357,7 @@ function MapView({ game, stageUnlocked, onStage, teamPower, selectedRegion, setS
               <span className="rounded-full bg-black/55 px-2.5 py-1 text-white">精灵收集 {caughtChains}/{chains.length} 链</span>
               <span className="rounded-full bg-black/55 px-2.5 py-1 text-[#ffd54f]">完成度 {Math.round(((clearedCount / 3) * 0.5 + (caughtChains / Math.max(1, chains.length)) * 0.5) * 100)}% · 关卡 {clearedCount}/3</span>
               <span className="rounded-full bg-black/55 px-2.5 py-1 text-white"> Boss {bossSp.name}{bossDefeated ? "已击败" : ""}</span>
-              <span className="rounded-full bg-black/55 px-2.5 py-1 text-white">推荐等级 Lv.{region.baseLevel}+</span>
+              <span className="rounded-full bg-black/55 px-2.5 py-1 text-white">精灵等级 Lv.{Math.max(1, region.baseLevel)}~{region.baseLevel + 32} · 低级区~危险深处</span>
             </div>
           </div>
           {!regionUnlocked && (
@@ -3133,7 +3426,7 @@ function MapView({ game, stageUnlocked, onStage, teamPower, selectedRegion, setS
               </div>
             ))}
           </div>
-          <p className="mt-1 text-[11px] font-bold text-[#c9c2e0]">点场景图上的子域节点进入聚集地：低级区普通精灵多、高级区稀有与史诗精灵多。图鉴栖息地精确到子域，集齐奖励按整个地区算。</p>
+          <p className="mt-1 text-[11px] font-bold text-[#c9c2e0]">每个地区内部都有低/中/高/深处四个子域：低级区是低等级精灵、危险深处是高等级精灵，同一地区高低等级并存；地区整体仍有梯度（青芽森林整体低于精灵王庭）。各系精灵不被等级绑死，深处也有各系高等级个体。</p>
           <h4 className="mt-3 text-sm font-black text-[#ffd54f]"> {region.name}出没精灵（{caughtChains}/{chains.length} 链已收集 · 点看图鉴，栖息地会在地图定位）</h4>
           <div className="mt-1.5 flex max-h-36 flex-wrap gap-1 overflow-y-auto pr-1">
             {(poolExpanded ? pool : pool.slice(0, 24)).map((sp) => {
@@ -3318,21 +3611,7 @@ function MapView({ game, stageUnlocked, onStage, teamPower, selectedRegion, setS
             <button type="button"aria-label="关闭地点面板，回到地图" onClick={() => setMapPlace(null)} className="btn-soft !px-3 !py-1.5 text-xs">✕ 回地图</button>
           </div>
           {mapPlace === "title" ? (
-            <div className="mt-2 rounded-3xl bg-white/85 p-4 shadow">
-              {game.titleTier >= 10 ? (
-                <p className="font-black text-[#243b6b]"> 已是最高称号「{TRAINER_TITLES[10]}」，称号副本全部通关。</p>
-              ) : (
-                <>
-                  <p className="font-black text-[#243b6b]">称号副本 · {TRAINER_TITLES[game.titleTier + 1]}试炼</p>
-                  <p className="mt-1 text-sm text-[#6b7ba8]">训练师 Lv.{(game.titleTier + 1) * 10} 可挑战（现 Lv.{game.playerLevel}），敌 Lv.{(game.titleTier + 1) * 10 + 3}，通关才得称号与全队增益，失败可重试。</p>
-                  <button type="button" className="btn-primary mt-2"disabled={game.playerLevel < (game.titleTier + 1) * 10}
-                    aria-label={`挑战称号副本${TRAINER_TITLES[game.titleTier + 1]}，需训练师等级${(game.titleTier + 1) * 10}`}
-                    onClick={() => onBattle(titleStageOf(game.titleTier + 1))}>
-                     挑战「{TRAINER_TITLES[game.titleTier + 1]}」副本
-                  </button>
-                </>
-              )}
-            </div>
+            <TitleTrialPanel game={game} onBattle={onBattle} />
           ) : (
             <LongTerm game={game} place={mapPlace} onGoTown={() => goTab("town")}
               setGame={(fn) => update((g) => (fn as (p: GameState) => GameState)(g))} toast={showToast} onBattle={onBattle} />
@@ -4372,7 +4651,8 @@ function DexChain({ speciesId, game, onClose, onGoHabitat }: { speciesId: number
         <div className="mt-3 rounded-2xl bg-[#e6f9e0] px-4 py-3 text-sm font-bold text-[#2b5a3b]">
            获得方式（难度{"★".repeat(sp.rarity >= 5 ? (STAR_CHAINS.includes(sp.chainId) ? 5 : 5) : sp.rarity)}）：{sp.id >= 10000 ? `合体精灵：集齐配方材料（终局形态+Lv.${fusionRecipeOfSpecies(sp.id)?.levelNeed}+进化石×${fusionRecipeOfSpecies(sp.id)?.stoneCost}），在城镇「合体祭坛」合体诞生（野外遇不到）` : sp.stage > 0 && (sp.superForm || sp.isFinal) ? `由${chain[sp.stage - 1]!.name}在 Lv.${chain[sp.stage - 1]!.evoLevel} ${sp.superForm ? "使用进化石" : ""}进化为${sp.stageLabel}（野外遇不到）` + (sp.isFinal && BRANCH_CHAINS.includes(sp.chainId) ? "；本链可分支进化（A原系 / B异化转系）" : "") : STAR_CHAINS.includes(sp.chainId) ? "明星殿堂专属挑战（三档逐级，明星最难），战胜守护者赢得幼年形态，再逐阶进化（野外遇不到）" : sp.rarity >= 5 ? `传说：不在普通野外出现。在「${habitatName(sp)}」打Boss/连锁探索集齐${LEGEND_SHARDS_NEED}枚传说碎片召唤传说试炼，打赢收服幼年形态后逐阶进化；连锁≥15时野外0.5%偶遇（捕捉率极低，失败可能逃跑留线索）` : sp.rarity === 4 ? `史诗：主要靠「${habitatName(sp)}」Boss/副本与低概率野外遇敌，捕捉基础率25%，打残血+上状态+高级球` : sp.stage === 1 ? `在「${habitatName(sp)}」稀有出现可捕捉，或由${chain[0]!.name} Lv.${chain[0]!.evoLevel} 进化` : `在「${habitatName(sp)}」野外战斗胜利后捕捉`}
           <br />稀有度：{RARITY_LABEL[sp.rarity]} {"★".repeat(sp.rarity)} · {sp.humanoid ? "类人形 · " : ""}{game.dexCaught.includes(sp.id) ? "✓ 已收集" : "尚未收集"}
-          <br />栖息地：{habitatName(sp)}
+          {exclusiveOf(sp.chainId) && <><br />专属获取：{exclusiveOf(sp.chainId)!.source}——{exclusiveOf(sp.chainId)!.how}（碎片 {game.legendShards[`excl-${sp.chainId}`] ?? 0}/5）</>}
+          <br />栖息地：{exclusiveOf(sp.chainId) ? exclusiveOf(sp.chainId)!.source : habitatName(sp)}
           {sp.id < 10000 && <button type="button"aria-label={STAR_CHAINS.includes(sp.chainId) ? "前往明星圣殿挑战" : `前往栖息地${habitatName(sp)}`}
             onClick={() => onGoHabitat(STAR_CHAINS.includes(sp.chainId) ? null : sp.habitat)}
             className="mt-2 block w-full rounded-full py-2 text-sm font-black text-white transition active:scale-95"
@@ -4399,7 +4679,7 @@ function SpiritDetail({ owned, game, update, showToast, onClose, onEvolve, goTea
   const starCost = 5 * (owned.star + 1) * (isStar ? 2 : 1);
   const feed = () => {
     if (game.bag.candy <= 0) { showToast("经验糖果用完了，去城镇商店买，或打关卡掉落。"); return; }
-    if (owned.level >= levelCapOf(owned)) { showToast(`${sp.name} 已经满级 Lv.${levelCapOf(owned)} 了！${owned.saint ? "" : "100级可用通圣石晋升圣阶到150级。"}`); return; }
+    if (owned.level >= levelCapOf(owned)) { showToast(`${sp.name} 已经满级 Lv.${levelCapOf(owned)} 了！${owned.saint ? "" : "100级后去地图「圣阶祭坛」用通圣石晋升圣阶到150级。"}`); return; }
     const res = gainExp(owned, 70);
     update((g) => ({ ...g, bag: { ...g.bag, candy: g.bag.candy - 1 }, owned: g.owned.map((o) => o.uid === owned.uid ? res.owned : o) }));
     showToast(res.leveled > 0 ? ` ${sp.name} 升到 Lv.${res.owned.level}！战力 ${fmtN(powerOf(sp, res.owned.level, owned.star))}` : `${sp.name} 获得 70 经验（${res.owned.exp}/${expNeedFor(owned, res.owned.level)}）`);
@@ -4462,12 +4742,9 @@ function SpiritDetail({ owned, game, update, showToast, onClose, onEvolve, goTea
             {owned.saint ? (
               <span className="btn-soft"aria-label="已晋升圣阶"> 圣阶 · 上限150 · 克制所有非圣阶</span>
             ) : owned.level >= 100 ? (
-              <button type="button" className="btn-primary"aria-label={`用1枚通圣石将${sp.name}晋升圣阶，现有${game.bag.saintStone}枚`}
-                onClick={() => {
-                  if (game.bag.saintStone < 1) { showToast("通圣石不足：噩梦/圣阶日常副本、至高团战掉落，或商店 8000 金币购买。"); return; }
-                  update((g) => ({ ...g, bag: { ...g.bag, saintStone: g.bag.saintStone - 1 }, owned: g.owned.map((o) => o.uid === owned.uid ? { ...o, saint: true, affection: 100 } : o) }));
-                  showToast(` ${sp.name}晋升圣阶！等级上限150，全属性+18%，克制所有非圣阶精灵且不受克制（圣阶对圣阶恢复正常克制）。`);
-                }}> 晋升圣阶（通圣石×1 · 现有{game.bag.saintStone}）</button>
+<button type="button" className="btn-primary"aria-label={`${sp.name}已满100级，晋升圣阶需前往地图圣阶祭坛举行仪式，现有通圣石${game.bag.saintStone}枚`}
+                onClick={() => showToast("晋升圣阶必须去地图上的「圣阶祭坛」举行仪式，背包里不能直接使用通圣石。打开大地图，点圣阶祭坛节点。")}>
+                 晋升圣阶：去地图·圣阶祭坛（通圣石×1 · 现有{game.bag.saintStone}）</button>
             ) : (
               <span className="btn-soft"aria-label="圣阶晋升条件"> Lv.100 + 通圣石晋升圣阶（上限150）</span>
             )}
@@ -4603,12 +4880,17 @@ function SpiritDetail({ owned, game, update, showToast, onClose, onEvolve, goTea
 /* ---------------- 城镇：任务/商店/背包 ---------------- */
 
 
-/* ---------------- 竞技场 v1.5.4：七段位 · 每段50人两两淘汰 · 冠军进阶 · 赛季累加奖励 ---------------- */
-interface ArenaEntrant { name: string; level: number; power: number; me?: boolean }
+/* ---------------- 竞技场 v1.5.8：七段位 · 初始人数青铜1000递减至王者100 · 两两淘汰轮空 · 对阵分页+观战摘要 · 冠军进阶 · 赛季累加奖励 ---------------- */
+interface ArenaEntrant { name: string; level: number; power: number; me?: boolean; bye?: boolean }
 interface ArenaMatch { a: string; b: string; w: string }
+/** 已赛轮次只存观战摘要（总场次/我的对阵/晋级强者/轮空者），千人对阵不全量存档、不全量渲染。 */
+interface ArenaRoundSummary {
+  round: number; label: string; total: number;
+  my: ArenaMatch | null; top: string[]; bye: string | null;
+}
 interface ArenaBracket {
-  tier: number; round: number; alive: ArenaEntrant[];
-  history: { round: number; label: string; matches: ArenaMatch[] }[];
+  tier: number; round: number; alive: ArenaEntrant[]; total?: number;
+  history: ArenaRoundSummary[];
   done?: "champion" | "out"; reviveUsed?: boolean; reviveOpp?: ArenaEntrant | null;
 }
 interface ArenaState {
@@ -4616,15 +4898,118 @@ interface ArenaState {
   season: string; seasonTier: number; pending: { season: string; tier: number } | null;
   bracket: ArenaBracket | null; reports: string[]; attempts: number;
 }
+/* v1.5.6 竞技场难度整体提高：各段位对手等级/全属性倍率/开场气势/稀有度/AI 递增，
+   黄金起克制阵容+职业布阵+英雄技+合体技，钻石起圣阶对手（星耀2只/王者全队圣阶），
+   星耀/王者整团明星上阵。对手等级随玩家阵容动态上浮（封顶段位基准+14，练级仍可突破），
+   轮次越深对手越强（决赛 +7级/+8.4%属性/+14气势）。数值经离线模拟校准：
+   50级无脑明星团黄金决赛胜率≈56%、铂金决赛≈21%、钻石≈0%，整团羁绊/克制配队明显提升。 */
 const ARENA_TIERS = [
-  { name: "青铜", level: 10, color: "#c47b4a" }, { name: "白银", level: 20, color: "#c9d4e8" },
-  { name: "黄金", level: 32, color: "#ffd54f" }, { name: "铂金", level: 44, color: "#9fd8f7" },
-  { name: "钻石", level: 56, color: "#6ee7ff" }, { name: "星耀", level: 70, color: "#ffb74d" },
-  { name: "王者", level: 85, color: "#ce93d8" },
+  { name: "青铜", entrants: 1000, level: 14, dynOff: -14, statMult: 1.0, charge: 0, saint: 0, rarity: 2, color: "#c47b4a" },
+  { name: "白银", entrants: 800, level: 25, dynOff: -9, statMult: 1.04, charge: 10, saint: 0, rarity: 3, color: "#c9d4e8" },
+  { name: "黄金", entrants: 600, level: 38, dynOff: -4, statMult: 1.09, charge: 25, saint: 0, rarity: 3, color: "#ffd54f" },
+  { name: "铂金", entrants: 450, level: 50, dynOff: 0, statMult: 1.14, charge: 40, saint: 0, rarity: 4, color: "#9fd8f7" },
+  { name: "钻石", entrants: 300, level: 62, dynOff: 6, statMult: 1.19, charge: 55, saint: 1, rarity: 4, color: "#6ee7ff" },
+  { name: "星耀", entrants: 200, level: 76, dynOff: 8, statMult: 1.08, charge: 65, saint: 2, rarity: 5, color: "#ffb74d" },
+  { name: "王者", entrants: 100, level: 92, dynOff: 13, statMult: 1.12, charge: 80, saint: 5, rarity: 5, color: "#ce93d8" },
 ] as const;
+const teamAvgLevelOf = (g: GameState) => {
+  const team = g.team.map((u) => g.owned.find((o) => o.uid === u)).filter((o): o is Owned => !!o);
+  return team.length ? Math.round(team.reduce((s, o) => s + o.level, 0) / team.length) : 5;
+};
+/** 对手段位基准等级：不低于段位下限，随玩家阵容上浮但封顶基准+14。 */
+const arenaBaseLevel = (tier: number, teamAvg: number) =>
+  Math.min(Math.max(ARENA_TIERS[tier]!.level, teamAvg + ARENA_TIERS[tier]!.dynOff), ARENA_TIERS[tier]!.level + 14);
+/** 轮次加成等级：50强及以上0 → 决赛+7，属性同步 +1.2%/级、气势 +2/级（人数越少的高段位起步加成越高）。 */
+const arenaRoundBonus = (alive: number) =>
+  alive >= 50 ? 0 : alive >= 25 ? 1 : alive >= 13 ? 2 : alive >= 7 ? 3 : alive >= 4 ? 5 : 7;
+const arenaDiffTags = (tier: number, alive: number): string[] => {
+  const t = ARENA_TIERS[tier]!;
+  const tags = [`全属性×${(t.statMult * (1 + arenaRoundBonus(alive) * 0.012)).toFixed(2)}`];
+  if (t.charge > 0) tags.push(`开场气势${Math.min(100, t.charge + arenaRoundBonus(alive) * 2)}`);
+  if (tier >= 2) tags.push("克制阵容", "职业布阵", "AI集火残血/治疗", "英雄技", tier >= 4 ? "五人合体技" : tier >= 3 ? "三人合体技" : "双人合体技");
+  else if (tier >= 1) tags.push("职业布阵");
+  if (t.saint > 0) tags.push(t.saint >= 5 ? "全队圣阶" : `圣阶对手×${t.saint + (alive <= 4 ? 1 : 0)}`);
+  if (tier >= 5) tags.push("整团明星上阵");
+  return tags;
+};
+/** 竞技场对手阵容：按玩家阵容系别克制选将 + 职业齐全 + 同系凑英雄技；
+    钻石带明星 CP 对，星耀/王者整团明星（选克制玩家的那一团）。 */
+function arenaTeamIds(g: GameState, tier: number, seed: number): number[] {
+  const playerEls = g.team.map((u) => g.owned.find((o) => o.uid === u))
+    .filter((o): o is Owned => !!o).map((o) => branchElOf(o));
+  const counterScore = (el: ElementId) => playerEls.reduce((s, e) => s + elementMult(el, e), 0);
+  const finalId = (chainId: number) => SPECIES.find((x) => x.chainId === chainId && x.isFinal)!.id;
+  if (tier >= 5) {
+    const groups = STAR_GROUPS.map((grp, gi) => ({
+      gi, score: grp.chains.reduce((s, c) => s + counterScore(speciesById(finalId(c)).el), 0),
+    })).sort((a, b) => b.score - a.score);
+    const pick = groups[seed % 2 === 0 ? 0 : Math.min(1, groups.length - 1)]!;
+    return STAR_GROUPS[pick.gi]!.chains.map(finalId);
+  }
+  const anchor = ELEMENT_IDS.map((el) => ({ el, s: counterScore(el) })).sort((a, b) => b.s - a.s)[0]!.el;
+  const pool = SPECIES.filter((x) => x.isFinal && x.rarity >= ARENA_TIERS[tier]!.rarity && !STAR_CHAIN_IDS.has(x.chainId));
+  const scored = pool.map((sp) => ({
+    sp,
+    score: counterScore(sp.el) * 1.6 + sp.rarity * 0.7
+      + (tier >= 2 && sp.el === anchor ? 1.4 : 0)
+      + ((hashStr(`${seed}:${sp.id}`) % 100) / 100) * 0.9,
+  })).sort((a, b) => b.score - a.score);
+  const picked: typeof pool = [];
+  const take = (sp: (typeof pool)[number] | undefined) => {
+    if (sp && !picked.some((p) => p.chainId === sp.chainId) && picked.length < 5) picked.push(sp);
+  };
+  if (tier >= 4) {
+    const cp = CP_PAIRS.map((p) => ({ p, s: counterScore(speciesById(finalId(p.a)).el) + counterScore(speciesById(finalId(p.b)).el) }))
+      .sort((a, b) => b.s - a.s)[seed % 3]!;
+    take(speciesById(finalId(cp.p.a))); take(speciesById(finalId(cp.p.b)));
+  }
+  if (tier >= 2) {
+    for (const want of ["guardian", "healer", "support"] as const) {
+      take(scored.find((x) => professionOf(x.sp.chainId) === want && !picked.some((p) => p.chainId === x.sp.chainId))?.sp);
+    }
+  }
+  for (const x of scored) { if (picked.length >= 5) break; take(x.sp); }
+  const profOrder: Record<string, number> = { guardian: 0, striker: 1, mage: 2, assassin: 3, archer: 4, summoner: 5, control: 6, medium: 7, support: 8, healer: 9 };
+  return picked.sort((a, b) => (profOrder[professionOf(a.chainId)] ?? 5) - (profOrder[professionOf(b.chainId)] ?? 5)).map((sp) => sp.id);
+}
 const ARENA_ROUND_LABEL = (alive: number) =>
-  alive >= 50 ? "50强战" : alive >= 25 ? "25强战" : alive >= 13 ? "13强战" : alive >= 7 ? "7强战" : alive >= 4 ? "半决赛" : "决赛";
-const ARENA_NAMES = ["阿凯", "小葵", "雷恩", "雪乃", "大壮", "铃音", "夜枭", "桃子", "铁柱", "星野", "洛洛", "寒锋", "米娅", "石头", "樱子", "疾风", "阿梨", "玄武", "小满", "苍蓝", "红叶", "阿哲", "月见", "烈阳", "小七", "霜降", "阿布", "云朵", "黑曜", "小雪", "阿翔", "琉璃", "大海", "枫铃", "阿岩", "紫苑", "小虎", "冰河", "阿岚", "金盏", "夜阑", "小鹿", "沧海", "阿葵", "霜月", "雷霆", "小桃", "玄冰", "阿澈", "星尘", "洛神", "阿蛮", "清风", "小焰", "寒星", "阿萝"];
+  alive <= 2 ? "决赛" : alive === 3 ? "三强战" : alive === 4 ? "半决赛" : `${alive}强战`;
+/** 某段位完整晋级路线，如青铜 1000强 → 500强 → 250强 → 125强 → 63强 → 32强 → 16强 → 8强 → 半决赛 → 决赛。 */
+const arenaPathLabel = (total: number) => {
+  const parts: string[] = [];
+  let n = total;
+  while (n > 2) { parts.push(n === 4 ? "半决赛" : n === 3 ? "三强战" : `${n}强`); n = Math.ceil(n / 2); }
+  parts.push("决赛");
+  return parts.join(" → ");
+};
+/** 本轮轮空者下标（-1=无人轮空）：人数为奇数时，尚未轮空过的最强者轮空；
+    若剩余者全轮空过（如70人档三强），重复轮空优先给NPC，玩家最多轮空一次。 */
+const arenaByeIndex = (alive: ArenaEntrant[]): number => {
+  if (alive.length % 2 === 0 || alive.length < 3) return -1;
+  let best = -1;
+  alive.forEach((e, i) => { if (!e.bye && (best < 0 || e.power > alive[best]!.power)) best = i; });
+  if (best >= 0) return best;
+  alive.forEach((e, i) => { if (!e.me && (best < 0 || e.power > alive[best]!.power)) best = i; });
+  return best >= 0 ? best : 0;
+};
+/** 本轮全部对阵（不含轮空者），与 myOpponent / simulateRound 共用同一配对规则。 */
+const arenaPairs = (alive: ArenaEntrant[]): [ArenaEntrant, ArenaEntrant][] => {
+  const byeIdx = arenaByeIndex(alive);
+  const rest = alive.filter((_, i) => i !== byeIdx);
+  const pairs: [ArenaEntrant, ArenaEntrant][] = [];
+  for (let i = 0; i + 1 < rest.length; i += 2) pairs.push([rest[i]!, rest[i + 1]!]);
+  return pairs;
+};
+const ARENA_NAMES = ["阿凯", "小葵", "雷恩", "雪乃", "大壮", "铃音", "夜枭", "桃子", "铁柱", "星野", "洛洛", "寒锋", "米娅", "石头", "樱子", "疾风", "阿梨", "玄武", "小满", "苍蓝", "红叶", "阿哲", "月见", "烈阳", "小七", "霜降", "阿布", "云朵", "黑曜", "小雪", "阿翔", "琉璃", "大海", "枫铃", "阿岩", "紫苑", "小虎", "冰河", "阿岚", "金盏", "夜阑", "小鹿", "沧海", "阿葵", "霜月", "雷霆", "小桃", "玄冰", "阿澈", "星尘", "洛神", "阿蛮", "清风", "小焰", "寒星", "阿萝", "青岚", "白泽", "赤霄", "紫电", "金乌", "玉兔", "银河", "流萤", "听雪", "望舒", "扶苏", "长安", "临渊", "归尘", "栖凤", "逐日", "揽月", "听风", "观澜", "枕星", "踏浪", "凌霄", "破晓", "未央", "南栀", "北辰", "西楼", "东篱", "清晏", "昭昭", "晏晏", "栖迟", "云舒", "雾隐", "枫眠", "雪霁", "月白", "星沉", "海晏", "山青", "水遥", "花朝", "叶落", "秋实", "春晖", "夏蝉", "冬藏", "晨曦", "暮云", "夜航"];
+/** 千人赛唯一训练师名：精选名 + 姓氏×名字组合（36×36），去重且避开玩家名，足够青铜999名NPC。 */
+const ARENA_SURNAMES = ["林", "沈", "顾", "陆", "苏", "江", "秦", "楚", "萧", "叶", "白", "韩", "唐", "宋", "许", "何", "吕", "张", "孔", "曹", "严", "华", "金", "魏", "陶", "姜", "谢", "邹", "柏", "章", "云", "潘", "葛", "范", "彭", "郎"];
+const ARENA_GIVEN = ["星野", "子昂", "清晏", "望舒", "扶苏", "长安", "临渊", "归尘", "栖凤", "逐日", "揽月", "听风", "观澜", "枕星", "踏浪", "凌霄", "破晓", "未央", "南栀", "北辰", "西楼", "东篱", "昭昭", "晏晏", "栖迟", "云舒", "雾隐", "枫眠", "雪霁", "月白", "星沉", "海晏", "山青", "水遥", "花朝", "叶落"];
+const arenaNames = (count: number, exclude: string): string[] => {
+  const pool = new Set<string>(ARENA_NAMES);
+  for (const sn of ARENA_SURNAMES) for (const gv of ARENA_GIVEN) pool.add(sn + gv);
+  pool.delete(exclude);
+  return [...pool].sort(() => Math.random() - 0.5).slice(0, count);
+};
 const seasonIdOf = (d = new Date()) => `${d.getFullYear()}-${d.getMonth() + 1}`;
 const seasonThemeIdx = (season: string) => {
   const [y = 2027, m = 1] = season.split("-").map(Number);
@@ -4729,7 +5114,22 @@ function normalizeArena(raw: unknown): ArenaState {
     season: typeof r.season === "string" ? r.season : base.season,
     seasonTier: Math.min(6, Math.max(0, Math.floor(num(r.seasonTier, 0)))),
     pending: r.pending && typeof r.pending.season === "string" ? { season: r.pending.season, tier: Math.min(6, Math.max(0, Math.floor(num(r.pending.tier, 0)))) } : null,
-    bracket: r.bracket && Array.isArray(r.bracket.alive) && r.bracket.alive.length > 0 ? r.bracket : null,
+    bracket: r.bracket && Array.isArray(r.bracket.alive) && r.bracket.alive.length > 0 ? {
+      ...r.bracket,
+      history: (Array.isArray(r.bracket.history) ? r.bracket.history : []).map((h) => {
+        const hh = h as ArenaRoundSummary & { matches?: ArenaMatch[] };
+        if (Array.isArray(hh.matches)) {
+          const byeM = hh.matches.find((m) => m.b === "轮空");
+          return {
+            round: hh.round, label: hh.label, total: hh.matches.length - (byeM ? 1 : 0),
+            my: hh.matches.find((m) => m.a.includes("（我）") || m.b.includes("（我）")) ?? null,
+            top: hh.matches.filter((m) => m.b !== "轮空").slice(0, 8).map((m) => m.w),
+            bye: byeM ? byeM.a : null,
+          };
+        }
+        return { round: hh.round, label: hh.label, total: hh.total ?? 0, my: hh.my ?? null, top: Array.isArray(hh.top) ? hh.top.slice(0, 8) : [], bye: hh.bye ?? null };
+      }),
+    } : null,
     reports: Array.isArray(r.reports) ? r.reports.filter((x) => typeof x === "string").slice(0, 30) : [],
     attempts: Math.max(0, Math.floor(num(r.attempts, 0))),
   };
@@ -4748,41 +5148,73 @@ function normalizeArena(raw: unknown): ArenaState {
 }
 function makeBracket(g: GameState): ArenaBracket {
   const tier = g.arena.tier;
-  const baseLv = ARENA_TIERS[tier]!.level;
-  const teamLv = Math.max(5, Math.round(g.team.filter(Boolean).reduce((sum, u) => sum + (g.owned.find((o) => o.uid === u)?.level ?? 0), 0) / Math.max(1, g.team.filter(Boolean).length)));
-  const names = [...ARENA_NAMES].sort(() => Math.random() - 0.5).slice(0, 49);
+  const total = ARENA_TIERS[tier]!.entrants;
+  const npcCount = total - 1;
+  const teamLv = teamAvgLevelOf(g);
+  const baseLv = arenaBaseLevel(tier, teamLv);
+  const names = arenaNames(npcCount, g.trainer);
   const npcs: ArenaEntrant[] = names.map((name, i) => {
-    const level = Math.max(3, Math.round(baseLv + (i / 49 - 0.35) * 14 + (Math.random() * 6 - 3)));
-    return { name, level, power: Math.round(powerOf(SPECIES[10]!, level) * 5 * (0.8 + Math.random() * 0.45)) };
-  });
-  const me: ArenaEntrant = { name: g.trainer, level: teamLv, power: Math.round(powerOf(SPECIES[10]!, teamLv) * 5), me: true };
-  const alive = [...npcs];
-  alive.splice(Math.floor(Math.random() * 25) * 2, 0, me);
-  return { tier, round: 1, alive, history: [] };
+    const level = Math.max(3, Math.round(baseLv + (npcCount > 1 ? i / (npcCount - 1) : 0.5) * 12 - 3.84 + (Math.random() * 4 - 2)));
+    return { name, level, power: Math.round(powerOf(SPECIES[10]!, level) * 5 * ARENA_TIERS[tier]!.statMult * (1 + tier * 0.06) * (0.85 + Math.random() * 0.4)) };
+  }).sort((a, b) => b.power - a.power);
+  const teamPower = g.team.map((u) => g.owned.find((o) => o.uid === u))
+    .filter((o): o is Owned => !!o).reduce((s, o) => s + ownedPower(o), 0);
+  const me: ArenaEntrant = { name: g.trainer, level: teamLv, power: teamPower, me: true };
+  /* 种子排位：强弱对阵，玩家首轮对中位种子，越往后对手越强 */
+  const midIdx = Math.floor(npcCount / 2);
+  const myFoe = npcs[midIdx]!;
+  const rest = npcs.filter((_, i) => i !== midIdx);
+  const pairs: ArenaEntrant[][] = [];
+  for (let i = 0; i < rest.length / 2; i++) pairs.push([rest[i]!, rest[rest.length - 1 - i]!]);
+  pairs.sort(() => Math.random() - 0.5);
+  const alive = [...pairs.flat(), myFoe, me];
+  return { tier, round: 1, alive, total, history: [] };
 }
 /** 当前轮玩家对阵（null=轮空）。 */
 function myOpponent(b: ArenaBracket): ArenaEntrant | null {
-  const i = b.alive.findIndex((e) => e.me);
-  if (i < 0) return null;
-  const pairStart = i % 2 === 0 ? i : i - 1;
-  return b.alive[pairStart + (i % 2 === 0 ? 1 : 0)] ?? null;
+  const byeIdx = arenaByeIndex(b.alive);
+  if (byeIdx >= 0 && b.alive[byeIdx]!.me) return null;
+  for (const [x, y] of arenaPairs(b.alive)) {
+    if (x.me) return y;
+    if (y.me) return x;
+  }
+  return null;
 }
 function simulateRound(b: ArenaBracket, iWon: boolean): ArenaBracket {
   const matches: ArenaMatch[] = [];
   const winners: ArenaEntrant[] = [];
-  for (let i = 0; i + 1 < b.alive.length; i += 2) {
-    const a = b.alive[i]!; const c = b.alive[i + 1]!;
+  for (const [a, c] of arenaPairs(b.alive)) {
     let w: ArenaEntrant;
     if (a.me || c.me) w = iWon ? (a.me ? a : c) : (a.me ? c : a);
     else w = a.power * (0.8 + Math.random() * 0.45) >= c.power * (0.8 + Math.random() * 0.45) ? a : c;
     matches.push({ a: a.me ? `${a.name}（我）` : a.name, b: c.me ? `${c.name}（我）` : c.name, w: w.me ? `${w.name}（我）` : w.name });
     winners.push(w);
   }
-  const bye = b.alive.length % 2 === 1 ? b.alive[b.alive.length - 1]! : null;
-  if (bye) matches.push({ a: bye.me ? `${bye.name}（我）` : bye.name, b: "轮空", w: bye.me ? `${bye.name}（我）` : bye.name });
-  const alive = bye ? [bye, ...winners] : winners;
+  const byeIdx = arenaByeIndex(b.alive);
+  const bye = byeIdx >= 0 ? { ...b.alive[byeIdx]!, bye: true } : null;
+  const byeMatch: ArenaMatch | null = bye ? { a: bye.me ? `${bye.name}（我）` : bye.name, b: "轮空", w: bye.me ? `${bye.name}（我）` : bye.name } : null;
+  const advanced = bye ? [...winners, bye] : winners;
+  /* 下一轮重新种子排位：强弱对阵，强者越往后才相遇 */
+  const seeded = [...advanced].sort((x, y) => y.power - x.power);
+  const alive: ArenaEntrant[] = [];
+  if (seeded.length % 2 === 1) {
+    /* 奇数时先把轮空候选（未轮空最强者）放队尾，其余强弱配对；实际轮空由 arenaByeIndex 判定 */
+    const candIdx = arenaByeIndex(seeded);
+    const cand = seeded[candIdx]!;
+    const rest = seeded.filter((_, i) => i !== candIdx);
+    for (let i = 0; i < rest.length / 2; i++) alive.push(rest[i]!, rest[rest.length - 1 - i]!);
+    alive.push(cand);
+  } else {
+    for (let i = 0; i < seeded.length / 2; i++) alive.push(seeded[i]!, seeded[seeded.length - 1 - i]!);
+  }
+  const summary: ArenaRoundSummary = {
+    round: b.round, label: ARENA_ROUND_LABEL(b.alive.length), total: matches.length,
+    my: matches.find((m) => m.a.includes("（我）") || m.b.includes("（我）")) ?? (byeMatch?.a.includes("（我）") ? byeMatch : null),
+    top: [...winners].sort((x, y) => y.power - x.power).slice(0, 8).map((w) => w.me ? `${w.name}（我）` : w.name),
+    bye: bye ? (bye.me ? `${bye.name}（我）` : bye.name) : null,
+  };
   return { ...b, round: b.round + 1, alive, reviveOpp: null,
-    history: [...b.history, { round: b.round, label: ARENA_ROUND_LABEL(b.alive.length), matches }] };
+    history: [...b.history, summary] };
 }
 /** 竞技场战斗结算：胜=晋级/夺冠进阶，负=复活赛或出局。返回新状态与播报。 */
 function applyArenaResult(g: GameState, won: boolean): [GameState, string] {
@@ -4793,7 +5225,7 @@ function applyArenaResult(g: GameState, won: boolean): [GameState, string] {
   const report = (msg: string) => [msg, ...a.reports].slice(0, 30);
   if (!won) {
     if (!b.reviveUsed && !b.reviveOpp) {
-      const opp: ArenaEntrant = { name: ARENA_NAMES[Math.floor(Math.random() * ARENA_NAMES.length)]!, level: ARENA_TIERS[b.tier]!.level + 2, power: 0 };
+      const opp: ArenaEntrant = { name: ARENA_NAMES[Math.floor(Math.random() * ARENA_NAMES.length)]!, level: arenaBaseLevel(b.tier, teamAvgLevelOf(g)), power: 0 };
       const msg = `${tierName}段位赛${label}惜败，连胜中断。复活赛机会：击败${opp.name}即可重回对阵图`;
       return [{ ...g, arenaPoints: Math.max(0, g.arenaPoints - 10),
         arena: { ...a, streak: 0, bracket: { ...b, reviveUsed: true, reviveOpp: opp }, reports: report(msg) } }, msg];
@@ -4805,18 +5237,20 @@ function applyArenaResult(g: GameState, won: boolean): [GameState, string] {
   const wasRevive = !!b.reviveOpp;
   const next = simulateRound(b, true);
   const streak = a.streak + 1;
-  const coinsGain = 20 + b.tier * 15 + b.round * 10;
+  const coinsGain = 25 + b.tier * 20 + b.round * 12;
   const goldGain = 150 * (b.tier + 1) * b.round;
   if (next.alive.length === 1 && next.alive[0]!.me) {
     const promoted = Math.min(6, b.tier + 1);
+    const totalN = b.total ?? ARENA_TIERS[b.tier]!.entrants;
     const msg = promoted > b.tier
-      ? `${tierName}段位赛50人淘汰赛夺冠！进阶${ARENA_TIERS[promoted]!.name}段位，冠军奖励到账`
-      : `王者段位赛50人淘汰赛夺冠！卫冕王者，冠军奖励到账`;
-    return [{ ...g, gold: g.gold + goldGain + 3000 * (b.tier + 1), gems: g.gems + 30 + b.tier * 20,
-      arenaPoints: g.arenaPoints + 100 + b.tier * 25,
-      arena: { ...a, tier: promoted, seasonTier: Math.max(a.seasonTier, promoted), coins: a.coins + coinsGain + 300 + b.tier * 200,
+      ? `${tierName}段位赛${totalN}人淘汰赛夺冠！进阶${ARENA_TIERS[promoted]!.name}段位，冠军奖励到账`
+      : `王者段位赛${totalN}人淘汰赛夺冠！卫冕王者，冠军奖励到账`;
+    const [gEx, exMsg] = grantExclusiveShard(g, 500, 30 + b.tier * 8);
+    return [{ ...gEx, gold: gEx.gold + goldGain + 3000 * (b.tier + 1), gems: gEx.gems + 30 + b.tier * 20,
+      arenaPoints: gEx.arenaPoints + 100 + b.tier * 25,
+      arena: { ...a, tier: promoted, seasonTier: Math.max(a.seasonTier, promoted), coins: a.coins + coinsGain + 400 + b.tier * 250,
         streak, bestStreak: Math.max(a.bestStreak, streak), wins: a.wins + 1, champs: a.champs + 1,
-        bracket: { ...next, done: "champion" }, reports: report(msg) } }, msg];
+        bracket: { ...next, done: "champion" }, reports: report(exMsg ? `${msg} ${exMsg}` : msg) } }, exMsg ? `${msg} ${exMsg}` : msg];
   }
   const msg = wasRevive
     ? `复活赛获胜，重回${tierName}段位赛对阵图，晋级${ARENA_ROUND_LABEL(next.alive.length)}（剩${next.alive.length}人）`
@@ -4826,18 +5260,19 @@ function applyArenaResult(g: GameState, won: boolean): [GameState, string] {
       wins: a.wins + 1, bracket: next, reports: report(msg) } }, msg];
 }
 
-type MapPlace = "tower" | "arena" | "dungeon" | "explore" | "home" | "shop";
+type MapPlace = "tower" | "arena" | "dungeon" | "explore" | "home" | "shop" | "saint";
 const PLACE_TITLE: Record<MapPlace, string> = {
   tower: "试炼塔", arena: "竞技场", dungeon: "日常副本",
-  explore: "随机探险 · 精灵派遣", home: "家园小屋", shop: "家园商店",
+  explore: "随机探险 · 精灵派遣", home: "家园小屋", shop: "家园商店", saint: "圣阶祭坛",
 };
 
-/* v1.5.4 竞技场面板：段位徽章/50人对阵图/复活赛/赛季累加奖励/商店/战报，分页签不堆叠 */
+/* 竞技场面板：段位徽章/对阵图（青铜1000人递减至王者100人，对阵分页每页20场+我的路径+观战摘要）/复活赛/赛季累加奖励/商店/战报，分页签不堆叠 */
 function ArenaPanel({ game, setGame, toast, onBattle }: {
   game: GameState; setGame: React.Dispatch<React.SetStateAction<GameState | null>>;
   toast: (m: string) => void; onBattle: (stage: Stage) => void;
 }) {
   const [tab, setTab] = useState<"bracket" | "rewards" | "shop" | "reports">("bracket");
+  const [pairPage, setPairPage] = useState(0);
   const a = game.arena;
   const tier = ARENA_TIERS[a.tier]!;
   const theme = SEASON_THEMES[seasonThemeIdx(a.season)]!;
@@ -4846,17 +5281,26 @@ function ArenaPanel({ game, setGame, toast, onBattle }: {
   const daysLeft = Math.max(1, Math.ceil((seasonEnd.getTime() - now.getTime()) / 86400000));
   const b = a.bracket;
   const opp = b && !b.done ? (b.reviveOpp ?? myOpponent(b)) : null;
+  /* 千人对阵分页：每页20场，只渲染当前页，低端机不卡 */
+  const pairs = b && !b.done ? arenaPairs(b.alive) : [];
+  const byeIdx = b && !b.done ? arenaByeIndex(b.alive) : -1;
+  const PAIR_PAGE_SIZE = 20;
+  const pairPageCount = Math.max(1, Math.ceil(pairs.length / PAIR_PAGE_SIZE));
+  const pairPageSafe = Math.min(pairPage, pairPageCount - 1);
+  const pagePairs = pairs.slice(pairPageSafe * PAIR_PAGE_SIZE, pairPageSafe * PAIR_PAGE_SIZE + PAIR_PAGE_SIZE);
+  const myPairIdx = pairs.findIndex(([x, y]) => x.me || y.me);
+  useEffect(() => { setPairPage(0); }, [b?.round, b?.tier, b?.total]);
   const fight = (o: ArenaEntrant) => {
-    const rarity = Math.min(5, 2 + Math.floor((b?.tier ?? 0) / 2));
-    const pool = SPECIES.filter((x) => x.isFinal && x.rarity >= rarity && !STAR_CHAIN_IDS.has(x.chainId));
-    const seed = hashStr(o.name + a.attempts);
-    const poolIds = Array.from({ length: 5 }, (_, i) => pool[(seed + i * 37) % pool.length]!.id);
+    const tierIdx = b?.tier ?? a.tier;
+    const alive = b?.alive.length ?? tier.entrants;
+    const level = o.level + arenaRoundBonus(alive) + (b?.reviveOpp ? 3 : 0);
+    const poolIds = arenaTeamIds(game, tierIdx, hashStr(`${o.name}:${a.attempts}:${b?.round ?? 1}`));
     onBattle({
-      id: `arena-t${b?.tier ?? a.tier}-r${b?.round ?? 1}${b?.reviveOpp ? "-revive" : ""}`,
+      id: `arena-t${tierIdx}-r${b?.round ?? 1}-a${alive}${b?.reviveOpp ? "-revive" : ""}`,
       region: REGIONS[16]!, regionIndex: 16, index: 0, globalIndex: 99,
-      name: `${tier.name}段位赛·${b?.reviveOpp ? "复活赛" : ARENA_ROUND_LABEL(b?.alive.length ?? 50)} vs ${o.name}`,
-      isBoss: (b?.alive.length ?? 50) <= 4, level: o.level, teamSize: 5, energy: 0,
-      recommendPower: Math.round(powerOf(SPECIES[10]!, o.level) * 5 * 0.62), poolIds,
+      name: `${tier.name}段位赛·${b?.reviveOpp ? "复活赛" : ARENA_ROUND_LABEL(alive)} vs ${o.name}`,
+      isBoss: alive <= 4 || tierIdx >= 5, level, teamSize: 5, energy: 0,
+      recommendPower: Math.round(powerOf(SPECIES[10]!, level) * 5 * ARENA_TIERS[tierIdx]!.statMult * (1 + tierIdx * 0.07)), poolIds,
     } as Stage & { poolIds: number[] });
   };
   const seg = (opts: readonly (readonly [typeof tab, string])[]) => (
@@ -4885,7 +5329,7 @@ function ArenaPanel({ game, setGame, toast, onBattle }: {
         {ARENA_TIERS.map((t, i) => (
           <span key={t.name} className="flex flex-col items-center gap-0.5" style={{ opacity: i <= a.tier ? 1 : 0.42 }}>
             <img src={ARENA_BADGES[i]} alt="" aria-hidden className="h-9 w-9 rounded-lg object-cover" style={{ border: i === a.tier ? `2px solid ${t.color}` : "1px solid rgba(216,178,106,.4)" }} />
-            <span className="text-[9px] font-black" style={{ color: i === a.tier ? t.color : "#a9a3c4" }}>{t.name}</span>
+            <span className="text-[9px] font-black" style={{ color: i === a.tier ? t.color : "#a9a3c4" }}>{t.name}·{t.entrants}人</span>
           </span>
         ))}
       </div>
@@ -4910,12 +5354,21 @@ function ArenaPanel({ game, setGame, toast, onBattle }: {
           {!b && (
             <div className="text-center">
               <p className="text-sm font-bold leading-6 text-[#d8d2ea]">
-                {tier.name}段位赛：50名训练师两两对战淘汰晋级<br />
-                50强 → 25强 → 13强 → 7强 → 半决赛 → 决赛<br />
+                {tier.name}段位赛：{tier.entrants}名训练师两两对战淘汰晋级（段位越高参赛人数越少：青铜1000人 → 白银800 → 黄金600 → 铂金450 → 钻石300 → 星耀200 → 王者100人）<br />
+                {arenaPathLabel(tier.entrants)}，奇数轮最强者轮空（你最多轮空一次），越往后对手越强<br />
                 最后夺冠者进阶{a.tier < 6 ? `下一段位【${ARENA_TIERS[a.tier + 1]!.name}】` : "（王者卫冕）"}，输了有一次复活赛，段位保护不掉段。
               </p>
-              <button type="button" className="btn-primary mt-3 !px-8 !py-3 text-base" aria-label={`报名${tier.name}段位赛，50人淘汰赛`}
-                onClick={() => { setGame((g) => g ? { ...g, arena: { ...g.arena, attempts: g.arena.attempts + 1, bracket: makeBracket(g) } } : g); toast(`${tier.name}段位赛开赛！50人对阵图已生成`); }}>
+              <div className="mx-auto mt-2 max-w-md rounded-2xl px-3 py-2 text-left" style={{ background: "rgba(14,17,42,.66)", border: "1px solid rgba(255,120,90,.55)" }} role="note" aria-label={`${tier.name}段位难度`}>
+                <div className="text-xs font-black text-[#ffb74d]">本段难度：对手基准 Lv.{arenaBaseLevel(a.tier, teamAvgLevelOf(game))}（随你的阵容上浮，决赛再+7级）</div>
+                <div className="mt-1 flex flex-wrap gap-1">
+                  {arenaDiffTags(a.tier, tier.entrants).map((t) => (
+                    <span key={t} className="rounded-full px-2 py-0.5 text-[10px] font-black text-[#ffd9a8]" style={{ background: "rgba(255,122,47,.22)", border: "1px solid rgba(255,150,90,.5)" }}>{t}</span>
+                  ))}
+                </div>
+                <div className="mt-1 text-[11px] font-bold leading-4 text-[#c9c2e0]">开战前先看克制与布阵：整团羁绊、英雄技、合体技凑齐再上，无脑碾压在黄金以上行不通。</div>
+              </div>
+              <button type="button" className="btn-primary mt-3 !px-8 !py-3 text-base" aria-label={`报名${tier.name}段位赛，${tier.entrants}人淘汰赛`}
+                onClick={() => { setGame((g) => g ? { ...g, arena: { ...g.arena, attempts: g.arena.attempts + 1, bracket: makeBracket(g) } } : g); toast(`${tier.name}段位赛开赛！${tier.entrants}人对阵图已生成`); }}>
                 报名{tier.name}段位赛
               </button>
             </div>
@@ -4926,7 +5379,7 @@ function ArenaPanel({ game, setGame, toast, onBattle }: {
               <div className="star-twinkle pointer-events-none absolute right-4 top-6 text-[#ffd54f]" style={{ animationDelay: ".6s" }} aria-hidden><GameIcon name="star" size={20} /></div>
               <img src={ARENA_BADGES[7]} alt="冠军奖杯" className="mx-auto h-28 w-28 rounded-3xl object-cover" style={{ border: "2px solid #ffd54f", boxShadow: "0 0 34px rgba(255,213,79,.65)" }} />
               <div className="anim-ult-name mt-2 text-2xl font-black text-[#ffd54f]">{ARENA_TIERS[b.tier]!.name}段位赛 · 冠军！</div>
-              <p className="mt-1 text-sm font-bold text-[#f7ecd2]">50人淘汰赛一路杀到最后，{b.tier < 6 ? `已进阶【${ARENA_TIERS[a.tier]!.name}段位】` : "王者卫冕成功"}。赛季奖励按本赛季最高段位累加结算。</p>
+              <p className="mt-1 text-sm font-bold text-[#f7ecd2]">{b.total ?? ARENA_TIERS[b.tier]!.entrants}人淘汰赛一路杀到最后，{b.tier < 6 ? `已进阶【${ARENA_TIERS[a.tier]!.name}段位】` : "王者卫冕成功"}。赛季奖励按本赛季最高段位累加结算。</p>
               <div className="mt-2 flex items-end justify-center gap-2"><TrainerAvatar outfit={game.outfit} size={64} /></div>
               <button type="button" className="btn-primary mt-3 !px-8" aria-label="收下冠军荣誉，开启新一届段位赛"
                 onClick={() => setGame((g) => g ? { ...g, arena: { ...g.arena, bracket: null } } : g)}>收下荣誉</button>
@@ -4945,14 +5398,19 @@ function ArenaPanel({ game, setGame, toast, onBattle }: {
             <>
               <div className="flex items-center justify-between text-sm font-black text-[#ffd54f]">
                 <span>{ARENA_TIERS[b.tier]!.name}段位赛 · {b.reviveOpp ? "复活赛" : ARENA_ROUND_LABEL(b.alive.length)}</span>
-                <span>剩{b.alive.length}人 · 第{b.round}轮</span>
+                <span>剩{b.alive.length}/{b.total ?? ARENA_TIERS[b.tier]!.entrants}人 · 第{b.round}轮</span>
               </div>
               {opp ? (
                 <div className="mt-2 rounded-2xl p-3" style={{ background: "rgba(14,17,42,.66)", border: "1px solid rgba(255,213,79,.55)" }}>
                   <div className="flex items-center justify-between gap-2">
                     <span className="flex items-center gap-2 text-sm font-black text-[#f7ecd2]"><TrainerAvatar outfit={game.outfit} size={36} />{game.trainer}（我）</span>
                     <span className="vs-badge rounded-full px-2 py-0.5 text-[11px] font-black text-[#3a2a08]" style={{ background: "linear-gradient(180deg,#ffe9a8,#e8c578)" }}>VS</span>
-                    <span className="text-right text-sm font-black text-[#f7ecd2]">{opp.name}<br /><span className="text-[11px] text-[#a9a3c4]">阵容 Lv.{opp.level}</span></span>
+                    <span className="text-right text-sm font-black text-[#f7ecd2]">{opp.name}<br /><span className="text-[11px] text-[#a9a3c4]">阵容 Lv.{opp.level + arenaRoundBonus(b.alive.length) + (b.reviveOpp ? 3 : 0)}</span></span>
+                  </div>
+                  <div className="mt-1.5 flex flex-wrap justify-center gap-1" aria-label="本场对手强化">
+                    {arenaDiffTags(b.tier, b.alive.length).map((t) => (
+                      <span key={t} className="rounded-full px-2 py-0.5 text-[10px] font-black text-[#ffd9a8]" style={{ background: "rgba(255,122,47,.22)", border: "1px solid rgba(255,150,90,.5)" }}>{t}</span>
+                    ))}
                   </div>
                   <button type="button" className="btn-primary mt-2.5 w-full !py-3 text-base" aria-label={`${b.reviveOpp ? "复活赛" : ARENA_ROUND_LABEL(b.alive.length)}，挑战${opp.name}`}
                     onClick={() => fight(opp)}>
@@ -4969,35 +5427,65 @@ function ArenaPanel({ game, setGame, toast, onBattle }: {
                   </button>
                 </div>
               )}
-              <div className="mt-3 text-xs font-black text-[#a9a3c4]">本轮全部对阵（{Math.floor(b.alive.length / 2)}场{b.alive.length % 2 ? " + 1人轮空" : ""}）</div>
+              <div className="mt-3 rounded-2xl px-3 py-2" style={{ background: "rgba(255,213,79,.12)", border: "1px solid rgba(255,213,79,.5)" }} aria-label="我的晋级路径">
+                <div className="text-xs font-black text-[#ffd54f]">我的路径：{arenaPathLabel(b.alive.length)}</div>
+                <div className="mt-0.5 text-[11px] font-bold text-[#e8dfc8]">还需连胜 {Math.max(1, Math.ceil(Math.log2(Math.max(2, b.alive.length))))} 场夺冠进阶 · 已赛 {b.history.length} 轮 · 本轮 {pairs.length} 场两两淘汰{byeIdx >= 0 ? " + 1人轮空" : ""}</div>
+              </div>
+              <div className="mt-3 flex items-center justify-between gap-2">
+                <span className="text-xs font-black text-[#a9a3c4]">本轮对阵图（共{pairs.length}场）</span>
+                {myPairIdx >= 0 && (
+                  <button type="button" className="btn-soft !px-3 !py-1 text-[11px]" aria-label="定位我的对阵"
+                    onClick={() => setPairPage(Math.floor(myPairIdx / PAIR_PAGE_SIZE))}>定位我的对阵</button>
+                )}
+              </div>
               <div className="mt-1.5 grid grid-cols-2 gap-1.5">
-                {Array.from({ length: Math.ceil(b.alive.length / 2) }, (_, i) => {
-                  const x = b.alive[i * 2]!; const y = b.alive[i * 2 + 1];
-                  const mine = x.me || y?.me;
+                {pagePairs.map(([x, y], i) => {
+                  const mine = x.me || y.me;
                   return (
-                    <div key={i} className="rounded-xl px-2 py-1.5 text-[11px] font-bold leading-4"
+                    <div key={pairPageSafe * PAIR_PAGE_SIZE + i} className="rounded-xl px-2 py-1.5 text-[11px] font-bold leading-4"
                       style={{ background: mine ? "rgba(255,213,79,.22)" : "rgba(14,17,42,.55)", border: `1px solid ${mine ? "#ffd54f" : "rgba(216,178,106,.3)"}`, color: "#e8dfc8" }}>
+                      <span className="text-[#8f97b8]">第{pairPageSafe * PAIR_PAGE_SIZE + i + 1}场</span><br />
                       {x.me ? `${x.name}（我）` : x.name} <span className="text-[#8f97b8]">Lv.{x.level}</span>
-                      <br />{y ? <>{y.me ? `${y.name}（我）` : y.name} <span className="text-[#8f97b8]">Lv.{y.level}</span></> : <span className="text-[#ffd54f]">轮空晋级</span>}
+                      <br />{y.me ? `${y.name}（我）` : y.name} <span className="text-[#8f97b8]">Lv.{y.level}</span>
                     </div>
                   );
                 })}
+                {byeIdx >= 0 && pairPageSafe === 0 && (() => {
+                  const byeE = b.alive[byeIdx]!;
+                  return (
+                    <div className="rounded-xl px-2 py-1.5 text-[11px] font-bold leading-4"
+                      style={{ background: byeE.me ? "rgba(255,213,79,.22)" : "rgba(14,17,42,.55)", border: `1px dashed ${byeE.me ? "#ffd54f" : "rgba(216,178,106,.45)"}`, color: "#e8dfc8" }}>
+                      {byeE.me ? `${byeE.name}（我）` : byeE.name} <span className="text-[#8f97b8]">Lv.{byeE.level}</span>
+                      <br /><span className="text-[#ffd54f]">轮空晋级</span>
+                    </div>
+                  );
+                })()}
               </div>
+              {pairPageCount > 1 && (
+                <div className="mt-2 flex items-center justify-between gap-2" aria-label="对阵图分页">
+                  <button type="button" className="btn-soft !px-4 !py-1.5 text-xs" disabled={pairPageSafe <= 0}
+                    aria-label="对阵图上一页" onClick={() => setPairPage(pairPageSafe - 1)}>上一页</button>
+                  <span className="text-xs font-black text-[#e8cf96]">第 {pairPageSafe + 1} / {pairPageCount} 页</span>
+                  <button type="button" className="btn-soft !px-4 !py-1.5 text-xs" disabled={pairPageSafe >= pairPageCount - 1}
+                    aria-label="对阵图下一页" onClick={() => setPairPage(pairPageSafe + 1)}>下一页</button>
+                </div>
+              )}
             </>
           )}
           {b && b.history.length > 0 && (
             <details className="mt-3 rounded-2xl p-3" style={{ background: "rgba(14,17,42,.55)", border: "1px solid rgba(216,178,106,.35)" }}>
-              <summary className="cursor-pointer text-sm font-black text-[#e8cf96]">观战其他对阵结果（已赛{b.history.length}轮）</summary>
+              <summary className="cursor-pointer text-sm font-black text-[#e8cf96]">观战摘要与我的战绩（已赛{b.history.length}轮）</summary>
               {b.history.map((h) => (
-                <div key={h.round} className="mt-2">
-                  <div className="text-xs font-black text-[#ffd54f]">{h.label} · {h.matches.length}场</div>
-                  <div className="mt-1 grid grid-cols-2 gap-1">
-                    {h.matches.map((m, i) => (
-                      <div key={i} className="rounded-lg px-2 py-1 text-[10px] font-bold leading-4 text-[#c9c2e0]" style={{ background: "rgba(255,255,255,.05)" }}>
-                        {m.a} vs {m.b}<br /><span className="text-[#8be26a]">胜：{m.w}</span>
-                      </div>
-                    ))}
-                  </div>
+                <div key={h.round} className="mt-2 rounded-xl px-2.5 py-2" style={{ background: "rgba(255,255,255,.05)" }}>
+                  <div className="text-xs font-black text-[#ffd54f]">{h.label} · 共{h.total}场{h.bye ? ` · ${h.bye}轮空` : ""}</div>
+                  {h.my && (
+                    <div className="mt-0.5 text-[11px] font-bold leading-4 text-[#f7ecd2]">
+                      我的对阵：{h.my.a} vs {h.my.b} · <span className="text-[#8be26a]">胜：{h.my.w}</span>
+                    </div>
+                  )}
+                  {h.top.length > 0 && (
+                    <div className="mt-0.5 text-[11px] font-bold leading-4 text-[#c9c2e0]">晋级强者：{h.top.join("、")}{h.total > h.top.length ? " 等" : ""}</div>
+                  )}
                 </div>
               ))}
             </details>
@@ -5076,28 +5564,706 @@ function ArenaPanel({ game, setGame, toast, onBattle }: {
   );
 }
 
+
+/* ---------------- v1.5.8 各玩法专属稀有精灵 ----------------
+   竞技场/试炼塔/称号试炼/日常副本/随机探险/家园/主线故事各有专属精灵，
+   碎片集齐 5 枚兑换（进度存 legendShards 的 excl-{chain} 键），图鉴标明获取方式。 */
+const EXCLUSIVE_SPIRITS: { chain: number; source: string; how: string }[] = [
+  { chain: 500, source: "竞技场专属", how: "竞技场段位赛夺冠得专属碎片，集齐5枚兑换" },
+  { chain: 620, source: "试炼塔专属", how: "试炼塔每通关10层得专属碎片，集齐5枚兑换" },
+  { chain: 740, source: "称号试炼专属", how: "称号试炼晋升得专属碎片，集齐5枚兑换" },
+  { chain: 860, source: "随机探险专属", how: "随机探险事件中获得专属碎片，集齐5枚兑换" },
+  { chain: 980, source: "家园专属", how: "家园舒适度达标后在小屋领取专属碎片，集齐5枚兑换" },
+  { chain: 1100, source: "主线故事专属", how: "主线章节通关得专属碎片，集齐5枚兑换" },
+];
+const exclusiveOf = (chain: number) => EXCLUSIVE_SPIRITS.find((x) => x.chain === chain);
+/** 发放一枚专属碎片；集齐5枚直接兑换精灵进仓库。返回新状态与提示文案。 */
+function grantExclusiveShard(g: GameState, chain: number, level = 20): [GameState, string] {
+  const name = speciesById(chain * 3 + 1).name;
+  if (g.owned.some((o) => speciesById(o.speciesId).chainId === chain)) return [g, ""];
+  const key = `excl-${chain}`;
+  const have = (g.legendShards[key] ?? 0) + 1;
+  if (have >= 5) {
+    const shiny = Math.random() < 0.08;
+    const member: Owned = { uid: uid(), speciesId: chain * 3 + 1, level: Math.max(5, level), exp: 0, star: shiny ? 1 : 0, affection: 30, talent: null, rune: 0, shiny, nature: "均衡", iv: 18 + Math.floor(Math.random() * 13) };
+    return [{ ...g, owned: [...g.owned, member], legendShards: { ...g.legendShards, [key]: 0 },
+      dexCaught: Array.from(new Set([...g.dexCaught, chain * 3 + 1])), dexSeen: Array.from(new Set([...g.dexSeen, chain * 3 + 1])) },
+      `专属精灵【${name}】碎片集齐5/5，已加入仓库！${shiny ? "闪光！" : ""}`];
+  }
+  return [{ ...g, legendShards: { ...g.legendShards, [key]: have } }, `专属精灵碎片【${name}】${have}/5（集齐兑换）`];
+}
+function ExclusiveCard({ game, chain }: { game: GameState; chain: number }) {
+  const ex = exclusiveOf(chain);
+  if (!ex) return null;
+  const sp = speciesById(chain * 3 + 1);
+  const got = game.owned.some((o) => speciesById(o.speciesId).chainId === chain);
+  const have = game.legendShards[`excl-${chain}`] ?? 0;
+  return (
+    <div className="mt-2 flex items-center gap-2.5 rounded-2xl p-2.5" style={{ background: "linear-gradient(150deg,rgba(255,213,79,.18),rgba(216,178,106,.06))", border: "1px solid rgba(255,213,79,.55)" }}>
+      <SpiritArt sp={sp} size={52} silhouette={!got} />
+      <div className="min-w-0 flex-1">
+        <p className="text-[13px] font-black text-[#ffe9a8]">{ex.source} · {got ? sp.name : `？${sp.name}`}</p>
+        <p className="text-[11px] font-bold leading-4 text-[#c9c2e0]">{ex.how}</p>
+        <p className="text-[11px] font-black text-[#ffd54f]">{got ? "✓ 已收集" : `专属碎片 ${have}/5`}</p>
+      </div>
+    </div>
+  );
+}
+
+/* ---------------- v1.5.8 称号试炼面板 ---------------- */
+const TITLE_BADGE_COLORS = ["#8d9bb5", "#58c96b", "#3fa7d6", "#7c5cd6", "#e08a3c", "#d6455b", "#e8c578", "#ffd54f", "#ff9ecb", "#9be7ff", "#fff3cf"];
+function TitleBadge({ tier, size = 54 }: { tier: number; size?: number }) {
+  const c = TITLE_BADGE_COLORS[Math.min(10, Math.max(0, tier))]!;
+  return (
+    <span aria-hidden className="relative inline-flex shrink-0 items-center justify-center" style={{ width: size, height: size }}>
+      <svg viewBox="0 0 100 100" width={size} height={size}>
+        <path d="M50 4 L88 16 V48 C88 72 70 88 50 97 C30 88 12 72 12 48 V16 Z" fill="rgba(16,20,52,.92)" stroke={c} strokeWidth="4" />
+        <path d="M50 13 L79 22 V47 C79 66 65 79 50 87 C35 79 21 66 21 47 V22 Z" fill="none" stroke={c} strokeWidth="1.6" opacity=".65" />
+        <path d="M50 26 L56.5 42 L73 43 L60 53.5 L64.5 70 L50 60.5 L35.5 70 L40 53.5 L27 43 L43.5 42 Z" fill={c} />
+      </svg>
+      <span className="absolute font-black" style={{ bottom: size * 0.1, fontSize: Math.max(9, size * 0.2), color: c }}>{tier}</span>
+    </span>
+  );
+}
+function TitleTrialPanel({ game, onBattle }: { game: GameState; onBattle: (stage: Stage & { poolIds?: number[] }) => void }) {
+  const tier = game.titleTier;
+  const buff = trainerBuffOf(game.playerLevel, tier);
+  const teamPower = game.team.map((u) => game.owned.find((o) => o.uid === u)).filter((o): o is Owned => !!o)
+    .reduce((x, o) => x + ownedPower(o), 0);
+  const next = tier < 10 ? titleStageOf(tier + 1) : null;
+  const nextBuff = tier < 10 ? trainerBuffOf(game.playerLevel, tier + 1) : null;
+  const reward = tier < 10 ? titleRewardOf(tier + 1) : null;
+  const canFight = !!next && game.playerLevel >= (tier + 1) * 10;
+  return (
+    <div className="mt-2 space-y-2.5">
+      <div className="flex items-center gap-3 rounded-3xl p-3.5" style={{ background: "linear-gradient(150deg,rgba(216,178,106,.24),rgba(20,24,58,.9))", border: "1px solid rgba(216,178,106,.6)" }}>
+        <TitleBadge tier={tier} size={64} />
+        <div className="min-w-0 flex-1">
+          <p className="text-lg font-black text-[#ffe9a8]">{TRAINER_TITLES[tier]}</p>
+          <p className="text-xs font-bold text-[#c9c2e0]">训练师 Lv.{game.playerLevel} · 称号进度 {tier}/10 · 经验 {game.playerExp}/{playerExpNeed(game.playerLevel)}</p>
+          <div className="mt-1"><HpBar hp={game.playerExp} max={playerExpNeed(game.playerLevel)} h={7} /></div>
+          <p className="mt-1 text-[11px] font-bold leading-4 text-[#e8dfc8]">全队增益：攻击+{buff.atkPct}% · 生命+{buff.hpPct}% · 速度+{buff.spdPct}% · 经验+{buff.expPct}% · 捕捉率+{buff.capturePct}%</p>
+        </div>
+        <TrainerAvatar outfit={game.outfit} size={52} />
+      </div>
+      {next && reward && nextBuff ? (
+        <div className="rounded-3xl bg-white/85 p-3.5 shadow">
+          <div className="flex items-center gap-3">
+            <TitleBadge tier={tier + 1} size={52} />
+            <div className="min-w-0 flex-1">
+              <p className="font-black text-[#243b6b]">下一试炼 · {TRAINER_TITLES[tier + 1]}</p>
+              <p className="text-xs font-bold leading-5 text-[#6b7ba8]">
+                需训练师 Lv.{(tier + 1) * 10}（现 Lv.{game.playerLevel}）· 守关敌 Lv.{next.level} · {next.teamSize}只阵容<br />
+                推荐战力 {fmtN(next.recommendPower)} · 你的阵容 {fmtN(teamPower)}{teamPower >= next.recommendPower ? " ✓" : "（偏低，建议先养成）"}
+              </p>
+            </div>
+          </div>
+          <p className="mt-2 text-[11px] font-black text-[#8a6d1f]">守关精灵预览</p>
+          <div className="mt-1 flex flex-wrap gap-1.5">
+            {next.poolIds.map((id) => { const sp = speciesById(id); return (
+              <span key={id} className="flex flex-col items-center rounded-xl px-1 py-0.5" style={{ background: "rgba(20,24,58,.08)", border: "1px solid rgba(216,178,106,.4)" }}>
+                <SpiritArt sp={sp} size={40} />
+                <span className="max-w-[52px] truncate text-[9px] font-black text-[#243b6b]">{sp.name}</span>
+                <span className="text-[9px] font-bold text-[#6b7ba8]">{ELEMENTS[sp.el].label}系 · {PROFESSION_INFO[professionOf(sp.chainId)].name}</span>
+              </span>); })}
+          </div>
+          <p className="mt-2 rounded-2xl px-3 py-2 text-xs font-bold leading-5 text-[#2b5a3b]" style={{ background: "rgba(46,125,80,.16)", border: "1px solid rgba(46,125,80,.4)" }}>
+            首通奖励：金币+{fmtN(reward.gold)} · 钻石+{reward.gems} · 糖果+{reward.candy}
+            {reward.stone ? " · 进化石+1" : ""}{reward.saintStone ? " · 通圣石+1" : ""}{reward.legendBall ? " · 传说球+1" : ""}
+            <br />称号增益提升：攻击 {buff.atkPct}%→{nextBuff.atkPct}% · 生命 {buff.hpPct}%→{nextBuff.hpPct}% · 经验 {buff.expPct}%→{nextBuff.expPct}%
+          </p>
+          <button type="button" className="btn-primary mt-2.5 w-full !py-3" disabled={!canFight}
+            aria-label={`挑战称号试炼${TRAINER_TITLES[tier + 1]}${canFight ? "" : `，需训练师等级${(tier + 1) * 10}，当前${game.playerLevel}`}`}
+            onClick={() => onBattle(next)}>
+            {canFight ? `挑战「${TRAINER_TITLES[tier + 1]}」试炼` : `训练师 Lv.${(tier + 1) * 10} 解锁（还差 ${(tier + 1) * 10 - game.playerLevel} 级）`}
+          </button>
+        </div>
+      ) : (
+        <p className="rounded-3xl bg-white/85 p-4 font-black text-[#243b6b] shadow">已是最高称号「{TRAINER_TITLES[10]}」，称号试炼全部通关。</p>
+      )}
+      <div className="rounded-3xl bg-white/85 p-3 shadow" aria-label="称号阶梯">
+        <p className="text-sm font-black text-[#243b6b]">称号阶梯</p>
+        <div className="mt-2 grid grid-cols-2 gap-1.5">
+          {TRAINER_TITLES.map((name, t) => {
+            const b = trainerBuffOf(game.playerLevel, t);
+            const state = t < tier ? "已获得" : t === tier ? "当前称号" : t === tier + 1 ? (canFight ? "可挑战" : `Lv.${t * 10}解锁`) : `Lv.${t * 10}解锁`;
+            return (
+              <div key={name} className="flex items-center gap-2 rounded-2xl px-2 py-1.5"
+                style={{ background: t === tier ? "rgba(216,178,106,.3)" : "rgba(20,24,58,.06)", border: `1px solid ${t === tier ? "rgba(216,178,106,.85)" : "rgba(216,178,106,.3)"}`, opacity: t > tier + 1 ? 0.62 : 1 }}>
+                <TitleBadge tier={t} size={34} />
+                <span className="min-w-0 flex-1">
+                  <span className="block truncate text-xs font-black text-[#243b6b]">{name}</span>
+                  <span className="block text-[10px] font-bold text-[#6b7ba8]">攻+{b.atkPct}% · {state}</span>
+                </span>
+              </div>
+            );
+          })}
+        </div>
+      </div>
+      <ExclusiveCard game={game} chain={740} />
+    </div>
+  );
+}
+
+/* ---------------- v1.5.8 试炼塔面板 ---------------- */
+const TOWER_PANEL_SCENES = [bgCavern, bgForest, bgVolcano, bgLake, bgThunder, bgSnow, bgSky, bgAbyss, bgLight, bgAltar];
+const TOWER_PHANTOMS = ["塔灵·守望者", "幻影·疾风客", "幻影·岩拳", "幻影·月下客", "幻影·星尘", "幻影·雾行者", "幻影·焰心", "幻影·沧澜"];
+function TowerPanel({ game, setGame, toast, onBattle }: {
+  game: GameState; setGame: React.Dispatch<React.SetStateAction<GameState | null>>;
+  toast: (m: string) => void; onBattle: (stage: Stage & { poolIds?: number[] }) => void;
+}) {
+  const floor = game.towerFloor;
+  const stage = towerStageOf(floor);
+  const scene = TOWER_PANEL_SCENES[Math.floor((floor - 1) / 10) % TOWER_PANEL_SCENES.length]!;
+  const today = todayStr();
+  const swept = game.towerSweepDate === today;
+  const sweepGold = Math.min(3000, Math.max(0, (floor - 1) * 12));
+  const milestones = [10, 20, 30, 50, 75, 100];
+  const nextMile = milestones.find((m) => m >= floor) ?? floor + 10;
+  const phantoms = TOWER_PHANTOMS.map((name, i) => ({ name, floor: Math.max(1, 96 - i * 11 + ((i * 7) % 5)) }));
+  const ladder = [...phantoms, { name: `${game.trainer}（你）`, floor: Math.max(game.towerBest, floor - 1), me: true }]
+    .sort((a, b) => b.floor - a.floor).slice(0, 8);
+  return (
+    <div className="space-y-2.5">
+      <div className="relative overflow-hidden rounded-3xl shadow" style={{ border: "1px solid rgba(216,178,106,.55)" }}>
+        <img src={scene} alt={`试炼塔第${floor}层场景`} className="h-36 w-full object-cover" />
+        <div className="absolute inset-0" style={{ background: "linear-gradient(180deg,rgba(10,13,36,.25),rgba(10,13,36,.78))" }} />
+        <div className="absolute bottom-2.5 left-3 right-3 flex flex-wrap items-end gap-2">
+          <span className="text-xl font-black text-white" style={{ textShadow: "0 2px 10px rgba(0,0,0,.85)" }}>试炼塔 · 第{floor}层</span>
+          <span className="rounded-full px-2.5 py-1 text-xs font-black text-[#3a2a08]" style={{ background: "linear-gradient(90deg,#e8c578,#ffd54f)" }}>本地最高纪录 {game.towerBest} 层</span>
+          <span className="text-xs font-bold text-white/90">下一里程碑 {nextMile} 层 · 守关 Lv.{stage.level} · {stage.teamSize}只</span>
+        </div>
+        <div className="absolute right-2 top-2 flex gap-1">
+          {stage.poolIds.slice(0, 3).map((id) => <SpiritArt key={id} sp={speciesById(id)} size={44} variant="full" />)}
+        </div>
+      </div>
+      <div className="rounded-3xl bg-white/85 p-3.5 shadow">
+        <p className="text-sm font-black text-[#243b6b]">本层守关阵容</p>
+        <div className="mt-1.5 flex flex-wrap gap-1.5">
+          {stage.poolIds.map((id) => { const sp = speciesById(id); return (
+            <span key={id} className="flex flex-col items-center rounded-xl px-1 py-0.5" style={{ background: "rgba(20,24,58,.08)", border: "1px solid rgba(216,178,106,.4)" }}>
+              <SpiritArt sp={sp} size={42} />
+              <span className="max-w-[54px] truncate text-[9px] font-black text-[#243b6b]">{sp.name}</span>
+              <span className="text-[9px] font-bold text-[#6b7ba8]">Lv.{stage.level} · {ELEMENTS[sp.el].label}系</span>
+            </span>); })}
+        </div>
+        <div className="mt-2.5 grid grid-cols-3 gap-1.5 text-center text-[11px] font-bold text-[#6b7ba8]">
+          <span className="rounded-xl px-1 py-1.5" style={{ background: "rgba(216,178,106,.16)" }}>本层奖励<br /><b className="text-[#243b6b]">金币+{floor * 15}</b></span>
+          <span className="rounded-xl px-1 py-1.5" style={{ background: "rgba(216,178,106,.16)" }}>每5层<br /><b className="text-[#243b6b]">进化石+1</b></span>
+          <span className="rounded-xl px-1 py-1.5" style={{ background: "rgba(216,178,106,.16)" }}>每10层<br /><b className="text-[#243b6b]">传说球+1 · 专属碎片</b></span>
+        </div>
+        <div className="mt-2 flex items-center gap-1" aria-label={`塔层进度，当前第${floor}层`}>
+          {milestones.map((m) => (
+            <span key={m} className="flex-1 rounded-full py-1 text-center text-[10px] font-black"
+              style={{ background: game.towerBest >= m ? "linear-gradient(90deg,#e8c578,#ffd54f)" : "rgba(20,24,58,.1)", color: game.towerBest >= m ? "#3a2a08" : "#6b7ba8" }}>
+              {m}层{game.towerBest >= m ? " ✓" : ""}
+            </span>
+          ))}
+        </div>
+        <div className="mt-2.5 flex gap-2">
+          <button type="button" className="btn-primary flex-1 !py-3" aria-label={`挑战试炼塔第${floor}层，守关等级${stage.level}，推荐战力${fmtN(stage.recommendPower)}`}
+            onClick={() => onBattle(stage)}>挑战第{floor}层（推荐 {fmtN(stage.recommendPower)}）</button>
+          <button type="button" className="btn-soft !py-3" disabled={swept || floor <= 1}
+            aria-label={floor <= 1 ? "扫荡需先通关至少1层" : swept ? "今日已扫荡" : `扫荡已通关层数，获得金币${sweepGold}和糖果`}
+            onClick={() => {
+              setGame((g) => g ? { ...g, towerSweepDate: today, gold: g.gold + sweepGold, bag: { ...g.bag, candy: g.bag.candy + Math.min(10, Math.floor(floor / 5) + 1) } } : g);
+              toast(`扫荡完成：金币+${sweepGold} 糖果+${Math.min(10, Math.floor(floor / 5) + 1)}（每日一次，只扫已通关层）`);
+            }}>{swept ? "今日已扫荡" : floor <= 1 ? "扫荡（先通1层）" : `扫荡 +${fmtN(sweepGold)}金币`}</button>
+        </div>
+      </div>
+      <div className="rounded-3xl bg-white/85 p-3.5 shadow" aria-label="试炼塔幻影榜">
+        <p className="text-sm font-black text-[#243b6b]">幻影榜 <span className="text-[11px] font-bold text-[#6b7ba8]">塔灵模拟的历代挑战者影子，与你的本地纪录同榜</span></p>
+        <div className="mt-1.5 space-y-1">
+          {ladder.map((r, i) => (
+            <div key={r.name} className="flex items-center gap-2 rounded-xl px-2.5 py-1.5 text-xs font-bold"
+              style={{ background: "me" in r && r.me ? "rgba(216,178,106,.35)" : "rgba(20,24,58,.06)", color: "#243b6b" }}>
+              <span className="w-6 font-black">{i + 1}</span>
+              <span className="flex-1 truncate">{r.name}</span>
+              <span className="font-black">第{r.floor}层</span>
+            </div>
+          ))}
+        </div>
+      </div>
+      <ExclusiveCard game={game} chain={620} />
+    </div>
+  );
+}
+
+/* ---------------- v1.5.8 日常副本面板 ---------------- */
+const DUNGEON_KINDS = [
+  { kind: "exp", label: "经验副本", img: bgLight, desc: "经验糖果与精灵经验的主产地", chain: 120 },
+  { kind: "gold", label: "金币副本", img: bgCanyon, desc: "金币与升星碎片，家园建设靠它", chain: 240 },
+  { kind: "stone", label: "进化石副本", img: bgCavern, desc: "进化石与稀有材料，超级进化必备", chain: 360 },
+] as const;
+function DungeonPanel({ game, onBattle }: { game: GameState; onBattle: (stage: Stage) => void }) {
+  const teamPower = game.team.map((u) => game.owned.find((o) => o.uid === u)).filter((o): o is Owned => !!o)
+    .reduce((x, o) => x + ownedPower(o), 0);
+  return (
+    <div className="space-y-2.5">
+      {DUNGEON_KINDS.map((d) => {
+        const guard = speciesById(d.chain * 3 + 3);
+        const exclHave = game.legendShards[`excl-${d.chain}`] ?? 0;
+        const exclGot = game.owned.some((o) => speciesById(o.speciesId).chainId === d.chain);
+        return (
+          <div key={d.kind} className="overflow-hidden rounded-3xl bg-white/85 shadow">
+            <div className="relative">
+              <img src={d.img} alt={`${d.label}场景`} className="h-24 w-full object-cover" loading="lazy" />
+              <div className="absolute inset-0" style={{ background: "linear-gradient(90deg,rgba(10,13,36,.72),transparent 65%)" }} />
+              <div className="absolute bottom-2 left-3">
+                <p className="text-lg font-black text-white" style={{ textShadow: "0 2px 8px rgba(0,0,0,.8)" }}>{d.label}</p>
+                <p className="text-[11px] font-bold text-white/90">{d.desc}</p>
+              </div>
+              <div className="absolute bottom-1 right-2 flex items-end gap-1">
+                <span className="pb-1 text-[10px] font-black text-white/90">守关 · {guard.name}</span>
+                <SpiritArt sp={guard} size={56} variant="full" />
+              </div>
+            </div>
+            <div className="p-3">
+              <div className="grid grid-cols-4 gap-1.5">
+                {DUNGEON_TIERS.map((t, tier) => {
+                  const rec = Math.round(powerOf(SPECIES[10]!, t.lv) * t.size * 0.62);
+                  const cleared = game.cleared.includes(`res-${d.kind}-t${tier}`);
+                  return (
+                    <button key={t.diff} type="button"
+                      aria-label={`${d.label}${t.diff}难度 Lv.${t.lv} 推荐战力${fmtN(rec)} 奖励金币${t.gold}糖果${t.candy}${cleared ? " 已首通" : ""}`}
+                      onClick={() => onBattle({ id: `res-${d.kind}-t${tier}`, region: REGIONS[16]!, regionIndex: 16, index: 0, globalIndex: 99,
+                        name: `${d.label.slice(2)}·${t.diff}`, isBoss: tier >= 2, level: t.lv, teamSize: t.size, energy: 10, recommendPower: rec })}
+                      className="rounded-2xl px-1 py-2 text-center text-white transition active:scale-95"
+                      style={{ background: ["linear-gradient(160deg,#2f5d43,#3f7d55)", "linear-gradient(160deg,#8a6d1f,#c99b4a)", "linear-gradient(160deg,#7d3a56,#a63d63)", "linear-gradient(160deg,#5d3a72,#8a5fc0)"][tier] }}>
+                      <span className="block text-[12px] font-black">{t.diff} Lv.{t.lv}{cleared ? " ✓" : ""}</span>
+                      <span className="block text-[9px] font-bold opacity-90">推荐 {fmtN(rec)}{teamPower >= rec ? " ✓" : ""}</span>
+                      <span className="block text-[9px] font-bold opacity-90">金币{t.gold} · 糖果{t.candy}{t.shards ? ` · 碎片${t.shards}` : ""}</span>
+                    </button>
+                  );
+                })}
+              </div>
+              <p className="mt-1.5 text-[10px] font-bold leading-4 text-[#6b7ba8]">
+                噩梦起掉通圣石，圣阶档敌方圣阶克制全属性；首通大奖：噩梦通圣石×1、圣阶通圣石×2+传说球。
+                专属精灵【{speciesById(d.chain * 3 + 1).name}】碎片 {exclGot ? "已收集 ✓" : `${exclHave}/5（每日首刷必掉，闪光/完美个体概率）`}。
+              </p>
+            </div>
+          </div>
+        );
+      })}
+    </div>
+  );
+}
+
+/* ---------------- v1.5.8 随机探险面板 ---------------- */
+const EXPLORE_ROUTES = [
+  { title: "雾林小径", img: bgForest, desc: "雾气里传来精灵的歌声，草丛中闪着微光。", choices: [
+    { label: "循着歌声深入雾林", text: "歌声引你到一棵挂满星果的古树下，树洞里还有前人留下的补给。", gold: 160, candy: 3, shard: false },
+    { label: "在雾边采集星光草", text: "你采满一筐星光草，路过的商人高价收走，还附赠了糖果。", gold: 240, candy: 1, shard: false },
+  ] },
+  { title: "旧塔遗迹", img: bgCavern, desc: "倒塌的石塔下埋着古代训练师的宝箱。", choices: [
+    { label: "撬开石塔下的宝箱", text: "宝箱里是古代训练师的积蓄与一枚发光的碎片。", gold: 300, candy: 0, shard: true },
+    { label: "爬上塔顶眺望星河", text: "塔顶的风把烦恼吹散，你在石缝里发现一小袋糖果。", gold: 90, candy: 4, shard: false },
+  ] },
+  { title: "星落湖边", img: bgLake, desc: "湖面倒映星河，一只精灵送来谢礼。", choices: [
+    { label: "帮湖边精灵找回星贝", text: "精灵叼来一串星贝作为谢礼，湖面泛起七彩涟漪。", gold: 120, candy: 4, shard: false },
+    { label: "夜钓星落湖", text: "钓起一只抱着金币袋的贪吃鱼，鱼跑了，袋子留下了。", gold: 220, candy: 2, shard: true },
+  ] },
+] as const;
+function ExplorePanel({ game, setGame, toast }: {
+  game: GameState; setGame: React.Dispatch<React.SetStateAction<GameState | null>>; toast: (m: string) => void;
+}) {
+  const [route, setRoute] = useState<number | null>(null);
+  const [result, setResult] = useState<{ title: string; text: string; reward: string } | null>(null);
+  const today = todayStr();
+  const done = game.exploreDate === today;
+  const choose = (ri: number, ci: number) => {
+    const r = EXPLORE_ROUTES[ri]!;
+    const c = r.choices[ci]!;
+    let shardMsg = "";
+    setGame((g) => {
+      if (!g) return g;
+      let next: GameState = { ...g, exploreDate: today, gold: g.gold + c.gold, bag: { ...g.bag, candy: g.bag.candy + c.candy } };
+      if (c.shard) { const [n2, msg] = grantExclusiveShard(next, 860, 25); next = n2; shardMsg = msg; }
+      return next;
+    });
+    setResult({ title: r.title, text: c.text, reward: `金币+${c.gold}${c.candy ? ` · 糖果+${c.candy}` : ""}` });
+    window.setTimeout(() => { if (shardMsg) toast(shardMsg); }, 350);
+  };
+  return (
+    <div className="space-y-2.5">
+      <div className="grid grid-cols-3 gap-1.5">
+        {EXPLORE_ROUTES.map((r, i) => (
+          <button key={r.title} type="button" disabled={done && !result}
+            aria-label={`探险路线${r.title}${done ? "，今日已探险" : ""}`}
+            onClick={() => { setRoute(i); setResult(null); }}
+            className="relative overflow-hidden rounded-2xl text-left transition active:scale-95 disabled:opacity-60"
+            style={{ border: route === i ? "2px solid #ffd54f" : "1px solid rgba(216,178,106,.5)" }}>
+            <img src={r.img} alt={`${r.title}场景`} className="h-20 w-full object-cover" loading="lazy" />
+            <span className="absolute inset-x-0 bottom-0 px-2 py-1 text-[12px] font-black text-white" style={{ background: "linear-gradient(180deg,transparent,rgba(10,13,36,.85))" }}>{r.title}</span>
+          </button>
+        ))}
+      </div>
+      {done && !result && <p className="rounded-2xl bg-white/85 px-3 py-2 text-sm font-black text-[#243b6b] shadow">今日已探险，明天再来。派遣与家园照常运转。</p>}
+      {route !== null && !result && !done && (
+        <div className="anim-pop rounded-3xl bg-white/85 p-3.5 shadow" role="dialog" aria-label={`探险事件${EXPLORE_ROUTES[route]!.title}`}>
+          <p className="font-black text-[#243b6b]">{EXPLORE_ROUTES[route]!.title}</p>
+          <p className="mt-0.5 text-sm font-bold text-[#6b7ba8]">{EXPLORE_ROUTES[route]!.desc}你决定——</p>
+          <div className="mt-2 space-y-1.5">
+            {EXPLORE_ROUTES[route]!.choices.map((c, ci) => (
+              <button key={c.label} type="button" className="btn-soft w-full !py-2.5 text-left" aria-label={`探险选择：${c.label}`}
+                onClick={() => choose(route, ci)}>{c.label}</button>
+            ))}
+          </div>
+        </div>
+      )}
+      {result && (
+        <div className="anim-pop rounded-3xl p-4 shadow" role="dialog" aria-label="探险结果"
+          style={{ background: "linear-gradient(150deg,rgba(46,125,80,.35),rgba(20,24,58,.92))", border: "1px solid rgba(120,220,160,.6)" }}>
+          <p className="text-lg font-black text-[#b8f0c8]">{result.title} · 探险归来</p>
+          <p className="mt-1 text-sm font-bold leading-6 text-[#f3e7c8]">{result.text}</p>
+          <p className="reward-pop mt-2 inline-block rounded-full px-3 py-1.5 text-sm font-black text-[#3a2a08]" style={{ background: "linear-gradient(90deg,#e8c578,#ffd54f)" }}>奖励：{result.reward}</p>
+          <button type="button" className="btn-primary mt-3 w-full" onClick={() => { setResult(null); setRoute(null); }}>满载而归</button>
+        </div>
+      )}
+      <ExclusiveCard game={game} chain={860} />
+    </div>
+  );
+}
+
+/* ---------------- v1.5.8 家园真房间 ---------------- */
+const FURN_DEFAULT_POS: Record<string, { x: number; y: number }> = {
+  bed: { x: 18, y: 62 }, rug: { x: 50, y: 80 }, lamp: { x: 84, y: 58 }, garden: { x: 14, y: 84 },
+  gym: { x: 82, y: 82 }, onsen: { x: 68, y: 66 }, fountain: { x: 50, y: 58 }, treehouse: { x: 24, y: 44 },
+  observatory: { x: 78, y: 42 }, palace: { x: 50, y: 40 },
+};
+const FURN_SIZE: Record<string, number> = { bed: 30, rug: 38, lamp: 16, garden: 26, gym: 24, onsen: 30, fountain: 26, treehouse: 34, observatory: 30, palace: 40 };
+function HomeRoom({ game, setGame, toast }: {
+  game: GameState; setGame: React.Dispatch<React.SetStateAction<GameState | null>>; toast: (m: string) => void;
+}) {
+  const roomRef = useRef<HTMLDivElement>(null);
+  const dragRef = useRef<string | null>(null);
+  const [dragPos, setDragPos] = useState<Record<string, { x: number; y: number }>>({});
+  const [wander, setWander] = useState<{ uid: string; x: number; y: number }[]>([]);
+  const residents = useMemo(() => {
+    const list: Owned[] = [];
+    const follow = game.owned.find((o) => o.uid === game.followUid);
+    if (follow) list.push(follow);
+    for (const u of game.training) { const o = game.owned.find((x) => x.uid === u); if (o && list.length < 3 && !list.includes(o)) list.push(o); }
+    return list;
+  }, [game.owned, game.followUid, game.training]);
+  useEffect(() => {
+    const place = () => setWander(residents.map((o) => ({ uid: o.uid, x: 14 + Math.random() * 72, y: 60 + Math.random() * 30 })));
+    place();
+    const t = window.setInterval(place, 3600);
+    return () => window.clearInterval(t);
+  }, [residents.map((o) => o.uid).join(",")]);
+  const posOf = (id: string) => dragPos[id] ?? game.furniturePos[id] ?? FURN_DEFAULT_POS[id] ?? { x: 50, y: 70 };
+  const moveTo = (clientX: number, clientY: number) => {
+    const id = dragRef.current; const el = roomRef.current;
+    if (!id || !el) return;
+    const r = el.getBoundingClientRect();
+    const x = Math.min(95, Math.max(5, ((clientX - r.left) / r.width) * 100));
+    const y = Math.min(94, Math.max(14, ((clientY - r.top) / r.height) * 100));
+    setDragPos((p) => ({ ...p, [id]: { x, y } }));
+  };
+  const endDrag = () => {
+    const id = dragRef.current;
+    if (id && dragPos[id]) {
+      const pos = dragPos[id]!;
+      setGame((g) => g ? { ...g, furniturePos: { ...g.furniturePos, [id]: pos } } : g);
+      toast(`${FURNITURE.find((f) => f.id === id)?.name}已摆到新位置`);
+    }
+    dragRef.current = null;
+  };
+  const comfort = comfortOf(game);
+  const exclGot = game.owned.some((o) => speciesById(o.speciesId).chainId === 980);
+  const exclHave = game.legendShards["excl-980"] ?? 0;
+  return (
+    <div>
+      <div ref={roomRef} className="relative overflow-hidden rounded-3xl shadow" aria-label="家园房间：拖拽家具自由摆放"
+        style={{ height: 320, border: "1px solid rgba(216,178,106,.6)", background: "linear-gradient(180deg,#3a3266 0%,#4a3f78 46%,#6b543a 47%,#8a6a44 100%)", touchAction: "none" }}
+        onPointerMove={(e) => moveTo(e.clientX, e.clientY)}
+        onPointerUp={endDrag} onPointerLeave={endDrag}>
+        {/* 后墙与侧墙透视 */}
+        <div aria-hidden className="absolute inset-x-[9%] top-0" style={{ height: "47%", background: "linear-gradient(180deg,#57498c,#463a74)", borderLeft: "2px solid rgba(255,243,207,.25)", borderRight: "2px solid rgba(255,243,207,.25)" }} />
+        <div aria-hidden className="absolute left-0 top-0" style={{ width: "9%", height: "47%", background: "linear-gradient(90deg,#2e2752,#463a74)", clipPath: "polygon(0 0,100% 0,100% 100%,0 118%)" }} />
+        <div aria-hidden className="absolute right-0 top-0" style={{ width: "9%", height: "47%", background: "linear-gradient(270deg,#2e2752,#463a74)", clipPath: "polygon(0 0,100% 0,100% 118%,0 100%)" }} />
+        {/* 窗户：窗外是当前家园背景 */}
+        <div aria-hidden className="absolute overflow-hidden" style={{ left: "37%", top: "5%", width: "26%", height: "34%", borderRadius: "46% 46% 8px 8px", border: "3px solid #8a6a44", boxShadow: "inset 0 0 0 2px rgba(255,243,207,.5), 0 4px 14px rgba(0,0,0,.4)" }}>
+          <img src={homeBgImg(game)} alt="" className="h-full w-full object-cover" />
+          <div className="absolute inset-y-0 left-1/2 w-[3px] -translate-x-1/2" style={{ background: "#8a6a44" }} />
+          <div className="absolute inset-x-0 top-1/2 h-[3px] -translate-y-1/2" style={{ background: "#8a6a44" }} />
+        </div>
+        {/* 木地板透视纹 + 踢脚线 */}
+        <div aria-hidden className="absolute inset-x-0 bottom-0" style={{ height: "53%",
+          background: "repeating-linear-gradient(90deg,rgba(0,0,0,.16) 0 2px,transparent 2px 52px),repeating-linear-gradient(0deg,rgba(0,0,0,.13) 0 2px,transparent 2px 30px),linear-gradient(180deg,#9a7648,#6e5130)",
+          transform: "perspective(320px) rotateX(38deg)", transformOrigin: "top center" }} />
+        <div aria-hidden className="absolute inset-x-0" style={{ top: "46.2%", height: 7, background: "linear-gradient(180deg,#c9a86a,#8a6a44)", boxShadow: "0 2px 6px rgba(0,0,0,.35)" }} />
+        {/* 家具：拖拽自由摆放，纵深缩放 */}
+        {FURNITURE.filter((f) => game.furniture.includes(f.id)).map((f) => {
+          const pos = posOf(f.id);
+          const scale = 0.62 + (pos.y / 100) * 0.62;
+          const w = (FURN_SIZE[f.id] ?? 24) * scale;
+          return (
+            <button key={f.id} type="button" aria-label={`家具${f.name}，拖拽摆放位置`}
+              className="absolute select-none"
+              style={{ left: `${pos.x}%`, top: `${pos.y}%`, width: `${w}%`, transform: "translate(-50%,-82%)", zIndex: Math.round(pos.y), touchAction: "none", cursor: "grab", background: "none", border: "none", padding: 0 }}
+              onPointerDown={(e) => { dragRef.current = f.id; (e.target as HTMLElement).setPointerCapture?.(e.pointerId); }}>
+              <img src={FURN_IMG[f.id]} alt={f.name} draggable={false} className="pointer-events-none w-full select-none"
+                style={{ filter: "drop-shadow(0 8px 10px rgba(0,0,0,.45))", transform: f.id === "rug" ? "scaleY(.55)" : undefined }} />
+              <span className="pointer-events-none absolute inset-x-0 -bottom-1 text-center text-[9px] font-black text-white" style={{ textShadow: "0 1px 4px rgba(0,0,0,.9)" }}>{f.name}</span>
+            </button>
+          );
+        })}
+        {game.furniture.length === 0 && (
+          <p className="absolute inset-x-4 top-[56%] text-center text-sm font-black text-white/90" style={{ textShadow: "0 2px 8px rgba(0,0,0,.8)" }}>
+            房间空空的——去家园商店买家具，买了就会出现在这里，还能拖拽摆放位置
+          </p>
+        )}
+        {/* 精灵在房间活动 */}
+        {residents.map((o) => {
+          const w = wander.find((x) => x.uid === o.uid) ?? { x: 50, y: 78 };
+          const sp = speciesById(o.speciesId);
+          return (
+            <button key={o.uid} type="button" aria-label={`房间里的${sp.name}，点击互动`}
+              className="absolute select-none"
+              style={{ left: `${w.x}%`, top: `${w.y}%`, transform: "translate(-50%,-92%)", zIndex: Math.round(w.y) + 40, transition: "left 3.4s ease-in-out, top 3.4s ease-in-out", background: "none", border: "none", padding: 0 }}
+              onClick={() => toast(`${sp.name}在房间里开心地转了个圈，亲密度+1`)}>
+              <span className="anim-bob block"><SpiritArt sp={sp} size={54} variant="full" /></span>
+              <span className="pointer-events-none block text-center text-[9px] font-black text-white" style={{ textShadow: "0 1px 4px rgba(0,0,0,.9)" }}>{sp.name}</span>
+            </button>
+          );
+        })}
+        <span className="absolute left-2.5 top-2.5 rounded-full px-2.5 py-1 text-[11px] font-black text-white" style={{ background: "rgba(16,20,52,.78)", border: "1px solid rgba(216,178,106,.6)" }}>
+          {HOME_BGS.find((b) => b.id === game.homeBg)?.name} · 舒适度 {comfort}
+        </span>
+      </div>
+      <div className="mt-2 flex flex-wrap items-center gap-1.5">
+        <span className="text-[11px] font-bold text-[#c9c2e0]">拖拽家具自由摆放，位置自动保存；精灵会在房间里活动。</span>
+        <button type="button" className="btn-soft ml-auto !px-2.5 !py-1.5 text-xs" aria-label="重置家具布局"
+          onClick={() => { setDragPos({}); setGame((g) => g ? { ...g, furniturePos: {} } : g); toast("家具布局已重置"); }}>重置布局</button>
+        {!exclGot && comfort >= 60 && (
+          <button type="button" className="btn-primary !px-3 !py-1.5 text-xs" aria-label={`领取家园专属精灵碎片，当前${exclHave}/5`}
+            onClick={() => {
+              let msg = "";
+              setGame((g) => { if (!g) return g; const [n, m] = grantExclusiveShard(g, 980, 20); msg = m; return n; });
+              window.setTimeout(() => toast(msg || "家园专属碎片已领取"), 60);
+            }}>舒适度达标 · 领专属碎片 {exclHave}/5</button>
+        )}
+      </div>
+      <ExclusiveCard game={game} chain={980} />
+    </div>
+  );
+}
+
+/* ---------------- v1.5.8 主线故事面板 ---------------- */
+function storyQuestDone(game: GameState, chapter: number, quest: number): boolean {
+  const region = REGIONS[chapter];
+  if (!region) return false;
+  if (quest === 0) return game.cleared.includes(`${region.id}-1`) || game.dexCaught.some((id) => speciesById(id).habitat === chapter);
+  if (quest === 1) return game.cleared.includes(`${region.id}-2`);
+  return game.cleared.includes(`${region.id}-3`);
+}
+function StoryPanel({ game, update, toast, goMap }: {
+  game: GameState; update: (fn: (g: GameState) => GameState) => void; toast: (m: string) => void; goMap: () => void;
+}) {
+  const [dialog, setDialog] = useState<number | null>(null);
+  const chapter = Math.min(18, game.story.chapter);
+  const done = chapter >= 18;
+  const region = done ? null : REGIONS[chapter]!;
+  const lines = done ? null : STORY_LINES[chapter]!;
+  const dialogLines = lines && region ? [
+    { who: STORY_NPCS[chapter]!, npc: chapter % 10, text: lines.intro },
+    { who: "雾蚀教团·黑袍使者", npc: 9, text: lines.villain },
+    { who: "星穹的低语", npc: 4, text: lines.star },
+    { who: game.trainer, npc: -1, text: `走吧，先探查${region.name}，把教团的阴谋一层层揭开。` },
+  ] : [];
+  const claim = (quest: number) => {
+    const id = `story-${chapter}-${quest}`;
+    if (game.story.claimed.includes(id) || !storyQuestDone(game, chapter, quest)) return;
+    const r = storyRewardOf(chapter, quest);
+    let shardMsg = "";
+    update((g) => {
+      let next: GameState = { ...g, gold: g.gold + r.gold, gems: g.gems + r.gems,
+        bag: { ...g.bag, candy: g.bag.candy + r.candy, stone: g.bag.stone + r.stone, saintStone: g.bag.saintStone + r.saintStone, legendBall: g.bag.legendBall + r.legendBall },
+        story: { ...g.story, claimed: [...g.story.claimed, id], chapter: quest === 2 ? Math.min(18, g.story.chapter + 1) : g.story.chapter } };
+      if (quest === 2 && (chapter % 3 === 2 || chapter === 17)) {
+        const [n2, msg] = grantExclusiveShard(next, 1100, 20 + chapter * 2); next = n2; shardMsg = msg;
+      }
+      return next;
+    });
+    toast(quest === 2
+      ? `第${chapter + 1}章完成！金币+${r.gold} 钻石+${r.gems}${chapter < 17 ? `，第${chapter + 2}章「${REGIONS[chapter + 1]!.name}」开启` : "，主线完结！"}`
+      : `主线任务完成：金币+${r.gold}${r.gems ? ` 钻石+${r.gems}` : ""} 糖果+${r.candy}`);
+    window.setTimeout(() => { if (shardMsg) toast(shardMsg); }, 400);
+  };
+  const questLabels = region ? [
+    `探查${region.name}（通关关卡一或捕捉本地区精灵）`,
+    `深入${region.name}（通关关卡二）`,
+    `守护者决战（击败${region.name}Boss）`,
+  ] : [];
+  return (
+    <section className={`${panel} mt-2 p-3.5`} style={panelStyle} aria-label="主线故事">
+      <div className="flex flex-wrap items-center gap-2">
+        <h2 className="flex items-center gap-1.5 text-[15px] font-bold text-[#f3e7c8]">
+          <span className="ui-icon-chip !h-6 !w-6"><GameIcon name="scroll" size={14} /></span>主线故事 · 星核之蚀
+        </h2>
+        <span className="rounded-full px-2 py-0.5 text-[11px] font-black text-[#ffd54f]" style={{ background: "rgba(216,178,106,.16)", border: "1px solid rgba(216,178,106,.45)" }}>
+          {done ? "主线完结" : `第${chapter + 1}/18章 · ${region!.name}`}
+        </span>
+        <span className="ml-auto text-[11px] font-bold text-[#c9c2e0]">章节进度 {Math.min(18, chapter)}/18</span>
+      </div>
+      <div className="mt-1.5"><HpBar hp={Math.min(18, chapter)} max={18} h={6} /></div>
+      {done ? (
+        <p className="mt-2 text-sm font-bold leading-6 text-[#f3e7c8]">
+          蚀月魔神的封印重新稳固，六大明星团在星穹之下向你致意。星核之蚀的故事完结了——但收集与挑战永远不会结束，去明星殿堂和竞技场继续你的传说吧。
+        </p>
+      ) : (
+        <>
+          <p className="mt-2 text-[13px] font-bold leading-6 text-[#e8dfc8]">
+            雾蚀教团正在各地抽取「星核」，妄图唤醒沉睡的蚀月魔神。本章目的地：<b className="text-[#ffe9a8]">{region!.name}</b>——{lines!.intro}
+          </p>
+          <div className="mt-2 flex flex-wrap gap-1.5">
+            <button type="button" className="btn-primary !px-3.5 !py-2 text-sm" aria-label={`观看第${chapter + 1}章剧情对话`}
+              onClick={() => setDialog(0)}>▶ 剧情对话</button>
+            <button type="button" className="btn-soft !px-3.5 !py-2 text-sm" aria-label={`前往地图${region!.name}推进主线`}
+              onClick={goMap}>前往{region!.name} →</button>
+          </div>
+          <div className="mt-2.5 space-y-1.5" aria-label="本章任务">
+            {questLabels.map((label, q) => {
+              const id = `story-${chapter}-${q}`;
+              const claimed = game.story.claimed.includes(id);
+              const finished = storyQuestDone(game, chapter, q);
+              const r = storyRewardOf(chapter, q);
+              const prevClaimed = q === 0 || game.story.claimed.includes(`story-${chapter}-${q - 1}`);
+              return (
+                <div key={id} className="flex items-center gap-2 rounded-2xl px-2.5 py-2"
+                  style={{ background: claimed ? "rgba(46,125,80,.22)" : "rgba(255,255,255,.05)", border: `1px solid ${claimed ? "rgba(120,220,160,.55)" : "rgba(216,178,106,.35)"}` }}>
+                  <span aria-hidden className="flex h-6 w-6 shrink-0 items-center justify-center rounded-full text-[11px] font-black"
+                    style={{ background: claimed ? "#2b7a4b" : finished ? "#e8c578" : "rgba(255,255,255,.14)", color: claimed || finished ? "#fff" : "#c9c2e0" }}>
+                    {claimed ? "✓" : q + 1}
+                  </span>
+                  <span className="min-w-0 flex-1">
+                    <span className="block text-[13px] font-black text-[#f3e7c8]">{label}</span>
+                    <span className="block text-[11px] font-bold text-[#c9c2e0]">奖励 金币+{r.gold}{r.gems ? ` · 钻石+${r.gems}` : ""} · 糖果+{r.candy}{r.stone ? " · 进化石+1" : ""}{r.saintStone ? ` · 通圣石+${r.saintStone}` : ""}{r.legendBall ? " · 传说球+1" : ""}{q === 2 && (chapter % 3 === 2 || chapter === 17) ? " · 主线专属碎片" : ""}</span>
+                  </span>
+                  <button type="button" disabled={claimed || !finished || !prevClaimed}
+                    aria-label={claimed ? `主线任务${q + 1}已领取` : finished ? `领取主线任务${q + 1}奖励` : `主线任务${q + 1}未完成`}
+                    onClick={() => claim(q)}
+                    className="btn-primary shrink-0 !px-3 !py-1.5 text-xs disabled:opacity-45">
+                    {claimed ? "已完成" : finished ? (prevClaimed ? "领取奖励" : "先领上一任务") : "进行中"}
+                  </button>
+                </div>
+              );
+            })}
+          </div>
+          <p className="mt-2 text-[11px] font-bold leading-4 text-[#c9c2e0]">明星伏笔：{lines!.star}</p>
+        </>
+      )}
+      <ExclusiveCard game={game} chain={1100} />
+      {dialog !== null && dialogLines[dialog] && (
+        <div className="fixed inset-0 z-40 flex items-end justify-center bg-black/55 p-3 sm:items-center" role="dialog" aria-modal="true" aria-label={`第${chapter + 1}章剧情对话`}>
+          <div className="anim-pop w-full max-w-md rounded-[24px] p-4" style={panelStyle}>
+            <div className="flex items-start gap-3">
+              {dialogLines[dialog]!.npc >= 0
+                ? <NpcPortrait index={dialogLines[dialog]!.npc} size={56} />
+                : <TrainerAvatar outfit={game.outfit} size={46} />}
+              <div className="min-w-0 flex-1">
+                <p className="text-sm font-black text-[#ffd54f]">{dialogLines[dialog]!.who}</p>
+                <p className="mt-1 text-[15px] font-bold leading-7 text-[#f7ecd2]">{dialogLines[dialog]!.text}</p>
+              </div>
+            </div>
+            <div className="mt-3 flex gap-2">
+              <button type="button" className="btn-soft flex-1" aria-label="跳过剧情对话" onClick={() => setDialog(null)}>跳过</button>
+              <button type="button" className="btn-primary flex-1" aria-label={dialog + 1 < dialogLines.length ? "下一句对话" : "结束剧情对话"}
+                onClick={() => {
+                  if (dialog + 1 < dialogLines.length) setDialog(dialog + 1);
+                  else { setDialog(null); update((g) => ({ ...g, story: { ...g.story, seen: Array.from(new Set([...g.story.seen, `story-${chapter}-dialog`])) } })); }
+                }}>
+                {dialog + 1 < dialogLines.length ? `下一句（${dialog + 1}/${dialogLines.length}）` : "出发！"}
+              </button>
+            </div>
+          </div>
+        </div>
+      )}
+    </section>
+  );
+}
+
+
+/* ---------------- v1.5.8 圣阶祭坛：晋升圣阶只能在此举行仪式 ---------------- */
+function SaintAltarPanel({ game, setGame, toast }: {
+  game: GameState; setGame: React.Dispatch<React.SetStateAction<GameState | null>>; toast: (m: string) => void;
+}) {
+  const [ritual, setRitual] = useState<string | null>(null);
+  const candidates = game.owned.filter((o) => o.level >= 100 && !o.saint)
+    .sort((a, b) => ownedPower(b) - ownedPower(a));
+  const saints = game.owned.filter((o) => o.saint);
+  const ascend = (o: Owned) => {
+    if (game.bag.saintStone < 1) { toast("通圣石不足：噩梦/圣阶日常副本、至高团战掉落，或商店 8000 金币购买。"); return; }
+    setRitual(o.uid);
+    window.setTimeout(() => {
+      setGame((g) => g ? { ...g, bag: { ...g.bag, saintStone: g.bag.saintStone - 1 },
+        owned: g.owned.map((x) => x.uid === o.uid ? { ...x, saint: true, affection: 100 } : x) } : g);
+      setRitual(null);
+      toast(`圣光降临！${speciesById(o.speciesId).name}在圣阶祭坛晋升圣阶：上限150、全属性+18%、克制所有非圣阶且不受克制（圣阶对圣阶恢复正常克制）。`);
+    }, 1600);
+  };
+  return (
+    <div className="space-y-2.5">
+      <div className="relative overflow-hidden rounded-3xl shadow" style={{ border: "1px solid rgba(255,213,79,.65)" }}>
+        <img src={bgAltar} alt="圣阶祭坛场景" className="h-36 w-full object-cover" />
+        <div className="absolute inset-0" style={{ background: "linear-gradient(180deg,rgba(10,13,36,.2),rgba(10,13,36,.8))" }} />
+        <div className="absolute bottom-2.5 left-3 right-3">
+          <p className="text-xl font-black text-[#ffe9a8]" style={{ textShadow: "0 2px 10px rgba(0,0,0,.85)" }}>圣阶祭坛</p>
+          <p className="text-xs font-bold text-white/92">晋升圣阶只能在此举行仪式 · 通圣石 ×{game.bag.saintStone} · 已晋升圣阶 {saints.length} 只</p>
+        </div>
+        {ritual && (
+          <div className="absolute inset-0 flex flex-col items-center justify-center" style={{ background: "radial-gradient(circle at 50% 45%,rgba(255,236,160,.5),rgba(10,13,36,.55) 72%)" }} aria-live="polite">
+            <span className="anim-evo-pillar block h-24 w-14" style={{ background: "linear-gradient(180deg,rgba(255,248,220,.95),rgba(255,213,79,.25))", clipPath: "polygon(38% 100%,62% 100%,88% 0,12% 0)" }} aria-hidden />
+            <p className="anim-glow mt-1 text-base font-black text-[#fff3cf]">圣阶仪式进行中…</p>
+          </div>
+        )}
+      </div>
+      <div className="rounded-3xl bg-white/85 p-3.5 shadow">
+        <p className="text-sm font-black text-[#243b6b]">可晋升的精灵（Lv.100 · 未圣阶）</p>
+        {candidates.length === 0 ? (
+          <p className="mt-1.5 text-sm font-bold leading-6 text-[#6b7ba8]">
+            还没有满100级的精灵。把主力练到 Lv.100，带上通圣石（现有 {game.bag.saintStone} 枚）来祭坛举行仪式，
+            晋升后上限150、全属性+18%、克制所有非圣阶。背包里不能直接使用通圣石。
+          </p>
+        ) : (
+          <div className="mt-2 space-y-1.5">
+            {candidates.map((o) => { const sp = speciesById(o.speciesId); return (
+              <div key={o.uid} className="flex items-center gap-2.5 rounded-2xl px-2.5 py-2" style={{ background: "rgba(216,178,106,.16)", border: "1px solid rgba(216,178,106,.5)" }}>
+                <SpiritArt sp={sp} size={48} />
+                <span className="min-w-0 flex-1">
+                  <span className="block truncate text-sm font-black text-[#243b6b]">{sp.name} Lv.{o.level}</span>
+                  <span className="block text-[11px] font-bold text-[#6b7ba8]">战力 {fmtN(ownedPower(o))} · 晋升后上限150 · 全属性+18%</span>
+                </span>
+                <button type="button" className="btn-primary shrink-0 !px-3 !py-2 text-xs" disabled={!!ritual || game.bag.saintStone < 1}
+                  aria-label={`在圣阶祭坛为${sp.name}举行晋升仪式，消耗通圣石1枚，现有${game.bag.saintStone}枚`}
+                  onClick={() => ascend(o)}>
+                  {game.bag.saintStone < 1 ? "缺通圣石" : "举行仪式"}
+                </button>
+              </div>); })}
+          </div>
+        )}
+        {saints.length > 0 && (
+          <p className="mt-2 text-[11px] font-bold text-[#6b7ba8]">已晋升圣阶：{saints.map((o) => speciesById(o.speciesId).name).join(" · ")}</p>
+        )}
+      </div>
+    </div>
+  );
+}
+
 function LongTerm({ game, setGame, toast, onBattle, place, onGoTown }: {
   game: GameState; setGame: React.Dispatch<React.SetStateAction<GameState | null>>;
   toast: (m: string) => void; onBattle: (stage: Stage) => void;
   place: MapPlace; onGoTown?: () => void;
 }) {
-  const [explore, setExplore] = useState<null | { title: string; desc: string; reward: string }>(null);
   const today = todayStr();
   const themeEl = ELEMENT_IDS[Math.floor(Date.now() / 86400000) % ELEMENT_IDS.length]!;
   const themeElement = ELEMENTS[themeEl].label;
   const themeOk = game.team.filter(Boolean).some((u) => { const o = game.owned.find((x) => x.uid === u); return !!o && speciesById(o.speciesId).el === themeEl; });
-  const mkStage = (id: string, name: string, level: number, teamSize: number): Stage => ({
-    id, region: REGIONS[16]!, regionIndex: 16, index: 0, globalIndex: 99, name, isBoss: false,
-    level, teamSize, energy: 0, recommendPower: Math.round(powerOf(SPECIES[10]!, level) * teamSize * 0.62),
-  });
   const dispatchOwned = game.dispatch ? game.owned.find((o) => o.uid === game.dispatch!.uid) : null;
   const dispatchReady = game.dispatch ? Date.now() - game.dispatch.at >= 60000 : false;
   const follow = game.owned.find((o) => o.uid === game.followUid);
-  const exploreRoutes = [
-    { title: "雾林小径", desc: "雾气里传来精灵的歌声，草丛中闪着微光。", gold: 120, candy: 2 },
-    { title: "旧塔遗迹", desc: "倒塌的石塔下埋着古代训练师的宝箱。", gold: 200, candy: 0 },
-    { title: "星落湖边", desc: "湖面倒映星河，一只精灵送来谢礼。", gold: 80, candy: 3 },
-  ];
   return (
     <div className="mt-5 space-y-3">
       <h3 className="text-xl font-black text-[#ffd54f]" style={{ textShadow: "0 2px 10px rgba(0,0,0,.7)" }}>{PLACE_TITLE[place]}</h3>
@@ -5110,30 +6276,10 @@ function LongTerm({ game, setGame, toast, onBattle, place, onGoTown }: {
         </button>
       </div>)}
       {place === "arena" && <ArenaPanel game={game} setGame={setGame} toast={toast} onBattle={onBattle} />}
-      <div className="grid grid-cols-2 gap-2">
-        {place === "tower" && <button className="btn-soft !py-3 text-left" onClick={() => onBattle(mkStage(`tower-${game.towerFloor}`, `试炼塔第${game.towerFloor}层`, 6 + game.towerFloor * 2, Math.min(7, 3 + Math.floor(game.towerFloor / 2))))}>
-           试炼塔<br /><span className="text-xs opacity-75">第{game.towerFloor}层 · 逐层破阵</span>
-        </button>}
-        {place === "dungeon" && ([["经验副本", "exp"], ["金币副本", "gold"], ["进化石副本", "stone"]] as const).map(([label, kind]) => (
-          <div key={kind} className="rounded-3xl bg-white/85 p-2.5 shadow">
-            <div className="text-sm font-black text-[#243b6b]">{label}</div>
-            <div className="mt-1.5 grid grid-cols-2 gap-1">
-              {([["普通", 18, 4, 0], ["困难", 45, 5, 1], ["噩梦", 75, 6, 2], ["圣阶", 110, 7, 3]] as const).map(([diff, lv, size, tier]) => (
-                <button key={diff} type="button"aria-label={`${label}${diff}难度 Lv.${lv} 推荐战力${fmtN(Math.round(powerOf(SPECIES[10]!, lv) * size * 0.62))}`}
-                  onClick={() => onBattle(mkStage(`res-${kind}-t${tier}`, `${label.slice(2)}·${diff}`, lv, size))}
-                  className="rounded-full px-1 py-1.5 text-[11px] font-black text-white transition active:scale-95"
-                  style={{ background: ["linear-gradient(90deg,#2f5d43,#3f7d55)", "linear-gradient(90deg,#8a6d1f,#c99b4a)", "linear-gradient(90deg,#7d3a56,#a63d63)", "linear-gradient(90deg,#5d3a72,#8a5fc0)"][tier] }}>
-                  {diff} Lv.{lv}<br /><span className="text-[9px] opacity-85">推荐 {fmtN(Math.round(powerOf(SPECIES[10]!, lv) * size * 0.62))}</span>
-                </button>
-              ))}
-            </div>
-            <p className="mt-1 text-[10px] font-bold text-[#6b7ba8]">奖励随难度涨；噩梦起掉通圣石，圣阶档敌方圣阶克制全属性。首通大奖：噩梦通圣石×1、圣阶通圣石×2+传说球；专属精灵碎片保底5枚兑换（每日首刷必掉，闪光/完美个体概率），值得反复刷。</p>
-          </div>
-        ))}
-        {place === "explore" && <button className="btn-soft !py-3 text-left"disabled={game.exploreDate === today} onClick={() => setExplore({ title: "随机探险", desc: "选一条路线出发（每日一次）：", reward: "" })}>
-           随机探险<br /><span className="text-xs opacity-75">{game.exploreDate === today ? "今日已探险" : "选路线遇事件"}</span>
-        </button>}
-      </div>
+      {place === "saint" && <SaintAltarPanel game={game} setGame={setGame} toast={toast} />}
+      {place === "tower" && <TowerPanel game={game} setGame={setGame} toast={toast} onBattle={onBattle} />}
+      {place === "dungeon" && <DungeonPanel game={game} onBattle={onBattle} />}
+      {place === "explore" && <ExplorePanel game={game} setGame={setGame} toast={toast} />}
       {place === "explore" && (<div className="rounded-3xl bg-white/85 p-4 shadow">
         <div className="font-black text-[#243b6b]">精灵派遣</div>
         {dispatchOwned ? (
@@ -5170,6 +6316,7 @@ function LongTerm({ game, setGame, toast, onBattle, place, onGoTown }: {
           {game.houseGiftDate === today ? "今日礼物已领" : "领小屋每日礼物"}
         </button>
       </div>)}
+      {place === "home" && <HomeRoom game={game} setGame={setGame} toast={toast} />}
       {(place === "home" || place === "shop") && (<div className="overflow-hidden rounded-3xl shadow"aria-label={place === "shop" ? "家园商店：购买家具与背景" : "家园小屋"}>
         <div className="relative">
           <img src={homeBgImg(game)} alt="" className="h-28 w-full object-cover" />
@@ -5208,7 +6355,7 @@ function LongTerm({ game, setGame, toast, onBattle, place, onGoTown }: {
                   onClick={() => {
                     if (game.gold < f.price) { toast(` ${f.name}需要 ${fmtN(f.price)} 金币（现有 ${fmtN(game.gold)}），去金币副本/关卡刷吧。`); return; }
                     setGame((g) => g ? { ...g, gold: g.gold - f.price, furniture: [...g.furniture, f.id] } : g);
-                    toast(`${f.name}已布置！家园舒适度 +${f.comfort}（现 ${comfortOf(game) + f.comfort}）`);
+                    toast(`${f.name}已放入房间！去家园小屋拖拽摆放位置，舒适度 +${f.comfort}（现 ${comfortOf(game) + f.comfort}）`);
                   }}
                   className="flex items-center gap-2.5 rounded-2xl p-2 text-left transition active:scale-95 disabled:opacity-75"
                   style={{ background: ownedF ? "rgba(63,125,85,.32)" : "linear-gradient(160deg,rgba(216,178,106,.22),rgba(216,178,106,.07))", border: `1px solid ${ownedF ? "rgba(120,220,160,.6)" : "rgba(216,178,106,.55)"}`, color: "#f3e7c8" }}>
@@ -5243,30 +6390,6 @@ function LongTerm({ game, setGame, toast, onBattle, place, onGoTown }: {
           </div>)}
         </div>
       </div>)}
-      {explore && (
-        <div className="fixed inset-0 z-40 flex items-end justify-center bg-black/50 p-3 sm:items-center"role="dialog"aria-label="随机探险">
-          <div className="w-full max-w-md rounded-[28px] bg-[#fff8e8] p-5 shadow-2xl">
-            <h3 className="text-xl font-black text-[#243b6b]">{explore.title}</h3>
-            <p className="mt-1 text-sm leading-6 text-[#6b7ba8]">{explore.desc}</p>
-            {explore.reward ? (
-              <>
-                <p className="mt-2 rounded-2xl bg-[#e6f9e0] px-3 py-2 font-bold text-[#2b5a3b]">{explore.reward}</p>
-                <button className="btn-primary mt-3 w-full" onClick={() => setExplore(null)}>满载而归</button>
-              </>
-            ) : (
-              <div className="mt-3 space-y-2">
-                {exploreRoutes.map((r) => (
-                  <button key={r.title} className="btn-soft w-full !py-3 text-left" onClick={() => {
-                    setGame((g) => g ? { ...g, exploreDate: today, gold: g.gold + r.gold, bag: { ...g.bag, candy: g.bag.candy + r.candy } } : g);
-                    setExplore({ title: r.title, desc: r.desc, reward: `获得 +${r.gold}金币${r.candy ? ` +${r.candy}经验糖果` : ""}` });
-                  }}>{r.title}</button>
-                ))}
-                <button className="btn-soft w-full" onClick={() => setExplore(null)}>先不去了</button>
-              </div>
-            )}
-          </div>
-        </div>
-      )}
     </div>
   );
 }
@@ -5478,30 +6601,42 @@ const OUTFIT_ITEMS: { id: string; slot: string; icon: string; name: string; gold
 ];
 const OUTFIT_SRC_LABEL: Record<OutfitSrc, string> = { shop: "商店购买", arena: "竞技场赛季奖励", dungeon: "日常副本掉落" };
 const TRAINER_BASES = [
-  { id: "asia-boy", name: "亚洲少年" }, { id: "asia-girl", name: "亚洲少女" },
-  { id: "euro-boy", name: "欧洲少年" }, { id: "euro-girl", name: "欧洲少女" },
+  { id: "asia-boy", name: "晨星少年" }, { id: "asia-girl", name: "月华少女" },
+  { id: "euro-boy", name: "烈阳少年" }, { id: "euro-girl", name: "星辉少女" },
 ] as const;
-/* v1.5.4 真穿戴：素体 + 服装图层叠穿（背饰在身后、滑板在脚下、帽子眼镜盖最上）。
+/* v1.5.7 真穿戴：素体 + 按穿戴形状重绘的服装图层（背饰在身后、滑板在脚下、帽子眼镜盖最上，宽度按素体体型缩放）。
    主城行走、首页头像、战斗训练师位、试穿间共用同一组件，穿什么 everywhere 都看得见。 */
 function TrainerAvatar({ outfit, size = 44 }: { outfit: Record<string, string>; size?: number }) {
-  const baseKey = `${outfit.gender ?? "asia-boy"}${outfit.skin && outfit.skin !== "natural" ? `-${outfit.skin}` : ""}`;
-  const base = TRAINER_BASE_IMG[baseKey] ?? TRAINER_BASE_IMG[outfit.gender ?? "asia-boy"] ?? trainerAsiaBoy;
+  const gender = ["asia-boy", "asia-girl", "euro-boy", "euro-girl"].includes(outfit.gender ?? "") ? outfit.gender! : "asia-boy";
+  const skin = ["fair", "natural", "wheat", "deep"].includes(outfit.skin ?? "") ? outfit.skin! : "natural";
+  const base = TRAINER_BASE_IMG[skin === "natural" ? gender : `${gender}-${skin}`] ?? trainerAsiaBoy;
+  const fit = TRAINER_FIT[gender] ?? 1;
+  const worn = (k: string) => outfit[k] ?? "";
   const layer = (id: string) => {
-    const spec = WEAR_SPEC[id]; const img = WEAR_IMG[id];
-    if (!spec || !img) return null;
-    const [w, top, dx = 0] = spec;
-    return <img key={id} src={img} alt="" aria-hidden draggable={false} className="pointer-events-none absolute select-none"
-      style={{ width: `${(w / 512) * 100}%`, left: `${(((512 - w) / 2 + dx) / 512) * 100}%`, top: `${(top / 640) * 100}%` }} />;
+    const img = WEAR_FIT_IMG[id];
+    if (!id || !img) return null;
+    return <img key={id} src={img} alt="" aria-hidden draggable={false}
+      className="pointer-events-none absolute inset-0 h-full w-full select-none"
+      style={{ transform: `scaleX(${fit})`, transformOrigin: "50% 50%" }} />;
   };
-  const worn = ["hat", "eyes", "top", "bottom", "shoes", "board"].map((k) => outfit[k] ?? "").filter(Boolean);
-  const back = worn.filter((id) => WEAR_BACK.has(id));
-  const frontOrder = ["bottom", "top", "board", "shoes", "hat", "eyes"].map((k) => outfit[k] ?? "").filter((id) => id && !WEAR_BACK.has(id));
+  const hat = worn("hat");
   return (
     <span aria-hidden className={`relative shrink-0 ${size >= 900 ? "block w-full" : "inline-block"}`}
       style={size >= 900 ? { width: "100%", aspectRatio: "512 / 640" } : { width: size, height: Math.round(size * 1.25) }}>
-      {back.map(layer)}
+      {/* 背饰/滑板在身后脚下 → 素体 → 下装 → 上装 → 鞋 → 前发 → 手 → 帽子/假发 → 眼镜 */}
+      {layer(worn("board"))}
       <img src={base} alt="" draggable={false} className="pointer-events-none absolute inset-0 h-full w-full select-none" />
-      {frontOrder.map(layer)}
+      {layer(worn("bottom"))}
+      {layer(worn("top"))}
+      {layer(worn("shoes"))}
+      {!HAIR_HIDE_HAT.has(hat) && HAIR_FRONT_IMG[gender] && (
+        <img src={HAIR_FRONT_IMG[gender]} alt="" aria-hidden draggable={false}
+          className="pointer-events-none absolute inset-0 h-full w-full select-none" />)}
+      {HANDS_IMG[`${gender}-${skin}`] && (
+        <img src={HANDS_IMG[`${gender}-${skin}`]} alt="" aria-hidden draggable={false}
+          className="pointer-events-none absolute inset-0 h-full w-full select-none" />)}
+      {layer(hat)}
+      {layer(worn("eyes"))}
     </span>
   );
 }
@@ -5549,7 +6684,7 @@ function TownView({ game, update, showToast, onReset, onBattle, goTab, lang, onL
     { id: "ball", icon: "", name: "精灵球", desc: "捕捉野外精灵", price: 50, apply: (g: GameState) => ({ ...g, bag: { ...g.bag, ball: g.bag.ball + 1 } }) },
     { id: "superBall", icon: "", name: "高级球", desc: "捕捉成功率 +25%（传说+15%）", price: 150, apply: (g: GameState) => ({ ...g, bag: { ...g.bag, superBall: g.bag.superBall + 1 } }) },
     { id: "legendBall", icon: "", name: "传说球", desc: "传说捕捉率 +35%，专为传说打造", price: 2000, apply: (g: GameState) => ({ ...g, bag: { ...g.bag, legendBall: g.bag.legendBall + 1 } }) },
-    { id: "saintStone", icon: "", name: "通圣石", desc: "100级精灵晋升圣阶（上限150，克制所有非圣阶）", price: 8000, apply: (g: GameState) => ({ ...g, bag: { ...g.bag, saintStone: g.bag.saintStone + 1 } }) },
+    { id: "saintStone", icon: "", name: "通圣石", desc: "在地图圣阶祭坛为100级精灵晋升圣阶（上限150，克制所有非圣阶），背包内不能直接使用", price: 8000, apply: (g: GameState) => ({ ...g, bag: { ...g.bag, saintStone: g.bag.saintStone + 1 } }) },
     { id: "candy", icon: "", name: "经验糖果", desc: "精灵经验 +70", price: 80, apply: (g: GameState) => ({ ...g, bag: { ...g.bag, candy: g.bag.candy + 1 } }) },
     { id: "stone", icon: "", name: "进化石", desc: "超级进化必需", price: 400, apply: (g: GameState) => ({ ...g, bag: { ...g.bag, stone: g.bag.stone + 1 } }) },
     { id: "shards", icon: "", name: "升星碎片", desc: "精灵升星材料（体力已无限）", price: 120, apply: (g: GameState) => ({ ...g, bag: { ...g.bag, shards: g.bag.shards + 1 } }) },
@@ -5563,7 +6698,7 @@ function TownView({ game, update, showToast, onReset, onBattle, goTab, lang, onL
     { id: "ball", cat: "捕捉", name: "精灵球", count: game.bag.ball, desc: "捕捉野外精灵的基础球。", source: "商店 50 金币 · 战斗掉落" },
     { id: "superBall", cat: "捕捉", name: "高级球", count: game.bag.superBall, desc: "捕捉成功率 +25%（传说 +15%）。", source: "商店 150 金币 · 每日任务" },
     { id: "legendBall", cat: "捕捉", name: "传说球", count: game.bag.legendBall, desc: "传说捕捉率 +35%，专为传说打造。", source: "商店 2000 金币 · 图鉴里程碑" },
-    { id: "saintStone", cat: "养成", name: "通圣石", count: game.bag.saintStone, desc: "100级满级精灵晋升圣阶：上限150、全属性+18%、克制所有非圣阶且不受克制，圣阶对圣阶恢复正常克制。", source: "商店 8000 金币 · 噩梦/圣阶日常副本 · 至高团战" },
+    { id: "saintStone", cat: "养成", name: "通圣石", count: game.bag.saintStone, desc: "去地图「圣阶祭坛」举行仪式，为100级精灵晋升圣阶：上限150、全属性+18%、克制所有非圣阶且不受克制。背包内不能直接使用。", source: "商店 8000 金币 · 噩梦/圣阶日常副本 · 至高团战" },
     ...ELEMENT_IDS.map((el) => ({ id: `type-${el}`, cat: "捕捉", name: `${ELEMENTS[el].label}系球`, count: game.typeBalls[el] ?? 0, desc: `捕捉${ELEMENTS[el].label}系精灵成功率 +30%。`, source: "商店 250 金币" })),
     { id: "candy", cat: "养成", name: "经验糖果", count: game.bag.candy, desc: "喂给精灵 +70 经验（明星升级需双倍经验）。", source: "商店 80 金币 · 经验副本" },
     { id: "stone", cat: "养成", name: "进化石", desc: "超级进化必需材料。", count: game.bag.stone, source: "Boss 掉落 · 商店 400 金币" },
@@ -6086,25 +7221,7 @@ function TownView({ game, update, showToast, onReset, onBattle, goTab, lang, onL
 
       </>)}
       {townPage === "challenge" && chalTab === "title" && (<>
-      <section className={`${panel} mt-3 p-4`} style={panelStyle} aria-label="训练师等级与称号增益">
-        <div className="flex flex-wrap items-center gap-2">
-          <span className="text-base font-black text-[#ffd54f]"> 训练师 Lv.{game.playerLevel} · {TRAINER_TITLES[game.titleTier]!}</span>
-          <span className="text-xs font-bold text-[#c9c2e0]">经验 {game.playerExp}/{playerExpNeed(game.playerLevel)}{game.playerLevel >= 100 ? "（满级）" : ` · 下一称号 Lv.${(Math.min(10, Math.floor(game.playerLevel / 10)) + 1) * 10}「${TRAINER_TITLES[Math.min(10, Math.floor(game.playerLevel / 10) + 1)]}」`}</span>
-        </div>
-        <div className="mt-2"><HpBar hp={game.playerExp} max={playerExpNeed(game.playerLevel)} h={8} /></div>
-        <p className="mt-2 text-xs font-bold leading-5 text-[#c9c2e0]">
-          当前总增益（等级小增益+称号增益，全队真实生效）：攻击 +{trainerBuffOf(game.playerLevel, game.titleTier).atkPct}% · 生命 +{trainerBuffOf(game.playerLevel, game.titleTier).hpPct}% · 速度 +{trainerBuffOf(game.playerLevel, game.titleTier).spdPct}% · 经验 +{trainerBuffOf(game.playerLevel, game.titleTier).expPct}% · 捕捉率 +{trainerBuffOf(game.playerLevel, game.titleTier).capturePct}%<br />
-          训练师每升一级全队小增益（攻击/生命+0.2%/级）；称号必须挑战称号副本才能得到：等级达标后打对应档副本，通关才得称号增益，失败可重试。见习→精灵训练师→精英→道馆挑战者→地区新星→馆主级→地区冠军→精灵大师→传说训练师→星穹守护者→圣阶训练师（Lv.100）。
-        </p>
-        {game.titleTier < 10 && (
-          <button type="button" className="btn-primary mt-2"disabled={game.playerLevel < (game.titleTier + 1) * 10}
-            aria-label={`挑战称号副本${TRAINER_TITLES[game.titleTier + 1]}，需训练师等级${(game.titleTier + 1) * 10}，当前${game.playerLevel}`}
-            onClick={() => onBattle(titleStageOf(game.titleTier + 1))}>
-             称号副本：挑战「{TRAINER_TITLES[game.titleTier + 1]}」{game.playerLevel < (game.titleTier + 1) * 10 ? `（需 Lv.${(game.titleTier + 1) * 10}，现 Lv.${game.playerLevel}）` : `（敌 Lv.${(game.titleTier + 1) * 10 + 3} · 推荐 ${fmtN(titleStageOf(game.titleTier + 1).recommendPower)}）`}
-          </button>
-        )}
-      </section>
-
+      <TitleTrialPanel game={game} onBattle={onBattle} />
       </>)}
       {townPage === "vip" && (<>
       {/* VIP：只靠钻石充值涨，游玩不给点 */}
@@ -6307,11 +7424,12 @@ function TownView({ game, update, showToast, onReset, onBattle, goTab, lang, onL
           </span>
         </div>
         <div className="mt-3 flex flex-wrap items-center justify-between gap-2">
-          <span className="text-sm font-black text-[#2b2440]">星穹灵界 · 版本 v1.5.5</span>
+          <span className="text-sm font-black text-[#2b2440]">星穹灵界 · 版本 v1.5.8</span>
           <details className="text-xs font-bold text-[#6f6a85]">
             <summary className="cursor-pointer rounded-full bg-white/15 px-3 py-1.5 text-xs font-black text-[#f3e7c8]">更新日志</summary>
             <div className="mt-2 max-w-xs leading-relaxed">
-              v1.5.5：训练师形象改亚洲/欧洲×少年/少女四素体（去掉成年与老年形象），肤色白皙/自然/小麦/深棕可切换；全部48件服装重绘为正面穿戴模板并逐件校准位置大小，四素体整套合成检查贴合身体不再突兀漂浮；副本挑战不捕捉提示只首次出现一次。v1.5.4：服装真正穿上身——48件服装全部做成透明图层叠穿到训练师素体（帽子/假发/墨镜/上装/裤裙/鞋履/滑板/背饰翅膀），试穿即时上身，主城行走、首页头像、战斗训练师位同步显示；装扮扩充骑士/魔法/樱花/冰雪/熔火等主题套装，商店购买、日常副本掉落、竞技场赛季奖励三种获取。竞技场大改：青铜→白银→黄金→铂金→钻石→星耀→王者七段位，每段50名训练师两两对战淘汰晋级（50强→25强→13强→7强→半决赛→决赛），冠军进阶下一段位，段位徽章专属图，对阵图全程显示+观战其他对阵结果，输了有复活赛、段位保护不掉段，连胜/竞技币/商店/战报齐全。赛季制：每月一季主题轮换（冰雪/熔火/樱花/骑士），赛季倒计时，结算按本赛季最高段位发奖且高段位累加全部低段位奖励——低段位送金币道具主题装扮家具，高段位送史诗/传说专属精灵，奖励预览逐段明示。v1.5.3：主城减负与全游戏窗口拆分——中央主城改一屏广场场景（六栋建筑疏朗分布+底部快捷入口），精灵中心/商店街/星辉珍宝阁/形象工坊/家园工坊/挑战殿堂/NPC大厅/合体祭坛/VIP/设置各进单独窗口，窗口内再分页签，一窗口一功能不再向下堆叠；主页/地图/布阵/仓库/明星殿堂同样拆分页签。「有趣道具」改名星辉珍宝阁，分类货架陈列；家园工坊家具专属插画货架+背景大图预览；形象工坊试穿间大图预览+装备槽+分类货架，四种训练师全身立绘。全游戏清零 emoji 图标：新增四张专属插画图集（珍宝道具/家具、装扮/训练师、NPC/职业、元素/状态共100格），道具/按钮/状态/职业/元素全部对应专属图。v1.5.2：明星专属背景一人一景——30只明星每只一张独立专属场景图（按各自称号/属性/职业设计：星穹帝座虹桥云宫、涅槃梧桐焰花海、雷霆天坛、广寒冰宫、噬月荒原血月、紫电夜市、沧海鲸湾、天河星海、世界树冠、熔心地宫、枯荣双生林、太阳神殿、极光冰原、光暗双生界、永夜猫巷、冥月凰台等30景互不相同，不再共用一张海报），设为跟随精灵时首页背景随之切换，图鉴详情同步显示该明星专属背景。v1.5.1：主页阵型直观化——主页首屏直接显示九宫格站位图（后排/中排/前排与战斗方向一致），上阵5只全身立绘按真实站位排列，空位虚线标记，每格显示名字/系别/职业/等级/战力，顶部显示上阵数与总战力，点任意格进布阵；地图背景对齐修复——地图改原比例完整显示不再裁切（裁切曾把冰原/雪山节点挤到绿树上），18地区节点逐一对准雪原/雪山/火山/海洋/森林/沙漠等地形。v1.5.0：技能特写头像彻底修复——立绘不再依赖老安卓 WebView 不支持的 aspect-ratio（头像塌陷/不显示元凶），普通技能横幅改头部特写头像放大居中，超杀/合体技特写完整居中；全游戏数值×100——血量、攻击、防御、速度、伤害、治疗护盾、战力与推荐战力全部放大100倍并加千分位分隔，平衡不变、老存档直接兼容；首页跟随精灵可自选——点首页精灵或在背包/仓库/详情点「设为跟随」即可更换，不再只显示队伍首位；训练场——仓库精灵最多5只加入训练，不上阵涨经验（战斗胜利/挂机离线，舒适度加成）；家园舒适度——金币买家具、买家园背景主题，舒适度提升仓库亲密度与训练速率；等级上限100，100级用通圣石晋升圣阶上限150，圣阶克制所有非圣阶；明星挑战难度再提高且获取改最高难度流程（试炼→本体战刷碎片→契约战胜利只有捕捉机会，失败逃跑留碎片）；升级经验需求提高，日常副本分普通/困难/噩梦/圣阶四档；城镇重排——试炼塔/竞技场/副本/探险升为城镇主建筑大入口，设置折叠到角落；VIP 只靠钻石充值涨（游玩不再给点，已涨不回收）；训练师等级上限100、每10级一档称号（见习→圣阶训练师），称号增益攻击/生命/速度/经验/捕捉率全队真实生效。地图地点按钮化——试炼塔/竞技场/日常副本/随机探险/称号试炼/家园小屋都是地图画面上的地点节点，点哪个只开哪个面板，界面不再越堆越长；家园是地图上的小屋地点（默认空屋），家具背景去主城家园商店购买布置；每地区4个子地域（低级/中级/高级聚集地/危险深处），精灵按稀有度分布、图鉴栖息地精确到子域；首页背景按跟随精灵属性+职业自动变化；普通精灵进化不再提示XX帝/XX君称号，只有明星/传说究极形态有专属称号。五人阵容——上阵最多5只（九宫格手动排布，敌方同步5只），布阵页顶部阵容条直观显示全队立绘/战力，新增锋矢/雁行/鹤翼/方圆/衡轭五种预设阵法模板；地图重设计——主城居中、试炼塔竞技场等环绕主城、18地区按地形合理分布，地域之间无线条、无序号标记，只留地形与地点名，地图背景重绘匹配新排布；明星/传说/史诗/合体精灵在主页有专属背景场景，闪光精灵带彩虹光效。
+              v1.5.8：竞技场人数大扩——青铜1000人、白银800、黄金600、铂金450、钻石300、星耀200、王者100人，两两淘汰，对阵图分页（每页20场）+我的路径+观战摘要，千人赛不卡。换装彻底重做真穿戴——48件服装全部变形为与素体同姿势的穿戴图层：袖子沿手臂、裤腿沿双腿、腰头贴胯、鞋包双脚，贴身阴影+前发层+手部层真实遮挡，手从袖口露出、长发垂在衣前，不再是图片悬浮在角色身上；肤色四档平滑重着色修复斑驳，晨星少年重绘帅气少年感。家园真房间——透视地板墙面+窗户，买家具进房间、拖拽自由摆放保存，精灵在房间活动。称号试炼/试炼塔/日常副本/随机探险界面内容重做：称号徽章+阶梯+守关预览+首通奖励，试炼塔场景+守关阵容+奖励梯度+每日扫荡+幻影榜，副本场景卡+四档奖励预览，探险路线事件二选一+结果演出。地图等级分布重做——每地区低/中/高/深处子域等级跨度拉大，高低等级精灵并存，地区整体梯度保留。主线故事模式「星核之蚀」——18章剧情对话、地区任务链、NPC与雾蚀教团、明星团伏笔、任务追踪与奖励。明星立绘点名重绘：炎帝古龙（东方金龙）与熔心魔帝（西方黑魔龙）造型彻底区分，噬月天狼/七彩神麒麟/御风神驹重绘帅气版，冥界鬼王全五阶段统一男性鬼王造型；当代明星/上古传说/至高神话各有专属精致海报殿堂。各玩法专属稀有精灵：竞技场/试炼塔/称号试炼/日常副本/随机探险/家园/主线故事各有专属，碎片集齐兑换，图鉴标明获取。体力恢复正常：上限120、每5分钟恢复1点、战斗消耗体力（竞技场/称号/明星挑战不耗）。
+              v1.5.7：训练师形象与服装真穿戴重做——四素体面孔、发型、瞳色、体型、气质真正不同（晨星少年/月华少女/烈阳少年/星辉少女，界面不写地域字样），肤色四档可切换；全部48件服装按穿在身上的形状重绘：上装袖子顺手臂包住手臂、裤子两条裤腿分开包住双腿、裙子腰头贴胯、鞋子正面一双包住双脚、帽子贴头、假发框脸、头盔镂空露脸、翅膀在身后、滑板在脚下，服装宽度按素体体型收放贴合，不再是贴图摆在角色上面。竞技场每场初始人数改为低段位多、高段位少——青铜100人、白银90人、黄金80人、铂金70人、钻石60人、星耀50人、王者40人，两两淘汰晋级（青铜100强→50强→25强→13强→7强→半决赛→决赛），奇数轮由尚未轮空过的最强者轮空、玩家最多轮空一次，对阵图明示全部对阵与轮空者，每轮重新种子排位强弱对阵。v1.5.6：竞技场难度整体提高——七段位对手基准等级全面上调（青铜14→王者92）并随你的阵容动态上浮（封顶基准+14，练级仍可突破），全属性倍率、开场气势、稀有度逐段递增，轮次越深越强（决赛+7级）；黄金起对手按你的阵容系别克制选将、职业齐全布阵（守护前排治疗辅助后排）、同系凑英雄技、AI集火残血与治疗并优先打克制目标、会放合体技（黄金双人/铂金三人/钻石五人CP），铂金起治疗守护超杀留招不浪费；钻石起带明星CP对+圣阶对手（半决赛起2只），星耀整团明星+2只圣阶，王者整团明星全队圣阶。50级明星团无脑打黄金决赛胜率约五成、铂金决赛约两成、钻石以上必须整团羁绊/克制配队+继续养成。难度标签在报名与对阵卡明示，竞技币奖励同步提高。v1.5.5：训练师形象改少年/少女四素体（去掉成年与老年形象），肤色白皙/自然/小麦/深棕可切换；全部48件服装重绘为正面穿戴模板并逐件校准位置大小，四素体整套合成检查贴合身体不再突兀漂浮；副本挑战不捕捉提示只首次出现一次。v1.5.4：服装真正穿上身——48件服装全部做成透明图层叠穿到训练师素体（帽子/假发/墨镜/上装/裤裙/鞋履/滑板/背饰翅膀），试穿即时上身，主城行走、首页头像、战斗训练师位同步显示；装扮扩充骑士/魔法/樱花/冰雪/熔火等主题套装，商店购买、日常副本掉落、竞技场赛季奖励三种获取。竞技场大改：青铜→白银→黄金→铂金→钻石→星耀→王者七段位，每段50名训练师两两对战淘汰晋级（50强→25强→13强→7强→半决赛→决赛），冠军进阶下一段位，段位徽章专属图，对阵图全程显示+观战其他对阵结果，输了有复活赛、段位保护不掉段，连胜/竞技币/商店/战报齐全。赛季制：每月一季主题轮换（冰雪/熔火/樱花/骑士），赛季倒计时，结算按本赛季最高段位发奖且高段位累加全部低段位奖励——低段位送金币道具主题装扮家具，高段位送史诗/传说专属精灵，奖励预览逐段明示。v1.5.3：主城减负与全游戏窗口拆分——中央主城改一屏广场场景（六栋建筑疏朗分布+底部快捷入口），精灵中心/商店街/星辉珍宝阁/形象工坊/家园工坊/挑战殿堂/NPC大厅/合体祭坛/VIP/设置各进单独窗口，窗口内再分页签，一窗口一功能不再向下堆叠；主页/地图/布阵/仓库/明星殿堂同样拆分页签。「有趣道具」改名星辉珍宝阁，分类货架陈列；家园工坊家具专属插画货架+背景大图预览；形象工坊试穿间大图预览+装备槽+分类货架，四种训练师全身立绘。全游戏清零 emoji 图标：新增四张专属插画图集（珍宝道具/家具、装扮/训练师、NPC/职业、元素/状态共100格），道具/按钮/状态/职业/元素全部对应专属图。v1.5.2：明星专属背景一人一景——30只明星每只一张独立专属场景图（按各自称号/属性/职业设计：星穹帝座虹桥云宫、涅槃梧桐焰花海、雷霆天坛、广寒冰宫、噬月荒原血月、紫电夜市、沧海鲸湾、天河星海、世界树冠、熔心地宫、枯荣双生林、太阳神殿、极光冰原、光暗双生界、永夜猫巷、冥月凰台等30景互不相同，不再共用一张海报），设为跟随精灵时首页背景随之切换，图鉴详情同步显示该明星专属背景。v1.5.1：主页阵型直观化——主页首屏直接显示九宫格站位图（后排/中排/前排与战斗方向一致），上阵5只全身立绘按真实站位排列，空位虚线标记，每格显示名字/系别/职业/等级/战力，顶部显示上阵数与总战力，点任意格进布阵；地图背景对齐修复——地图改原比例完整显示不再裁切（裁切曾把冰原/雪山节点挤到绿树上），18地区节点逐一对准雪原/雪山/火山/海洋/森林/沙漠等地形。v1.5.0：技能特写头像彻底修复——立绘不再依赖老安卓 WebView 不支持的 aspect-ratio（头像塌陷/不显示元凶），普通技能横幅改头部特写头像放大居中，超杀/合体技特写完整居中；全游戏数值×100——血量、攻击、防御、速度、伤害、治疗护盾、战力与推荐战力全部放大100倍并加千分位分隔，平衡不变、老存档直接兼容；首页跟随精灵可自选——点首页精灵或在背包/仓库/详情点「设为跟随」即可更换，不再只显示队伍首位；训练场——仓库精灵最多5只加入训练，不上阵涨经验（战斗胜利/挂机离线，舒适度加成）；家园舒适度——金币买家具、买家园背景主题，舒适度提升仓库亲密度与训练速率；等级上限100，100级用通圣石晋升圣阶上限150，圣阶克制所有非圣阶；明星挑战难度再提高且获取改最高难度流程（试炼→本体战刷碎片→契约战胜利只有捕捉机会，失败逃跑留碎片）；升级经验需求提高，日常副本分普通/困难/噩梦/圣阶四档；城镇重排——试炼塔/竞技场/副本/探险升为城镇主建筑大入口，设置折叠到角落；VIP 只靠钻石充值涨（游玩不再给点，已涨不回收）；训练师等级上限100、每10级一档称号（见习→圣阶训练师），称号增益攻击/生命/速度/经验/捕捉率全队真实生效。地图地点按钮化——试炼塔/竞技场/日常副本/随机探险/称号试炼/家园小屋都是地图画面上的地点节点，点哪个只开哪个面板，界面不再越堆越长；家园是地图上的小屋地点（默认空屋），家具背景去主城家园商店购买布置；每地区4个子地域（低级/中级/高级聚集地/危险深处），精灵按稀有度分布、图鉴栖息地精确到子域；首页背景按跟随精灵属性+职业自动变化；普通精灵进化不再提示XX帝/XX君称号，只有明星/传说究极形态有专属称号。五人阵容——上阵最多5只（九宫格手动排布，敌方同步5只），布阵页顶部阵容条直观显示全队立绘/战力，新增锋矢/雁行/鹤翼/方圆/衡轭五种预设阵法模板；地图重设计——主城居中、试炼塔竞技场等环绕主城、18地区按地形合理分布，地域之间无线条、无序号标记，只留地形与地点名，地图背景重绘匹配新排布；明星/传说/史诗/合体精灵在主页有专属背景场景，闪光精灵带彩虹光效。
               <br />v1.4.0：Bug 修复+性能优化+战斗清晰化——技能释放特写头像修复（普通技能横幅带头像、超杀/合体技特写头像正常显示）；全图集头像安全裁切，边缘不再露出邻格内容（初级进化重点修复）；伤害数字加大加粗描边、暴击克制金红大字、群攻汇总总伤害、顶部双方存活/总血量/回合/气势局势条；字体升级（数字游戏粗体、标题书法感）；流畅模式（自动识别低端机降粒子关毛玻璃，设置可手动切换）；图鉴/仓库长列表分批渲染、存档节流、英文模式去常驻扫描，启动与滚动更跟手。
               <br />v1.3.1：战斗画面秩序修复——左右两阵改隐形网格站位（列行对齐、间距均匀、前排大后排小但互不遮挡），名牌血条气势统一脚下对齐，行动/锁定/状态/飘字标记收进各自站位，移除开场大标题、场景地点改顶部小药丸不再压横幅，合体技按钮只显示最优先两组，地面光圈降噪。布阵页同步同款网格。
               <br />v1.3.0：战场舞台——战斗与布阵去掉卡牌格子，精灵全身立绘直接站在场景地面光圈上，前排大、后排小错落透视站位，血条与气势改为头顶悬浮小条，行动者脚下光柱光晕、目标锁定标记，背景全屏沉浸加氛围粒子。布阵同步去格子感，拖拽换位保留。
@@ -7307,6 +8425,15 @@ function StarsView({ game, update, showToast, onChallenge, onDex }: {
 
             <SegTabs opts={[["hall", "明星殿堂"], ["cp", "CP配对"], ["combo", "合体技图鉴"], ["bond", "羁绊团体"]] as const} val={starTab} set={setStarTab} label="明星殿堂窗口页签" />
       {starTab === "hall" && <SegTabs opts={[["0", "当代明星"], ["1", "上古传说"], ["2", "至高神话"]] as const} val={String(starTier) as "0" | "1" | "2"} set={(v) => setStarTier(Number(v))} label="明星档位页签" />}
+      {starTab === "hall" && (
+        <div className="anim-pop relative mt-2 overflow-hidden rounded-[22px]" style={{ border: `1px solid ${STAR_TIER_ART[starTier]!.frame}`, boxShadow: `0 18px 44px rgba(3,5,20,.55), 0 0 26px ${STAR_TIER_ART[starTier]!.frame}55` }}>
+          <img key={starTier} src={STAR_TIER_ART[starTier]!.img} alt={`${STAR_TIER_ART[starTier]!.name}专属海报：${STAR_TIER_ART[starTier]!.desc}`} className="block h-32 w-full object-cover sm:h-40" />
+          <div className="absolute inset-x-0 bottom-0 px-3.5 pb-2.5 pt-8" style={{ background: "linear-gradient(180deg,transparent,rgba(8,10,32,.88))" }}>
+            <p className="text-lg font-black" style={{ color: STAR_TIER_ART[starTier]!.frame, textShadow: "0 2px 10px rgba(0,0,0,.8)" }}>{STAR_TIER_ART[starTier]!.name} · 专属殿堂</p>
+            <p className="text-[11px] font-bold text-white/90">{STAR_TIER_ART[starTier]!.desc}</p>
+          </div>
+        </div>
+      )}
 {starTab === "hall" && starTier === 0 && (<>
       <h3 className="mt-4 text-center text-lg font-black text-[#7a4d00]">第一档 · 当代明星</h3>
       {groupSection("yaotian", STAR_CHAINS_A, STAR_TITLES_A, "starA", 0)}

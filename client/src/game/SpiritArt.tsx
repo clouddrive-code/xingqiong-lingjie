@@ -78,6 +78,7 @@ import fusion0 from "../assets/spirits-fusion-0.webp";
 import fusion1 from "../assets/spirits-fusion-1.webp";
 import fusion2 from "../assets/spirits-fusion-2.webp";
 import fusion3 from "../assets/spirits-fusion-3.webp";
+import redrawV158 from "../assets/spirits-redraw-v158.webp";
 
 /**
  * 精灵立绘：每条进化链三阶段独立立绘（162/162）。
@@ -159,7 +160,16 @@ const EXPANSION_ART: Record<number, Cell> = Object.fromEntries(
 export const EXPANSION_ART_COUNT = Object.keys(EXPANSION_ART).length;
 
 const FUSION_SHEETS = [fusion0, fusion1, fusion2, fusion3];
+/** v1.5.8 点名重绘图集（5×3）：炎帝古龙(东方金龙)与熔心魔帝(西方黑魔龙)造型彻底区分；
+ *  噬月天狼/七彩神麒麟/御风神驹重绘帅气版（究极+超级）；冥界鬼王全五阶段统一男性鬼王造型。 */
+const REDRAW_V158: Record<number, number> = {
+  9: 0, 114: 1, 96: 2, 78: 3, 66: 4,          // 究极：炎帝古龙/熔心魔帝/噬月天狼/七彩神麒麟/御风神驹
+  3603: 5, 3631: 6, 3627: 7, 3621: 8, 3617: 9, // 超级进化对应形态
+  91: 10, 3624: 11, 92: 12, 3625: 13, 93: 14, // 冥界鬼王链：小幽灵→影幽灵→暗影幽魂→冥界鬼将→冥界鬼王
+};
 function cellOf(sp: Species): Cell | null {
+  const redraw = REDRAW_V158[sp.id];
+  if (redraw !== undefined) return at(redrawV158, 5, 3, redraw);
   // 合体精灵独立立绘：90 只，4 张 5×5 图集按配方顺序
   if (sp.id >= 10000) {
     const i = sp.id - 10001;

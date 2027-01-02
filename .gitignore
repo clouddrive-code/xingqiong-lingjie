@@ -4,3 +4,7 @@ server/dist/
 .wrangler/
 *.log
 .DS_Store
+android/build/
+*.apk
+*.keystore
+*.tsbuildinfo

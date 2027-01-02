@@ -1483,6 +1483,6 @@ export const UI_DICT: Record<string, string> = {
   "焰森澜三角": "Rule Combo",
   "雷风岩三角": "Rule Combo",
   "冰光暗三角": "Rule Combo",
-  "亚洲少年": "Asian Boy", "亚洲少女": "Asian Girl", "欧洲少年": "European Boy", "欧洲少女": "European Girl",
+  "晨星少年": "Morning-Star Boy", "月华少女": "Moonlight Girl", "烈阳少年": "Sunblaze Boy", "星辉少女": "Starlight Girl",
   "肤色": "Skin", "白皙": "Fair", "小麦": "Wheat", "深棕": "Deep",
 };

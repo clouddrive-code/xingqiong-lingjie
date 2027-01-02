@@ -1,0 +1,1 @@
+{"description":"仓库内本地 shim：让游戏脱离 Muse 环境也能独立构建（GitHub Actions / 本地）。仅实现本游戏用到的接口。","exports":{".":{"default":"./index.js","types":"./index.d.ts"},"./build":{"default":"./build.mjs","types":"./build.d.ts"},"./client":{"default":"./client.js","types":"./client.d.ts"}},"name":"@hatch/space-sdk","private":true,"type":"module","version":"0.1.0"}

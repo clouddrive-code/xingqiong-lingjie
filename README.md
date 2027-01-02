@@ -13,7 +13,7 @@
 [![Cloudflare Pages](https://img.shields.io/badge/Cloudflare-Pages-F38020?logo=cloudflare&logoColor=white)](https://developers.cloudflare.com/pages/)
 [![React](https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=black)](https://react.dev/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6?logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
-![Version](https://img.shields.io/badge/version-v1.5.5-blue)
+![Version](https://img.shields.io/badge/version-v1.5.8-blue)
 
 </div>
 
@@ -64,8 +64,10 @@ docs/                     展示网页（GitHub Pages）与数据说明
 
 ## 版本
 
-当前版本 **v1.5.5**。
+当前版本 **v1.5.8**。
 
+- v1.5.8 竞技场千人赛、换装真穿戴层与前发/手部层、家园真房间拖拽摆放、主线故事 18 章、地图子域等级差、体力正常化、明星重绘与三档专属海报
+- v1.5.6 / v1.5.7 累计更新（随 v1.5.8 一并发布）
 - v1.5.5 形象与服装贴合：四种训练师素体（亚洲/欧洲 × 少年/少女）× 四肤色，48 件服装全替换并逐件锚点校准
 - v1.5.4 真穿戴服装 + 竞技场段位赛
 - v1.5.3 主城减负：一屏广场 + 建筑窗口，全游戏专属图标图集
@@ -74,3 +76,24 @@ docs/                     展示网页（GitHub Pages）与数据说明
 - v1.3.0 战场舞台：立绘直接站在场景地面光圈上
 - v1.2.1 左右对战
 - v1.2.0 合体技系统（双人 105 组 / 三人 47 组 / 五人 6 组）与 90 只合体精灵，图鉴总形态 3739
+
+## 自动发布
+
+版本单一来源是 `package.json` 的 `version`。发新版只需：
+
+1. 更新游戏源码，并把 `package.json` 的 `version` 改为新版本号（如 `1.5.9`）
+2. 提交并推送到 `main`
+3. 打标签并推送：`git tag v1.5.9 && git push origin v1.5.9`
+
+GitHub Actions（`.github/workflows/release.yml`）会自动：校验标签与 `version` 一致 → 构建网页版 → 打包签名 APK → 发 GitHub Release（附 `xingqiong-lingjie-v{version}-android.apk` 与 `xingqiong-lingjie-v{version}-web.zip`）。也可以在 Actions 页手动触发 workflow 只构建验证（不发 Release）。
+
+签名需要仓库配置 4 个 Secrets（Settings → Secrets and variables → Actions），keystore 本身不进仓库：
+
+| Secret | 内容 |
+| --- | --- |
+| `ANDROID_KEYSTORE_BASE64` | 签名 keystore 文件的 base64（`base64 -w0 release.keystore`） |
+| `KEYSTORE_PASSWORD` | keystore 密码 |
+| `KEY_ALIAS` | 密钥别名 |
+| `KEY_PASSWORD` | 密钥密码 |
+
+本地构建：`bun install && bun run build:client` 产出 `client/dist`；APK 本地打包见 `android/build-apk.sh` 头部说明（签名走环境变量，无 keystore 时报错退出）。

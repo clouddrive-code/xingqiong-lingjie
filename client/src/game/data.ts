@@ -560,10 +560,10 @@ export function subAreasOf(regionIndex: number): SubArea[] {
   const r = REGIONS[regionIndex];
   const names = (r && SUB_AREA_NAMES[r.id]) || [["东部",""],["南部",""],["西部",""],["深处",""]];
   return names.map(([name, icon], i) => ({
-    name, icon, levelBonus: [-2, 0, 3, 6][i]!,
+    name, icon, levelBonus: [-2, 6, 16, 30][i]!,
     tier: ["低级聚集地", "中级聚集地", "高级聚集地", "危险深处"][i]!,
     danger: ["★☆☆☆ 安全", "★★☆☆ 适中", "★★★☆ 危险", "★★★★ 极危险"][i]!,
-    reward: ["普通精灵聚集 · 金币/糖果常见", "普通精灵聚集 · 进化石概率↑", "稀有精灵聚集 · 稀有概率↑", "史诗精灵聚集 · 闪光概率↑"][i]!,
+    reward: ["低等级精灵聚集 · 金币/糖果常见", "中等级精灵聚集 · 进化石概率↑", "高等级稀有精灵聚集 · 稀有概率↑", "高等级史诗精灵聚集 · 闪光概率↑ · 各系高等级个体出没"][i]!,
   }));
 }
 /** 精灵所在子域：按稀有度分聚集地——普通精灵在低/中级聚集地，
